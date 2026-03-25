@@ -1,0 +1,136 @@
+첫 번째 턴 유사 답변
+ans1-1
+
+
+
+
+🟡 User: That’s cool!
+(긍정의 리액션) 유사 답변
+
+That’s nice!
+That’s good!
+That’s great!
+That’s awesome!
+That’s such good news!
+That sounds amazing!
+That sounds nice!
+That sounds good!
+That sounds great!
+That sounds exciting!
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+🟡 User: I’m tired because I drove for 3 hours today.
+(3시간 동안 운전해서 피곤함) 유사 답변
+
+I’m tired because I drove for 3 hours.
+I’m tired because I spent three hours driving today.
+I’m tired because I spent three hours driving.
+I’m tired because I drove a lot today.
+I’m tired because I drove a lot.
+I’m so tired because I drove for 3 hours today.
+I’m so tired because I drove for 3 hours.
+I’m so tired because I spent three hours driving today.
+I’m so tired because I spent three hours driving.
+I’m so tired because I drove a lot today.
+I’m so tired because I drove a lot.
+I’m really tired because I drove for 3 hours today.
+I’m really tired because I drove for 3 hours.
+I’m really tired because I spent three hours driving today.
+I’m really tired because I spent three hours driving.
+I’m really tired because I drove a lot today.
+I’m really tired because I drove a lot.
+
+
+
+
+🟡 User: I’m sleepy because I didn’t sleep well last night.
+(어젯밤에 잘 못 자서 졸림) 유사 답변
+
+I’m sleepy because I didn’t get much sleep last night.
+I’m sleepy because I stayed up too late last night.
+I’m sleepy because I couldn’t sleep well last night.
+I’m sleepy because I didn’t sleep well.
+I’m sleepy because I didn’t get much sleep.
+I’m sleepy because I stayed up too late.
+I’m sleepy because I couldn’t sleep well.
+I’m so sleepy because I didn’t get much sleep last night.
+I’m so sleepy because I stayed up too late last night.
+I’m so sleepy because I couldn’t sleep well last night.
+I’m so sleepy because I didn’t sleep well.
+I’m so sleepy because I didn’t get much sleep.
+I’m so sleepy because I stayed up too late.
+I’m so sleepy because I couldn’t sleep well.
+I’m really sleepy because I didn’t get much sleep last night.
+I’m really sleepy because I stayed up too late last night.
+I’m really sleepy because I couldn’t sleep well last night.
+I’m really sleepy because I didn’t sleep well.
+I’m really sleepy because I didn’t get much sleep.
+I’m really sleepy because I stayed up too late.
+I’m really sleepy because I couldn’t sleep well.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+🟡 User: Since I love festivals, I’ll go.
+(페스티벌 좋아하니까 갈 거임) 유사 답변
+
+I’ll go since I love festivals.
+Since I really like festivals, I’ll go.
+Since I like festivals, I’ll go.
+Since I like festivals so much, I’ll go.
+Since I love festivals, I’ll go tomorrow.
+Since I really like festivals, I’ll go tomorrow.
+Since I like festivals, I’ll go tomorrow.
+Since I like festivals so much, I’ll go tomorrow.
+Since I love festivals, I’ll go to the festival tomorrow.
+Since I really like festivals, I’ll go to the festival tomorrow.
+Since I like festivals, I’ll go to the festival tomorrow.
+Since I like festivals so much, I’ll go to the festival tomorrow.
+Since I love festivals, I’ll go to the festival.
+Since I really like festivals, I’ll go to the festival.
+Since I like festivals, I’ll go to the festival.
+Since I like festivals so much, I’ll go to the festival.
+
+
+
+
+🟡 User: Since I don’t have much energy, I won’t go.
+(에너지가 많지 않으니까 안 갈 거임) 유사 답변
+
+I won’t go since I don’t have much energy.
+Since I don’t have enough energy, I won’t go.
+Since I don’t feel strong enough, I won’t go.
+Since I don’t have much energy, I won’t go tomorrow.
+Since I don’t have enough energy, I won’t go tomorrow.
+Since I don’t feel strong enough, I won’t go tomorrow.
+Since I don’t have much energy, I won’t go to the festival tomorrow.
+Since I don’t have enough energy, I won’t go to the festival tomorrow.
+Since I don’t feel strong enough, I won’t go to the festival tomorrow.
+Since I don’t have much energy, I won’t go to the festival.
+Since I don’t have enough energy, I won’t go to the festival.
+Since I don’t feel strong enough, I won’t go to the festival.
+
+
+
+
+🟡 User: Since I’m bad at deciding, I’ll think about it more.
+(결정 잘 못하니까 좀 더 고민해 볼 거임) 유사 답변
+
+I’ll think about it more since I’m bad at deciding.
+Since I’m not good at deciding, I’ll think about it more.
+Since I can’t decide easily, I’ll think about it more.
+Since I’m bad at deciding, I’ll think about it.
+Since I’m not good at deciding, I’ll think about it.
+Since I can’t decide easily, I’ll think about it.
+Since I’m bad at deciding, I’ll take more time to think.
+Since I’m not good at deciding, I’ll take more time to think.
+Since I can’t decide easily, I’ll take more time to think.

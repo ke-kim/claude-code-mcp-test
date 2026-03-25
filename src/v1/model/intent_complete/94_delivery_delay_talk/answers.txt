@@ -1,0 +1,126 @@
+첫 번째 턴 유사 답변
+두 번째 턴 유사 답변
+ans1
+ans2
+
+
+
+
+
+
+
+🟡 User: I ordered something online, but it hasn’t arrived yet.
+(내가 온라인으로 무언가를 주문했는데, 아직 도착하지 않았어. 라는 의미의 유사표현)
+
+I ordered something online, but it hasn’t come yet.
+I ordered something online, but it’s not here yet.
+I bought something online, but it hasn’t arrived yet.
+I bought something online, but it hasn’t come yet.
+I bought something online, but it’s not here yet.
+
+
+
+
+
+
+
+🟡 User: I ordered a week ago. It was supposed to arrive by now. (일주일 전에 주문했어. 지금쯤은 도착했어야 하거든. 이라는 의미의 유사표현)
+
+I ordered a week ago. It was supposed to be here by now.
+I ordered a week ago. It was supposed to come by now.
+I ordered a week ago. It was supposed to be delivered by now.
+I ordered a week ago. It was supposed to arrive today.
+I ordered a week ago. It was supposed to be here today.
+I ordered a week ago. It was supposed to come today.
+I ordered a week ago. It was supposed to be delivered today.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+
+
+
+🟡 User: I ordered a pair of hiking shoes. I’m supposed to wear them for tomorrow’s hiking.
+(등산화 한켤레 주문했어. 내일 등산에 신고 갈 예정이야. 라는 의미의 유사표현)
+
+I ordered a pair of hiking shoes. I’m supposed to wear them tomorrow.
+I ordered a pair of hiking shoes. I’m supposed to wear them for hiking tomorrow.
+I ordered a pair of hiking shoes. I’m supposed to use them for tomorrow’s hiking.
+I ordered a pair of hiking shoes. I’m supposed to use them for hiking tomorrow.
+I ordered a pair of hiking shoes. I’m supposed to put them on for tomorrow’s hiking.
+I ordered a pair of hiking shoes. I’m supposed to put them on for hiking tomorrow.
+
+
+
+
+
+
+
+🟡 User:  I ordered a phone charger. I’m supposed to bring it for tomorrow’s trip.
+(핸드폰 충전기 주문했어. 내일 여행에 가져갈 예정이야. 라는 의미의 유사표현)
+
+I ordered a phone charger. I’m supposed to bring it tomorrow.
+I ordered a phone charger. I’m supposed to bring it for tomorrow’s trip.
+I ordered a phone charger. I’m supposed to take it on the trip tomorrow.
+I ordered a phone charger. I’m supposed to bring it with me for tomorrow’s trip.
+I ordered a phone charger. I’m supposed to use it during tomorrow’s trip.
+I ordered a phone charger. I’m supposed to take it with me for tomorrow’s trip.
+I ordered a phone charger. I’m supposed to take it for tomorrow’s trip.
+
+
+
+
+
+
+
+🟡 User:  I ordered a textbook. I’m supposed to bring it for tomorrow’s class.
+(교과서 주문했어. 내일 수업에 가져갈 예정이야. 라는 의미의 유사표현)
+
+I ordered a textbook. I’m supposed to bring it tomorrow.
+I ordered a textbook. I’m supposed to bring it for tomorrow’s class.
+I ordered a textbook. I’m supposed to take it to the school tomorrow.
+I ordered a textbook. I’m supposed to bring it to the school tomorrow.
+I ordered a textbook. I’m supposed to bring it with me for tomorrow’s class.
+I ordered a textbook. I’m supposed to use it during tomorrow’s class.
+I ordered a textbook. I’m supposed to take it with me for tomorrow’s class.
+네 번째 턴 유사 답변
+ans4
+
+
+
+
+
+
+
+🟡 User: Yes, it says it’s still on the way.
+(응, 여전히 배송중이라고 하네. 라는 의미의 유사표현)
+
+Yes, it says it’s still being delivered.
+Yes, it shows it’s still on the way.
+Yes, it says it’s still on its way here.
+Yes, it says it’s still out for delivery.
+Yes, the app says it’s still on the way.
+다섯 번째 턴 유사 답변
+ans5
+
+
+
+
+
+
+
+🟡 User: Yeah, I’ll do that right now.
+(맞아. 지금 바로 할게. 라는 의미의 유사표현)
+
+Yeah, I’ll check it right now.
+Yeah, I’ll check that right now.
+Yeah, I’ll do it right away.
+Yeah, I’ll handle it right now.
+Yeah, I’ll handle that right now.
+Yeah, I’ll do that now.
+Yeah, I’ll do it now.
+Yeah, I’ll contact them right now.

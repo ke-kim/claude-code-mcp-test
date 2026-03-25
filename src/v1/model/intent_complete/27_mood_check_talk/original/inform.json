@@ -1,0 +1,135 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "누구나 기분이 가라앉은 날이 있기 마련이죠. 사진에 근거하여 오늘따라 유독 기분이 안 좋아 보인다고 말해 보세요.",
+            "title": "왜 이렇게 예민하게 구는 거야 오늘?"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Ha... I don't feel like doing anything today!!!",
+            "mission": "미션\n화난 사람 같다고 말해 보세요.\n• 필수 사용 문법\n  - be동사 + being + 형용사",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 너 오늘 되게 {화 관련 감정 표현}하게 군다.\n키워드: angry, upset 등 사진 속 감정 관련 표현"
+        },
+        "1": {
+            "is_mission": false,
+            "question": "No, it's nothing.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. What’s wrong? You can tell me.\n무슨 일이야? 나한테 말해도 돼.\n\n2. It’s clear that you’re angry.\n너 화난 게 분명해."
+        },
+        "2": {
+            "is_mission": false,
+            "question": "Honestly, I got angry about something at work.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I’m sorry to hear that. I hope things get better soon.\n안타깝네. 곧 나아지길 바랄게."
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Thanks for always being on my side."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Ha... I don't feel like doing anything today!!!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Ha... I don't feel like doing anything today!!!",
+            "question_index": "0",
+            "next_question": {
+                "1": "No, it's nothing."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                "[anger-related adjective]"
+            ],
+            "answers": [
+                "You are being [anger-related adjective] today.",
+                "You are being so [anger-related adjective] today.",
+                "Why are you being so [anger-related adjective] today?",
+                "Why are you being [anger-related adjective] today?"
+            ]
+        },
+        "1": {
+            "question": "No, it's nothing.",
+            "question_index": "1",
+            "next_question": {
+                "2": "Honestly, I got angry about something at work."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "What’s wrong? You can tell me.",
+                "What happened? You can tell me.",
+                "What’s the matter? You can tell me.",
+                "What’s going on? You can tell me.",
+                "What happened? I’m here for you.",
+                "What’s the matter? I’m here for you.",
+                "What’s going on? I’m here for you.",
+                "What’s wrong?",
+                "You can tell me."
+            ]
+        },
+        "2": {
+            "question": "No, it's nothing.",
+            "question_index": "1",
+            "next_question": {
+                "2": "Honestly, I got angry about something at work."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It’s clear that you’re angry.",
+                "It’s obvious that you’re really angry.",
+                "It’s obvious to everyone that you’re angry.",
+                "It’s obvious to everyone that you’re really angry.",
+                "It’s obvious that you’re angry.",
+                "It’s clear that you’re really angry."
+            ]
+        },
+        "3": {
+            "question": "Honestly, I got angry about something at work.",
+            "question_index": "2",
+            "next_question": {
+                "3": "Thanks for always being on my side."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m sorry to hear that. I hope things get better soon.",
+                "I’m sorry to hear that. I hope things will get better soon.",
+                "I’m sorry to hear that. I hope everything will be okay soon.",
+                "I’m sorry to hear that. I hope your situation gets better soon.",
+                "I’m sorry to hear that. I hope you feel better soon.",
+                "I’m sorry to hear that.",
+                "I hope things get better soon."
+            ]
+        },
+        "4": {
+            "question": "Thanks for always being on my side.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        }
+    }
+}

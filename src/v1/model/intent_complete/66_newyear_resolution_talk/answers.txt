@@ -1,0 +1,202 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+
+
+
+
+
+
+
+🟡 User: Yes, I want to exercise more. (네, 운동을 더 하고 싶어요. 라는 의미의 유사표현)
+
+I want to exercise more.
+Yes, I hope to exercise more.
+Yes, I plan to exercise more.
+Yes, I’d like to exercise more.
+Yes, I want  to work out more.
+Yes, I hope to work out more.
+Yes, I plan to work out more.
+Yes, I’d like to work out more.
+
+
+
+
+
+
+
+🟡 User: Yes, I want to save money. (네, 돈을 저축하고 싶어요. 라는 의미의 유사표현)
+
+I want to save money.
+Yes, I hope to save money.
+Yes, I plan to save money
+Yes, I’d like to save money.
+Yes, I want to spend less.
+Yes, I hope to spend less.
+Yes, I plan to spend less.
+Yes, I’d like to spend less.
+
+
+
+
+
+
+
+🟡 User: Yes, I want to read more books. (네, 책을 더 읽고 싶어요. 라는 의미의 유사표현)
+
+I want to read more books.
+Yes, I hope to read more books.
+Yes, I plan to read more books.
+Yes, I’d like to read more books.
+Yes, I want to read many books.
+Yes, I hope to read many books.
+Yes, I plan to read many books.
+Yes, I’d like to read many books.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+
+
+
+🟡 User: I decided to work out three times a week. (일주일에 세 번 운동하기로 결심했어요. 라는 의미의 유사표현)
+
+I planned to work out three times a week.
+I decided to exercise three times a week.
+I planned to exercise three times a week.
+
+
+
+
+
+
+
+🟡 User:  I decided to buy a new cell phone. (새 휴대폰을 사기로 결심했어요. 라는 의미의 유사표현)
+
+I planned to buy a new cell phone.
+I decided to buy a new phone.
+I planned to buy a new phone.
+I decided to buy a new smartphone.
+I planned to buy a new smartphone.
+I decided to buy a new iPhone.
+I planned to buy a new iPhone.
+
+
+
+
+
+
+
+🟡 User: I decided to read science books. (과학책을 읽기로 결심했어요. 라는 의미의 유사표현)
+
+I planned to read science books.
+I decided to read books about science.
+I planned to read books about science.
+I decided to read more science books.
+I planned to read more science books.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+
+
+
+🟡 User: I also need to eat less fast food and drink less coffee. (패스트푸드와 커피를 덜 먹을 필요도 있어요. 라는 의미의 유사표현)
+
+I also need to eat less fast food.
+I need to eat less fast food.
+I need to eat less fast food and drink less coffee.
+I also have to eat less fast food and drink less coffee.
+I also need to eat less fast food and coffee.
+I also have to eat less fast food and coffee.
+
+
+
+
+
+
+
+🟡 User:  I also need to spend less on dessert. (디저트에 돈을 덜 쓸 필요도 있어요. 라는 의미의 유사표현)
+
+I need to spend less on dessert.
+I also have to spend less on dessert.
+I also need to spend less money on dessert.
+I also have to spend less money on dessert.
+I also need to spend less on sweets.
+I also have to spend less on sweets.
+I also need to spend less money on sweets.
+I also have to spend less money on sweets.
+I also need to spend less on snacks.
+I also have to spend less on snacks.
+I also need to spend less money on snacks.
+I also have to spend less money on snacks.
+
+
+
+
+
+
+
+🟡 User:  It’s because I need to learn something new and useful. (새롭고 유용한 걸 배울 필요가 있으니까요. 라는 의미의 유사표현)
+
+It’s because I have to learn something new and useful.
+It’s because I need to learn something new.
+It’s because I have to learn something new.
+It’s because I need to learn something useful.
+It’s because I have to learn something useful.
+It’s because I need to know something new and useful.
+It’s because I have to know something new and useful.
+네 번째 턴 유사 답변
+ans4-1
+ans4-2
+ans4-3
+
+
+
+
+
+
+
+🟡 User: Right, I’ll try not to give up after just a few days. (맞아요, 며칠 만에 포기하지 않으려고(작심3일이 안 되게 하려고) 노력할 거예요. 라는 의미의 유사표현)
+
+I’ll try not to give up after just a few days.
+Right, I’ll try not to give up after a few days.
+Right, I’ll try not to stop after just a few days.
+Right, I’ll try not to quit after just a few days.
+Right, I’ll try to continue for many days.
+Right, I’ll try not to give up easily.
+
+
+
+
+
+
+
+🟡 User:  Thanks, I’ll try to keep it up. (고마워요, 계속 노력해 볼게요. 라는 의미의 유사표현)
+
+I’ll try to keep it up.
+Thanks, I’ll try to do my best.
+Thanks, I’ll try to keep saving.
+
+
+
+
+
+
+
+🟡 User:  Thanks, I’ll try to read a little every day. (고마워요, 매일 조금씩 읽으려고 노력할게요. 라는 의미의 유사표현)
+
+I’ll try to read a little every day.
+Thanks, I’ll try to read a little of a book every day.
+Thanks, I’ll try to read a bit every day.
+Thanks, I’ll try to read a little bit each day.
+Thanks, I’ll try to read a few pages every day.

@@ -1,0 +1,95 @@
+첫 번째 턴 유사 답변
+ans1
+
+
+
+
+🟡 User:  Oh, it’s a picture from my high school days.  (아, 고등학교때 사진이야. 라는 의미의 유사표현)
+
+Oh, it’s a photo from my high school days.
+Oh, it’s a photo from when I was in high school.
+Oh, it’s a picture from when I was in high school.
+Oh, it’s a photo from back in high school.
+Oh, it’s a picture from back in high school.
+Oh, it’s a photo from back in my high school days.
+Oh, it’s a picture from back in my high school days.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+ans2-4
+
+
+
+
+🟡 User:  Right. I have big eyes like my mom. ( 맞아. 나는 엄마처럼 눈이 커. 라는 의미의 유사표현)
+
+I have big eyes like my mom.
+Right. Like my mom, I have big eyes.
+Like my mom, I have big eyes.
+Right. I have big eyes just like my mom’s.
+Right. I have large eyes like my mom.
+Right. I have large eyes just like my mom’s.
+Right. I have round eyes like my mom.
+Right. I have round eyes just like my mom’s.
+
+
+
+
+🟡 User:  Right. I have a sharp nose like my mom. ( 맞아. 나는 엄마처럼 코가 오똑해. 라는 의미의 유사표현)
+
+I have a sharp nose like my mom.
+Right. Like my mom, I have a sharp nose.
+Like my mom, I have a sharp nose.
+Right. I have a sharp nose just like my mom’s.
+Right. I have a straight nose like my mom.
+Right. I have a straight nose just like my mom’s.
+Right. I have a pointed nose like my mom.
+Right. I have a pointed nose just like my mom’s.
+Right. I have a slim nose like my mom.
+Right. I have a slim nose just like my mom’s.
+
+
+
+
+🟡 User: Right. I have a long torso like my dad. ( 맞아. 나는 아빠처럼 상체가 길어. 라는 의미의 유사표현)
+
+I have a long torso like my dad.
+Right. Like my dad, I have a long torso.
+Like my dad, I have a long torso.
+Right. I have a long torso just like my dad’s.
+
+
+
+
+🟡 User: Right. I have long legs like my dad. ( 맞아. 나는 아빠처럼 다리가 길어. 라는 의미의 유사표현)
+
+I have long legs like my dad.
+Right. Like my dad, I have long legs.
+Like my dad, I have long legs.
+Right. I have long legs just like my dad’s.
+Right. I have slender legs like my dad.
+Right. I have slender legs just like my dad’s.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+🟡 User: I have a good sense of humor like my dad. ( 나는 아빠처럼 유머 감각이 좋아. 라는 의미의 유사표현)
+
+Like my dad, I have a good sense of humor.
+I have a great sense of humor like my dad.
+I have a good sense of humor just like my dad.
+I have a great sense of humor just like my dad.
+
+
+
+
+🟡 User: I have a good sense of humor like my mom. ( 나는 엄마처럼 유머 감각이 좋아. 라는 의미의 유사표현)
+
+Like my mom, I have a good sense of humor.
+I have a great sense of humor like my mom.
+I have a good sense of humor just like my mom.
+I have a great sense of humor just like my mom.

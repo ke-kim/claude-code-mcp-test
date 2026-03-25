@@ -1,0 +1,191 @@
+첫 번째 턴 유사 답변
+ans1
+
+
+
+
+
+
+
+🟡 User:  Yes, I’d love to go out for dinner. 
+(응, 저녁 먹으러 나가고 싶어. 라는 의미의 유사표현)
+
+I’d love to go out for dinner. 
+Yes, I’d love to eat out tonight.
+Yes, I’d love to eat out for dinner.
+Yes, I’d love to eat out.
+Yes, I’d love to eat dinner out.
+Yes, I’d love to go out for dinner tonight.
+Yes, I’d like to go out for dinner. 
+Yes, I’d like to eat out tonight.
+Yes, I’d like to eat out for dinner.
+Yes, I’d like to eat out.
+Yes, I’d like to eat dinner out.
+Yes, I’d like to go out for dinner tonight.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+
+
+
+🟡 User:  I prefer to eat at a quiet restaurant.
+  (나는 조용한 식당에서 먹는 것을 선호해. 라는 의미의 유사표현)
+
+I prefer eating at a quiet restaurant.
+I prefer to eat at a quiet place.
+I prefer eating at a quiet place.
+I prefer to eat at a calm restaurant.
+I prefer eating at a calm restaurant.
+I prefer to eat somewhere quiet.
+I prefer eating somewhere quiet.
+I prefer to go to a quiet restaurant.
+I prefer going to a quiet restaurant.
+
+
+
+
+
+
+
+🟡 User:  I prefer to eat at a Chinese restaurant.
+(나는 중식당에서 먹는 것을 선호해. 라는 의미의 유사표현)
+
+I prefer eating at a Chinese restaurant.
+I prefer to go to a Chinese restaurant.
+I prefer going to a Chinese restaurant.
+I prefer to eat Chinese food.
+I prefer eating Chinese food.
+I prefer to have dinner at a Chinese restaurant.
+I prefer having dinner at a Chinese restaurant.
+I prefer to eat Chinese dishes.
+I prefer eating Chinese dishes.
+I prefer to eat out at a Chinese restaurant.
+I prefer eating out at a Chinese restaurant.
+
+
+
+
+
+
+
+🟡 User: I prefer to eat at a seafood restaurant.
+(나는 해산물 식당에서 먹는 것을 선호해. 라는 의미의 유사표현)
+
+I prefer eating at a seafood restaurant.
+I prefer to go to a seafood restaurant.
+I prefer going to a seafood restaurant.
+I prefer to eat seafood.
+I prefer eating seafood.
+I prefer to have dinner at a seafood restaurant.
+I prefer having dinner at a seafood restaurant.
+I prefer to eat seafood dishes.
+I prefer eating seafood dishes.
+I prefer to eat out at a seafood restaurant.
+I prefer eating out at a seafood restaurant.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+
+
+
+🟡 User: Sure, I like to try new dishes.
+(물론이지, 나는 새로운 음식 시도하는 거 좋아해. 라는 의미의 유사표현)
+
+I like to try new dishes.
+I like trying new dishes.
+Sure, I like trying new dishes.
+Sure, I like to eat new dishes.
+Sure, I like eating new dishes.
+Sure, I like to try new foods.
+Sure, I like trying new foods.
+Sure, I like to try different meals.
+Sure, I like trying different meals.
+Sure, I like to try something new.
+Sure, I like trying something new.
+
+
+
+
+
+
+
+🟡 User:   Yes, I like to share a variety of dishes.
+(맞아, 나는 다양한 음식을 같이 나눠 먹는 걸 좋아해. 라는 의미의 유사표현)
+
+I like to share a variety of dishes.
+I like sharing a variety of dishes.
+Yes, I like sharing a variety of dishes.
+Yes, I like to share different dishes.
+Yes, I like sharing different dishes.
+Yes, I like to share different foods.
+Yes, I like sharing different foods.
+Yes, I like to share various foods.
+Yes, I like sharing various foods.
+Yes, I like to share various dishes.
+Yes, I like sharing various dishes.
+Yes, I like to share a variety of foods.
+Yes, I like to share a variety of foods.
+Yes, I like to share many dishes.
+Yes, I like sharing many dishes.
+Yes, I like to share many foods.
+Yes, I like sharing many foods.
+
+
+
+
+
+
+
+🟡 User: Yes, I like to eat fresh fish there.
+(그러자, 나는 거기에서 신선한 생선요리 먹는 것을 좋아해. 라는 의미의 유사표현)
+
+I like to eat fresh fish there.
+I like eating fresh fish there.
+Yes, I like eating fresh fish there.
+Yes, I like to eat fresh seafood there.
+Yes, I like eating fresh seafood there.
+Yes, I like to have fresh fish there.
+Yes, I like having fresh fish there.
+Yes, I like to have fresh seafood there.
+Yes, I like having fresh seafood there.
+Yes, I like to enjoy fresh fish there.
+Yes, I like enjoying fresh fish there.
+Yes, I like to enjoy fresh seafood there.
+Yes, I like enjoying fresh seafood there.
+네 번째 턴 유사 답변
+ans4
+
+
+
+
+
+
+
+🟡 User: Sounds good. I hate waiting too long without a reservation.
+(좋아. 나는 예약하지 않고 오래 기다리는 것을 정말 싫어해. 라는 의미의 유사표현)
+
+I hate waiting too long without a reservation.
+I hate to wait too long without a reservation.
+I hate waiting too long.
+I hate to wait too long.
+Sounds good. I hate to wait too long without a reservation.
+Sounds good. I hate waiting too long.
+Sounds good. I hate to wait too long.
+Sounds good. I hate to wait too much.
+Sounds good. I hate waiting too much.
+Sounds good. I hate to stand in line without reservation.
+Sounds good. I hate standing in line without reservation.
+Sounds good. I hate to wait in line without reservation.
+Sounds good. I hate waiting in line without reservation.
+Sounds good. I hate to wait too much without reservation.
+Sounds good. I hate waiting too much without reservation.

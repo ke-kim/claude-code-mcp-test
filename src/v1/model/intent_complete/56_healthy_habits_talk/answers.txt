@@ -1,0 +1,158 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+
+
+
+
+
+
+
+🟡 User: I’ve been trying different workouts since last month. (지난달부터 다른 운동을 해오고 있어. 이라는 의미의 유사표현)
+
+I’ve been exercising since last month.
+I’ve been exercising a lot since last month.
+I’ve been doing exercise since last month.
+I’ve been doing different exercises since last month.
+I’ve been doing workouts since last month.
+I’ve been doing different workouts since last month.
+I’ve been trying exercise since last month.
+I’ve been trying new exercises since last month.
+I’ve been working out since last month.
+I’ve been working out a lot since last month.
+🟡  User: I’ve been drinking less coffee since the beginning of this year. (올해 초부터 커피를 덜 마셔오고 있었어. 라는 의미의 유사표현)
+
+I’ve been drinking less coffee since the start of this year.
+I’ve been drinking less coffee since January.
+I’ve been drinking less coffee since this year.
+I’ve been drinking little coffee since the start of this year.
+I’ve been drinking little coffee since January.
+I’ve been drinking little coffee since this year.
+I’ve been cutting down on coffee since the beginning of this year.
+I’ve been cutting down on coffee since January.
+I’ve been cutting down on coffee since this year.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+
+
+
+🟡 User: I’ve been running every morning since last week. (지난주부터 매일 아침마다 계속 달리고 있어. 라는 의미의 유사표현)
+
+I’ve been running since last week.
+I've been jogging since last week.
+I've been jogging every morning since last week.
+I've been going for a run since last week.
+I've been going for a run every morning since last week.
+I've been running in the morning every day since last week.
+I've been running outside every morning since last week.
+🟡User: I’ve been sleeping better since then. ( 그때 이후로 잠을 더 잘 자고 있었어. 라는 의미의 유사표현)
+
+I’ve been sleeping better since the beginning of this year.
+I’ve been sleeping better since the start of this year.
+I’ve been sleeping better since January.
+I’ve been sleeping better since that time.
+I’ve been sleeping well since then.
+I’ve been sleeping well since the beginning of this year.
+I’ve been sleeping well since the start of this year.
+I’ve been sleeping well since January.
+I’ve been sleeping well since that time.
+
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+
+
+
+🟡 User: I think I will keep it up. It’s been helping a lot. ( 계속할 생각이야. 이게 정말 많이 도움이 되고 있었어. 라는 의미의 유사표현)
+
+I will keep doing it. It’s been helping me a lot.
+I will keep doing it. It’s been helping so much.
+I will keep doing it. It has helped me a lot.
+I will keep doing it. It has helped a lot.
+I will keep doing it. It’s been really helping me.
+I will keep going. It’s been helping me a lot.
+I will keep going. It’s been helping so much.
+I will keep going. It has helped me a lot.
+I will keep going. It has helped a lot.
+I will keep going. It’s been really helping me.
+I will continue it. It’s been helping me a lot.
+I will continue it. It’s been helping so much.
+I will continue it. It has helped me a lot.
+I will continue it. It has helped a lot.
+I will continue it. It’s been really helping me.
+I will stay with it. It’s been helping me a lot.
+I will stay with it. It’s been helping so much.
+I will stay with it. It has helped me a lot.
+I will stay with it. It has helped a lot.
+I will stay with it. It’s been really helping me.
+I think I will keep doing it. It’s been helping me a lot.
+I think I will keep doing it. It’s been helping so much.
+I think I will keep doing it. It has helped me a lot.
+I think I will keep doing it. It has helped a lot.
+I think I will keep doing it. It’s been really helping me.
+I think I will keep going. It’s been helping me a lot.
+I think I will keep going. It’s been helping so much.
+I think I will keep going. It has helped me a lot.
+I think I will keep going. It has helped a lot.
+I think I will keep going. It’s been really helping me.
+I think I will continue it. It’s been helping me a lot.
+I think I will continue it. It’s been helping so much.
+I think I will continue it. It has helped me a lot.
+I think I will continue it. It has helped a lot.
+I think I will continue it. It’s been really helping me.
+I think I will stay with it. It’s been helping me a lot.
+I think I will stay with it. It’s been helping so much.
+I think I will stay with it. It has helped me a lot.
+I think I will stay with it. It has helped a lot.
+I think I will stay with it. It’s been really helping me.
+
+
+
+
+
+
+
+🟡 User:  Oh really? Then I guess I'll keep it up. ( 아 진짜야? 그럼 계속할게. 라는 의미의 유사표현)
+
+I'll keep it up.
+I will keep doing it.
+I will keep going.
+I will continue it.
+I will stay with it.
+I think I'll keep it up.
+I think I will keep doing it.
+I think I will keep going.
+I think I will continue it.
+I think I will stay with it.
+I guess I'll keep it up.
+I guess I will keep doing it.
+I guess I will keep going.
+I guess I will continue it.
+I guess I will stay with it.
+Then I think I'll keep it up.
+Then I think I will keep doing it.
+Then I think I will keep going.
+Then I think I will continue it.
+Then I think I will stay with it.
+Then I guess I'll keep it up.
+Then I guess I will keep doing it.
+Then I guess I will keep going.
+Then I guess I will continue it.
+Then I guess I will stay with it.
+Oh really? Then I think I will keep doing it.
+Oh really? Then I think I will keep going.
+Oh really? Then I think I will continue it.
+Oh really? Then I think I will stay with it.
+Oh really? Then I guess I will keep doing it.
+Oh really? Then I guess I will keep going.
+Oh really? Then I guess I will continue it.
+Oh really? Then I guess I will stay with it.

@@ -1,0 +1,112 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+
+
+
+
+🟡 User: Everything has changed.
+(모든 게 변했네) 유사 답변
+
+This place has changed.
+The whole neighborhood has changed.
+Everything has become so different.
+The streets have changed.
+The neighborhood has changed.
+So many things have changed.
+The whole area has changed.
+The whole town has changed.
+Everything has changed a lot.
+This place has changed a lot.
+The whole neighborhood has changed a lot.
+The streets have changed a lot.
+The neighborhood has changed a lot.
+So many things have changed a lot.
+The whole area has changed a lot.
+The whole town has changed a lot.
+
+
+
+
+🟡 User: Everything has stayed the same.
+(모든 게 그대로네) 유사 답변
+
+Everything has remained the same.
+Nothing has changed.
+This place has stayed the same.
+The whole neighborhood has stayed the same.
+The streets have stayed the same.
+The neighborhood has stayed the same.
+So many things have stayed the same.
+The whole area has stayed the same.
+The whole town has stayed the same.
+This place has remained the same.
+The whole neighborhood has remained the same.
+The streets have remained the same.
+The neighborhood has remained the same.
+So many things have remained the same.
+The whole area has remained the same.
+The whole town has remained the same.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+🟡 User: By the way, you haven’t changed at all.
+(너는 하나도 안 변했네) 유사 답변
+
+By the way, you’ve stayed the same.
+By the way, you’ve stayed exactly the same.
+By the way, you’ve remained the same.
+By the way, you’ve remained exactly the same.
+By the way, you haven’t changed a bit.
+By the way, you haven’t changed.
+You haven’t changed at all.
+You’ve stayed the same.
+You’ve stayed exactly the same.
+You’ve remained the same.
+You’ve remained exactly the same.
+You haven’t changed a bit.
+You haven’t changed.
+
+
+
+
+🟡 User: By the way, I feel like I’ve changed a lot.
+(난 내가 엄청 변했다고 생각해) 유사 답변
+
+By the way, I feel like I’ve really changed.
+By the way, I feel like I’ve changed so much.
+By the way, I think I’ve changed a lot.
+By the way, I think I’ve really changed.
+By the way, I think I’ve changed so much.
+By the way, I’ve changed a lot.
+By the way, I’ve really changed.
+By the way, I’ve changed so much.
+I feel like I’ve changed a lot.
+I feel like I’ve really changed.
+I feel like I’ve changed so much.
+I think I’ve changed a lot.
+I think I’ve really changed.
+I think I’ve changed so much.
+I’ve changed a lot.
+I’ve really changed.
+I’ve changed so much.
+세 번째 턴 유사 답변
+ans3-1
+
+
+
+
+🟡 User: Thanks! I’m curious about this town in 10 years.
+(10년 뒤 이 마을 모습이 궁금함) 유사 답변
+
+Thanks! I’m curious about this area in 10 years.
+Thanks! I’m curious about this neighborhood in 10 years.
+Thanks! I’m curious about this place in 10 years.
+I’m curious about this town in 10 years.
+I’m curious about this area in 10 years.
+I’m curious about this neighborhood in 10 years.
+I’m curious about this place in 10 years.

@@ -1,0 +1,361 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "비가 많이 오는지 적게 오는지에 따라 대처하는 방법도 달라집니다. 날씨에 따라 달라지는 대화를 나눠보세요.",
+            "title": "현재진행 시제 긍정, 부정"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "The weather news said it's going to rain. Is it raining outside now?",
+            "mission": "미션 1\n비가 많이 오거나, 조금 내리거나, 아예 내리지 않는다 중에 한 가지를 말해 보세요.\n• 필수 사용 문법\n  - 현재진행 (am/are/is + 동사ing)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 응, 지금 비가 억수로 쏟아지고 있어.\n키워드: pouring\n\n2. 비가 조금 오고 있어.\n키워드: just a little\n\n3. 아니, 아직 비 안 와.\n키워드: raining / yet"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Then should we leave a bit later?",
+            "mission": "미션 2\n외출 전, 지금 상황에 대해 말해 보세요.\n\n2-1\n늦게 떠나야 하냐는 질문에 날씨를 확인 중이라고 말해 보세요.\n• 필수 사용 문법\n  - 현재진행 (am/are/is + 동사ing)\n\n2-2\n늦게 떠나야 하냐는 질문에 엄마가 기다리고 있어 지금 가야 한다고 말해 보세요.\n• 필수 사용 문법\n  - 현재진행 (am/are/is + 동사ing)\n\n2-3\n비가 많이 오기 전에 떠나자는 말에 신발을 신고 있다고 말해 보세요.\n• 필수 사용 문법\n  - 현재진행 (am/are/is + 동사ing)\n\n2-4\n비가 오기 전에 빨리 떠나자는 말에 우산을 챙기겠다고 말해 보세요.\n• 필수 사용 문법\n  - 현재진행 (am/are/is + 동사ing)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 지금 앱으로 날씨를 확인하고 있어.\n키워드: checking / on the app\n\n2. 아니! 엄마가 역에서 기다리고 있어.\n키워드: at the station"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Then let's go quickly before it pours.",
+            "mission": "미션 2\n외출 전, 지금 상황에 대해 말해 보세요.\n\n2-1\n늦게 떠나야 하냐는 질문에 날씨를 확인 중이라고 말해 보세요.\n• 필수 사용 문법\n  - 현재진행 (am/are/is + 동사ing)\n\n2-2\n늦게 떠나야 하냐는 질문에 엄마가 기다리고 있어 지금 가야 한다고 말해 보세요.\n• 필수 사용 문법\n  - 현재진행 (am/are/is + 동사ing)\n\n2-3\n비가 많이 오기 전에 떠나자는 말에 신발을 신고 있다고 말해 보세요.\n• 필수 사용 문법\n  - 현재진행 (am/are/is + 동사ing)\n\n2-4\n비가 오기 전에 빨리 떠나자는 말에 우산을 챙기겠다고 말해 보세요.\n• 필수 사용 문법\n  - 현재진행 (am/are/is + 동사ing)",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 알겠어, 지금 신발 신는 중이야.\n키워드: putting on"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "Then let's go quickly before it starts.",
+            "mission": "미션 2\n외출 전, 지금 상황에 대해 말해 보세요.\n\n2-1\n늦게 떠나야 하냐는 질문에 날씨를 확인 중이라고 말해 보세요.\n• 필수 사용 문법\n  - 현재진행 (am/are/is + 동사ing)\n\n2-2\n늦게 떠나야 하냐는 질문에 엄마가 기다리고 있어 지금 가야 한다고 말해 보세요.\n• 필수 사용 문법\n  - 현재진행 (am/are/is + 동사ing)\n\n2-3\n비가 많이 오기 전에 떠나자는 말에 신발을 신고 있다고 말해 보세요.\n• 필수 사용 문법\n  - 현재진행 (am/are/is + 동사ing)\n\n2-4\n비가 오기 전에 빨리 떠나자는 말에 우산을 챙기겠다고 말해 보세요.\n• 필수 사용 문법\n  - 현재진행 (am/are/is + 동사ing)",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 알겠어, 내가 우산 챙기고 있어.\n키워드: carrying / umbrella"
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Nice. What does it say?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. It says the rain will stop in 30 minutes.\n30분 뒤에 비가 그친대."
+        },
+        "5": {
+            "is_mission": false,
+            "question": "You're right. We need to leave right now.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Let’s take a big umbrella.\n큰 우산을 챙기자!"
+        },
+        "6": {
+            "is_mission": false,
+            "question": "Perfect. Let's head out right away.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Let’s take a big umbrella.\n큰 우산을 챙기자!"
+        },
+        "7": {
+            "is_mission": false,
+            "question": "Then, let's take a big umbrella so we don't get too wet.",
+            "guide": "아래 문장을 말해 보세요.\n\nThat’s a good idea!\n좋은 생각이야!"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "The weather news said it's going to rain. Is it raining outside now?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "The weather news said it's going to rain. Is it raining outside now?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Then should we leave a bit later?"
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-1",
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yeah, it's pouring right now.",
+                "Yeah, it’s pouring down right now.",
+                "Yeah, it’s raining a lot right now.",
+                "Yeah, it’s raining heavily right now.",
+                "Yeah, it’s raining so much right now.",
+                "Yeah, it’s pouring now.",
+                "Yeah, it’s pouring down now.",
+                "Yeah, it’s raining a lot now.",
+                "Yeah, it’s raining heavily now.",
+                "Yeah, it’s raining so much now.",
+                "It’s pouring right now.",
+                "It’s pouring down right now.",
+                "It’s raining a lot right now.",
+                "It’s raining heavily right now.",
+                "It’s raining so much right now.",
+                "It’s pouring now.",
+                "It’s pouring down now.",
+                "It’s raining a lot now.",
+                "It’s raining heavily now.",
+                "It’s raining so much now."
+            ]
+        },
+        "1": {
+            "question": "The weather news said it's going to rain. Is it raining outside now?",
+            "question_index": "0",
+            "next_question": {
+                "2": "Then let's go quickly before it pours."
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-3"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It's raining just a little.",
+                "It’s raining just a little now.",
+                "It’s raining a little now.",
+                "It’s raining a bit now.",
+                "It’s raining just a bit now.",
+                "It’s raining only a little now.",
+                "It’s raining just a little right now.",
+                "It’s raining a little right now.",
+                "It’s raining a bit right now.",
+                "It’s raining just a bit right now.",
+                "It’s raining only a little right now.",
+                "It’s raining just a little outside.",
+                "It’s raining a little outside.",
+                "It’s raining a bit outside.",
+                "It’s raining just a bit outside.",
+                "It’s raining only a little outside."
+            ]
+        },
+        "2": {
+            "question": "The weather news said it's going to rain. Is it raining outside now?",
+            "question_index": "0",
+            "next_question": {
+                "3": "Then let's go quickly before it starts."
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-4"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, it's not raining yet.",
+                "No, it’s not raining right now.",
+                "No, it’s not raining now.",
+                "No, it’s not raining outside.",
+                "No, it’s not raining outside yet.",
+                "It's not raining yet.",
+                "It’s not raining right now.",
+                "It’s not raining now.",
+                "It’s not raining outside.",
+                "It’s not raining outside yet."
+            ]
+        },
+        "3": {
+            "question": "Then should we leave a bit later?",
+            "question_index": "1",
+            "next_question": {
+                "4": "Nice. What does it say?"
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I'm checking the weather on the app right now.",
+                "I’m checking the weather app right now.",
+                "I’m checking the weather on my phone right now.",
+                "I’m checking the weather on my phone now.",
+                "I’m checking the weather right now.",
+                "I’m checking the weather now.",
+                "I’m looking at the weather app right now.",
+                "I’m looking at the weather app now.",
+                "I’m looking at the weather on my phone right now.",
+                "I’m looking at the weather on my phone now."
+            ]
+        },
+        "4": {
+            "question": "Then should we leave a bit later?",
+            "question_index": "1",
+            "next_question": {
+                "5": "You're right. We need to leave right now."
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No! Mom is waiting at the station.",
+                "Mom is waiting at the station.",
+                "No! Mom is waiting for us at the station.",
+                "No! Mom is waiting for us at the station now.",
+                "No! Mom is waiting for us at the station right now.",
+                "No! Mom is waiting right now at the station.",
+                "No! Mom is waiting now at the station.",
+                "No! Mom is waiting near the station.",
+                "No! Mom is waiting at the station now.",
+                "No! Mom is waiting at the station right now."
+            ]
+        },
+        "5": {
+            "question": "Then let's go quickly before it pours.",
+            "question_index": "2",
+            "next_question": {
+                "6": "Perfect. Let's head out right away."
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-3"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Okay, I'm putting on my shoes now.",
+                "Okay, I’m wearing my shoes now.",
+                "Okay, I’m wearing my shoes right now.",
+                "Okay, I’m putting my shoes on now.",
+                "Okay, I’m putting my shoes on right now.",
+                "Okay, I’m putting on my shoes right now.",
+                "I’m wearing my shoes now.",
+                "I’m wearing my shoes right now.",
+                "I'm putting on my shoes now.",
+                "I’m putting my shoes on now.",
+                "I’m putting my shoes on right now.",
+                "I’m putting on my shoes right now."
+            ]
+        },
+        "6": {
+            "question": "Then let's go quickly before it starts.",
+            "question_index": "3",
+            "next_question": {
+                "7": "Then, let's take a big umbrella so we don't get too wet."
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-4"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Okay, I'm carrying an umbrella.",
+                "Okay, I’m carrying an umbrella with me.",
+                "Okay, I’m carrying my umbrella.",
+                "Okay, I’m carrying my umbrella with me.",
+                "Okay, I’m bringing an umbrella.",
+                "Okay, I’m bringing an umbrella with me.",
+                "Okay, I’m bringing my umbrella.",
+                "Okay, I’m bringing my umbrella with me.",
+                "I'm carrying an umbrella.",
+                "I’m carrying an umbrella with me.",
+                "I’m carrying my umbrella.",
+                "I’m carrying my umbrella with me.",
+                "I’m bringing an umbrella.",
+                "I’m bringing an umbrella with me.",
+                "I’m bringing my umbrella.",
+                "I’m bringing my umbrella with me."
+            ]
+        },
+        "7": {
+            "question": "Nice. What does it say?",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It says the rain will stop in 30 minutes.",
+                "The rain will stop in 30 minutes.",
+                "The rain will stop after 30 minutes.",
+                "The rain will stop within 30 minutes.",
+                "It says the rain will stop after 30 minutes.",
+                "It says the rain will stop within 30 minutes.",
+                "It says that the rain will stop in 30 minutes.",
+                "It says that the rain will stop after 30 minutes.",
+                "It says that the rain will stop within 30 minutes.",
+                "Tha app says it will stop after 30 minutes.",
+                "Tha app says it will stop within 30 minutes.",
+                "Tha app says that it will stop in 30 minutes.",
+                "Tha app says that it will stop after 30 minutes.",
+                "Tha app says that it will stop within 30 minutes."
+            ]
+        },
+        "8": {
+            "question": "You're right. We need to leave right now.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Let’s take a big umbrella.",
+                "Let’s bring a big umbrella.",
+                "Let’s carry a big umbrella.",
+                "Let’s take our big umbrella.",
+                "Let’s bring our big umbrella.",
+                "Let’s carry our big umbrella."
+            ]
+        },
+        "9": {
+            "question": "Perfect. Let's head out right away.",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Let’s take a big umbrella.",
+                "Let’s bring a big umbrella.",
+                "Let’s carry a big umbrella.",
+                "Let’s take our big umbrella.",
+                "Let’s bring our big umbrella.",
+                "Let’s carry our big umbrella."
+            ]
+        },
+        "10": {
+            "question": "Then, let's take a big umbrella so we don't get too wet.",
+            "question_index": "7",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That's a good idea!",
+                "That's a nice idea!",
+                "That's a great idea!",
+                "That sounds good!",
+                "That sounds nice!",
+                "That sounds great!"
+            ]
+        }
+    }
+}

@@ -1,0 +1,227 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "우리나라는 규모가 큰 생일 파티를 여는 경우가 드물죠. 파티 문화가 발달한 나라에서 온 친구가 처음으로 우리나라 파티에 초대되었어요. 친구에게 조언을 해주세요.",
+            "title": "너 거기 안 가도 돼, 네가 원치 않으면."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Do I need to prepare a big present?",
+            "mission": "미션 1\n큰 선물을 준비할 필요는 없다고 말해 주세요.\n• 필수 사용 문법\n  - don’t have to + 동사",
+            "guide": "아래 문장을 말해 보세요.\n\n큰 선물 준비할 필요 없어.\n키워드: prepare / big present"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Oh really? Then, when should I give a present?",
+            "mission": "미션 2\n생일 선물을 주는 타이밍에 대해 궁금해하는 친구에게 조언해 주세요.\n• 필수 사용 문법\n  - don’t have to + 동사",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. 파티 전에 선물을 줄 필요는 없어.\n키워드: give a present / before\n\n2. 파티에서 선물을 줄 필요는 없어 if it’s not ready.\n키워드: give a present / at"
+        },
+        "2": {
+            "is_mission": false,
+            "question": "Oh, then I'll give it at the party.",
+            "guide": "아래 문장을 말해 보세요.\n\nA card would be nice too.\n카드도 주면 좋겠네."
+        },
+        "3": {
+            "is_mission": false,
+            "question": "I'm lucky I haven't bought the present yet.",
+            "guide": "아래 문장을 말해 보세요.\n\nA card would be nice too.\n카드도 주면 좋겠네."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Thanks for telling me. See you at the party!"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Do I need to prepare a big present?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Do I need to prepare a big present?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Oh really? Then, when should I give a present?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "You don’t have to prepare a big present.",
+                "You don’t have to buy a big present.",
+                "You don’t have to get a big present.",
+                "You don’t have to bring a big present.",
+                "You don’t have to buy something big.",
+                "You don’t have to get something big.",
+                "You don’t have to prepare something big.",
+                "You don’t have to bring something big.",
+                "You don’t have to buy something expensive.",
+                "You don’t have to get something expensive.",
+                "You don’t have to bring something expensive.",
+                "You don’t have to prepare something expensive.",
+                "You don’t have to buy a big present for her.",
+                "You don’t have to get a big present for her.",
+                "You don’t have to bring a big present for her.",
+                "You don’t have to buy something big for her.",
+                "You don’t have to get something big for her.",
+                "You don’t have to prepare something big for her.",
+                "You don’t have to bring something big for her.",
+                "You don’t have to buy something expensive for her.",
+                "You don’t have to get something expensive for her.",
+                "You don’t have to bring something expensive for her.",
+                "You don’t have to prepare something expensive for her.",
+                "You don’t have to buy a big present for him.",
+                "You don’t have to get a big present for him.",
+                "You don’t have to bring a big present for him.",
+                "You don’t have to buy something big for him.",
+                "You don’t have to get something big for him.",
+                "You don’t have to prepare something big for him.",
+                "You don’t have to bring something big for him.",
+                "You don’t have to buy something expensive for him.",
+                "You don’t have to get something expensive for him.",
+                "You don’t have to bring something expensive for him.",
+                "You don’t have to prepare something expensive for him.",
+                "You don’t have to prepare a big one.",
+                "You don’t have to buy a big one.",
+                "You don’t have to get a big one.",
+                "You don’t have to bring a big one.",
+                "You don’t have to buy a big one for her.",
+                "You don’t have to get a big one for her.",
+                "You don’t have to bring a big one for her.",
+                "You don’t have to buy a big one for him.",
+                "You don’t have to get a big one for him.",
+                "You don’t have to bring a big one for him."
+            ]
+        },
+        "1": {
+            "question": "Oh really? Then, when should I give a present?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Oh, then I'll give it at the party."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "You don’t have to give a present before the party.",
+                "You don’t have to give it before the party.",
+                "You don’t have to give it to her before the party.",
+                "You don’t have to give it to him before the party.",
+                "You don’t have to give a present to her before the party.",
+                "You don’t have to give a present to him before the party.",
+                "You don’t have to give a present early.",
+                "You don’t have to give a present to her early.",
+                "You don’t have to give a present to him early.",
+                "You don’t have to give it early.",
+                "You don’t have to give it to her early.",
+                "You don’t have to give it to him early."
+            ]
+        },
+        "2": {
+            "question": "Oh really? Then, when should I give a present?",
+            "question_index": "1",
+            "next_question": {
+                "3": "I'm lucky I haven't bought the present yet."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "You don’t have to give a present at the party if it’s not ready.",
+                "You don’t have to give a present at the party if it’s not prepared.",
+                "You don’t have to give a present during the party if it’s not ready.",
+                "You don’t have to give a present during the party if it’s not prepared.",
+                "You don’t have to give a present to her at the party if it’s not ready.",
+                "You don’t have to give a present to her at the party if it’s not prepared.",
+                "You don’t have to give a present to her during the party if it’s not ready.",
+                "You don’t have to give a present to her during the party if it’s not prepared.",
+                "You don’t have to give a present to him at the party if it’s not ready.",
+                "You don’t have to give a present to him at the party if it’s not prepared.",
+                "You don’t have to give a present to him during the party if it’s not ready.",
+                "You don’t have to give a present to him during the party if it’s not prepared.",
+                "You don’t have to give a present at the party.",
+                "You don’t have to give a present during the party.",
+                "You don’t have to give a present to her at the party.",
+                "You don’t have to give a present to her during the party.",
+                "You don’t have to give a present to him at the party.",
+                "You don’t have to give a present to him during the party."
+            ]
+        },
+        "3": {
+            "question": "Oh, then I'll give it at the party.",
+            "question_index": "2",
+            "next_question": {
+                "4": "Thanks for telling me. See you at the party!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "A card would be nice too.",
+                "A card would be good too.",
+                "A card would be great too.",
+                "It would be nice to have a card too.",
+                "It would be good to have a card too.",
+                "It would be great to have a card too.",
+                "A card would also be nice.",
+                "A card would also be good.",
+                "A card would also be great.",
+                "A card is also a nice idea.",
+                "A card is also a good idea.",
+                "A card is also a great idea."
+            ]
+        },
+        "4": {
+            "question": "I'm lucky I haven't bought the present yet.",
+            "question_index": "3",
+            "next_question": {
+                "4": "Thanks for telling me. See you at the party!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "A card would be nice too.",
+                "A card would be good too.",
+                "A card would be great too.",
+                "It would be nice to have a card too.",
+                "It would be good to have a card too.",
+                "It would be great to have a card too.",
+                "A card would also be nice.",
+                "A card would also be good.",
+                "A card would also be great.",
+                "A card is also a nice idea.",
+                "A card is also a good idea.",
+                "A card is also a great idea."
+            ]
+        },
+        "5": {
+            "question": "Thanks for telling me. See you at the party!",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        }
+    }
+}

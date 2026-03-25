@@ -1,0 +1,324 @@
+{
+    "question_info": {
+        "0": {
+            "is_mission": true,
+            "question": "You seem much healthier these days.",
+            "mission": "미션 1\n특정 시점부터 건강을 위해 해오고 있는 일에 관해 말해 보세요.\n• 필수 사용 문법\n  - have been 동사ing + since 시점",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 지난달부터 다른 운동을 해오고 있어.\n키워드: trying / workouts / last month\n\n2. 올해 초부터 커피를 덜 마셔오고 있었어.\n키워드: drinking less coffee / beginning of this year"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Nice! Have you been doing anything regularly?",
+            "mission": "미션 2\n지속되고 있는 행동 혹은 느낌에 대해 말해 보세요.\n\n2-1\n지난주부터 꾸준히 달리고 있다고 말해 보세요.\n• 필수 사용 문법\n  - have been 동사ing + since 시점\n\n2-2\n그때(올해 초)부터 잠을 더 잘 자고 있다고 말해 보세요.\n• 필수 사용 문법\n  - have been 동사ing + since 시점",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 지난주부터 매일 아침 계속 달리고 있어.\n키워드: running / last month"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "That's impressive. Have you noticed any difference?",
+            "mission": "미션 2\n지속되고 있는 행동 혹은 느낌에 대해 말해 보세요.\n\n2-1\n지난주부터 꾸준히 달리고 있다고 말해 보세요.\n• 필수 사용 문법\n  - have been 동사ing + since 시점\n\n2-2\n그때(올해 초)부터 잠을 더 잘 자고 있다고 말해 보세요.\n• 필수 사용 문법\n  - have been 동사ing + since 시점",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 그때 이후로 잠을 더 잘 자고 있었어.\n키워드: sleeping better / since then"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "No wonder you look so energetic.",
+            "mission": "미션 3\n건강을 위해 하고 있는 행동을 지속할 거라고 말해보세요.\n\n3-1\n운동을 계속할 거라고 말해 보세요.\n• 필수 사용 문법\n  - 조동사 will\n\n3-2\n현재 수준으로 커피를 계속 마셔야겠다고 말해 보세요.\n• 필수 사용 문법\n  - 조동사 will",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1.  계속할 생각이야. It’s been helping a lot.\n키워드: think / keep it up"
+        },
+        "4": {
+            "is_mission": true,
+            "question": "No wonder you look so energetic.",
+            "mission": "미션 3\n건강을 위해 하고 있는 행동을 지속할 거라고 말해보세요.\n\n3-1\n운동을 계속할 거라고 말해 보세요.\n• 필수 사용 문법\n  - 조동사 will\n\n3-2\n현재 수준으로 커피를 계속 마셔야겠다고 말해 보세요.\n• 필수 사용 문법\n  - 조동사 will",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Oh really? 그럼 계속할게.\n키워드: guess / keep it up"
+        },
+        "5": {
+            "is_mission": false,
+            "question": "Sounds great! I'll give it a try."
+        },
+        "6": {
+            "is_mission": false,
+            "question": "Haha, I need coffee at work, so it’s hard for me! Anyway, good luck with it!",
+            "guide": "",
+            "essential_word": [
+                ""
+            ]
+        },
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "건강을 유지하려면 무엇이든 지속적으로 해야 해요. 어떤 일들을 지속적으로 해야 건강해질 수 있는지 대화를 나눠 보세요.",
+            "title": "시제 짬뽕 대환장 파티"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "0": {
+            "question": "You seem much healthier these days.",
+            "question_index": "0",
+            "next_question": {
+                "1": "Nice! Have you been doing anything regularly?"
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’ve been trying different workouts since last month.",
+                "I’ve been exercising since last month.",
+                "I’ve been exercising a lot since last month.",
+                "I’ve been doing exercise since last month.",
+                "I’ve been doing different exercises since last month.",
+                "I’ve been doing workouts since last month.",
+                "I’ve been doing different workouts since last month.",
+                "I’ve been trying exercise since last month.",
+                "I’ve been trying new exercises since last month.",
+                "I’ve been working out since last month.",
+                "I’ve been working out a lot since last month."
+            ]
+        },
+        "1": {
+            "question": "You seem much healthier these days.",
+            "question_index": "0",
+            "next_question": {
+                "2": "That's impressive. Have you noticed any difference?"
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’ve been drinking less coffee since the beginning of this year.",
+                "I’ve been drinking less coffee since the start of this year.",
+                "I’ve been drinking less coffee since January.",
+                "I’ve been drinking less coffee since this year.",
+                "I’ve been drinking little coffee since the start of this year.",
+                "I’ve been drinking little coffee since January.",
+                "I’ve been drinking little coffee since this year.",
+                "I’ve been cutting down on coffee since the beginning of this year.",
+                "I’ve been cutting down on coffee since January.",
+                "I’ve been cutting down on coffee since this year."
+            ]
+        },
+        "2": {
+            "question": "Nice! Have you been doing anything regularly?",
+            "question_index": "1",
+            "next_question": {
+                "3": "No wonder you look so energetic."
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "3-1"
+            ],
+            "cleared_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’ve been running every morning since last week.",
+                "I’ve been running since last week.",
+                "I've been jogging since last week.",
+                "I've been jogging every morning since last week.",
+                "I've been going for a run since last week.",
+                "I've been going for a run every morning since last week.",
+                "I've been running in the morning every day since last week.",
+                "I've been running outside every morning since last week."
+            ]
+        },
+        "3": {
+            "question": "That's impressive. Have you noticed any difference?",
+            "question_index": "2",
+            "next_question": {
+                "4": "No wonder you look so energetic."
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "3-2"
+            ],
+            "cleared_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’ve been sleeping better since then.",
+                "I’ve been sleeping better since the beginning of this year.",
+                "I’ve been sleeping better since the start of this year.",
+                "I’ve been sleeping better since January.",
+                "I’ve been sleeping better since that time.",
+                "I’ve been sleeping well since then.",
+                "I’ve been sleeping well since the beginning of this year.",
+                "I’ve been sleeping well since the start of this year.",
+                "I’ve been sleeping well since January.",
+                "I’ve been sleeping well since that time."
+            ]
+        },
+        "4": {
+            "question": "No wonder you look so energetic.",
+            "question_index": "3",
+            "next_question": {
+                "5": "Sounds great! I'll give it a try."
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "3-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I think I will keep it up. It’s been helping a lot.",
+                "I will keep doing it. It’s been helping me a lot.",
+                "I will keep doing it. It’s been helping so much.",
+                "I will keep doing it. It has helped me a lot.",
+                "I will keep doing it. It has helped a lot.",
+                "I will keep doing it. It’s been really helping me.",
+                "I will keep going. It’s been helping me a lot.",
+                "I will keep going. It’s been helping so much.",
+                "I will keep going. It has helped me a lot.",
+                "I will keep going. It has helped a lot.",
+                "I will keep going. It’s been really helping me.",
+                "I will continue it. It’s been helping me a lot.",
+                "I will continue it. It’s been helping so much.",
+                "I will continue it. It has helped me a lot.",
+                "I will continue it. It has helped a lot.",
+                "I will continue it. It’s been really helping me.",
+                "I will stay with it. It’s been helping me a lot.",
+                "I will stay with it. It’s been helping so much.",
+                "I will stay with it. It has helped me a lot.",
+                "I will stay with it. It has helped a lot.",
+                "I will stay with it. It’s been really helping me.",
+                "I think I will keep doing it. It’s been helping me a lot.",
+                "I think I will keep doing it. It’s been helping so much.",
+                "I think I will keep doing it. It has helped me a lot.",
+                "I think I will keep doing it. It has helped a lot.",
+                "I think I will keep doing it. It’s been really helping me.",
+                "I think I will keep going. It’s been helping me a lot.",
+                "I think I will keep going. It’s been helping so much.",
+                "I think I will keep going. It has helped me a lot.",
+                "I think I will keep going. It has helped a lot.",
+                "I think I will keep going. It’s been really helping me.",
+                "I think I will continue it. It’s been helping me a lot.",
+                "I think I will continue it. It’s been helping so much.",
+                "I think I will continue it. It has helped me a lot.",
+                "I think I will continue it. It has helped a lot.",
+                "I think I will continue it. It’s been really helping me.",
+                "I think I will stay with it. It’s been helping me a lot.",
+                "I think I will stay with it. It’s been helping so much.",
+                "I think I will stay with it. It has helped me a lot.",
+                "I think I will stay with it. It has helped a lot.",
+                "I think I will stay with it. It’s been really helping me."
+            ]
+        },
+        "5": {
+            "question": "No wonder you look so energetic.",
+            "question_index": "4",
+            "next_question": {
+                "6": "Haha, I need coffee at work, so it’s hard for me! Anyway, good luck with it!"
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "3-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh really? Then I guess I'll keep it up.",
+                "I'll keep it up.",
+                "I will keep doing it.",
+                "I will keep going.",
+                "I will continue it.",
+                "I will stay with it.",
+                "I think I'll keep it up.",
+                "I think I will keep doing it.",
+                "I think I will keep going.",
+                "I think I will continue it.",
+                "I think I will stay with it.",
+                "I guess I'll keep it up.",
+                "I guess I will keep doing it.",
+                "I guess I will keep going.",
+                "I guess I will continue it.",
+                "I guess I will stay with it.",
+                "Then I think I'll keep it up.",
+                "Then I think I will keep doing it.",
+                "Then I think I will keep going.",
+                "Then I think I will continue it.",
+                "Then I think I will stay with it.",
+                "Then I guess I'll keep it up.",
+                "Then I guess I will keep doing it.",
+                "Then I guess I will keep going.",
+                "Then I guess I will continue it.",
+                "Then I guess I will stay with it.",
+                "Oh really? Then I think I will keep doing it.",
+                "Oh really? Then I think I will keep going.",
+                "Oh really? Then I think I will continue it.",
+                "Oh really? Then I think I will stay with it.",
+                "Oh really? Then I guess I will keep doing it.",
+                "Oh really? Then I guess I will keep going.",
+                "Oh really? Then I guess I will continue it.",
+                "Oh really? Then I guess I will stay with it."
+            ]
+        },
+        "6": {
+            "question": "No wonder you look so energetic.",
+            "question_index": "4",
+            "next_question": {
+                "6": "Haha, I need coffee at work, so it’s hard for me! Anyway, good luck with it!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                ""
+            ]
+        },
+        "7": {
+            "question": "Haha, I need coffee at work, so it’s hard for me! Anyway, good luck with it!",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        },
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "You seem much healthier these days."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "6_1": {
+            "question": "Haha, I need coffee at work, so it’s hard for me! Anyway, good luck with it!",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                ""
+            ]
+        }
+    }
+}

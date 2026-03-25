@@ -1,0 +1,274 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "금요일 저녁에 친구와 오붓한 저녁을 즐기려고 해요. 어떤 식당으로 갈지, 왜 그 식당을 선호하는지 대화를 나눠 보세요.",
+            "title": "저는 긴 줄 기다리는 거 안 좋아해요."
+        },
+        "0": {
+            "is_mission": false,
+            "question": "Are you free this Friday evening?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Yes, I’d love to go out for dinner.\n응, 저녁 먹으러 나가고 싶어."
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Great! Do you have any place in mind?",
+            "mission": "미션 1\n어떤 식당을 선호하는지 말해 보세요.\n• 필수 사용 문법\n  - prefer + to 동사/동사ing",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 나는 조용한 식당에서 먹는 것을 선호해.\n키워드: eat / at / quiet restaurant\n\n2. 나는 중식당에서 먹는 것을 선호해.\n키워드: eat / at / Chinese restaurant\n\n3. 나는 해산물 식당에서 먹는 것을 선호해.\n키워드: eat / at / seafood restaurant"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Good idea. Should we try the new Italian restaurant?",
+            "mission": "미션 2\n식당 또는 음식에 대해 평소 어떤 취향이 있는지 말해 보세요.\n• 필수 사용 문법\n  - like + to 동사/동사ing",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Sure, 나는 새로운 음식 시도하는 걸 좋아해.\n키워드: try / new dishes"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "Great choice. Should we order dumplings and fried rice?",
+            "mission": "미션 2\n식당 또는 음식에 대해 평소 어떤 취향이 있는지 말해 보세요.\n• 필수 사용 문법\n  - like + to 동사/동사ing",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Yes, 나는 다양한 음식을 나눠 먹는 걸 좋아해.\n키워드: share / a variety of / dishes"
+        },
+        "4": {
+            "is_mission": true,
+            "question": "Great idea. Should we go to the one by the beach?",
+            "mission": "미션 2\n식당 또는 음식에 대해 평소 어떤 취향이 있는지 말해 보세요.\n• 필수 사용 문법\n  - like + to 동사/동사ing",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Yes, 나는 거기에서 신선한 생선 요리 먹는 걸 좋아해.\n키워드: eat / fresh fish / there"
+        },
+        "5": {
+            "is_mission": true,
+            "question": "Perfect, let's book a table then.",
+            "mission": "미션 3\n식당에서 오래 줄서는 것을 싫어한다고 말해 보세요.\n• 필수 사용 문법\n  - hate + to 동사/동사ing",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Sounds good. 나는 오래 기다리는 걸 싫어해 without a reservation.\n키워드: wait / too long"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Are you free this Friday evening?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Are you free this Friday evening?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Great! Do you have any place in mind?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, I’d love to go out for dinner.",
+                "I’d love to go out for dinner.",
+                "Yes, I’d love to eat out tonight.",
+                "Yes, I’d love to eat out for dinner.",
+                "Yes, I’d love to eat out.",
+                "Yes, I’d love to eat dinner out.",
+                "Yes, I’d love to go out for dinner tonight.",
+                "Yes, I’d like to go out for dinner.",
+                "Yes, I’d like to eat out tonight.",
+                "Yes, I’d like to eat out for dinner.",
+                "Yes, I’d like to eat out.",
+                "Yes, I’d like to eat dinner out.",
+                "Yes, I’d like to go out for dinner tonight."
+            ]
+        },
+        "1": {
+            "question": "Great! Do you have any place in mind?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Good idea. Should we try the new Italian restaurant?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I prefer to eat at a quiet restaurant.",
+                "I prefer eating at a quiet restaurant.",
+                "I prefer to eat at a quiet place.",
+                "I prefer eating at a quiet place.",
+                "I prefer to eat at a calm restaurant.",
+                "I prefer eating at a calm restaurant.",
+                "I prefer to eat somewhere quiet.",
+                "I prefer eating somewhere quiet.",
+                "I prefer to go to a quiet restaurant.",
+                "I prefer going to a quiet restaurant."
+            ]
+        },
+        "2": {
+            "question": "Great! Do you have any place in mind?",
+            "question_index": "1",
+            "next_question": {
+                "3": "Great choice. Should we order dumplings and fried rice?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I prefer to eat at a Chinese restaurant.",
+                "I prefer eating at a Chinese restaurant.",
+                "I prefer to go to a Chinese restaurant.",
+                "I prefer going to a Chinese restaurant.",
+                "I prefer to eat Chinese food.",
+                "I prefer eating Chinese food.",
+                "I prefer to have dinner at a Chinese restaurant.",
+                "I prefer having dinner at a Chinese restaurant.",
+                "I prefer to eat Chinese dishes.",
+                "I prefer eating Chinese dishes.",
+                "I prefer to eat out at a Chinese restaurant.",
+                "I prefer eating out at a Chinese restaurant."
+            ]
+        },
+        "3": {
+            "question": "Great! Do you have any place in mind?",
+            "question_index": "1",
+            "next_question": {
+                "4": "Great idea. Should we go to the one by the beach?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I prefer to eat at a seafood restaurant.",
+                "I prefer eating at a seafood restaurant.",
+                "I prefer to go to a seafood restaurant.",
+                "I prefer going to a seafood restaurant.",
+                "I prefer to eat seafood.",
+                "I prefer eating seafood.",
+                "I prefer to have dinner at a seafood restaurant.",
+                "I prefer having dinner at a seafood restaurant.",
+                "I prefer to eat seafood dishes.",
+                "I prefer eating seafood dishes.",
+                "I prefer to eat out at a seafood restaurant.",
+                "I prefer eating out at a seafood restaurant."
+            ]
+        },
+        "4": {
+            "question": "Good idea. Should we try the new Italian restaurant?",
+            "question_index": "2",
+            "next_question": {
+                "5": "Perfect, let's book a table then."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Sure, I like to try new dishes.",
+                "I like to try new dishes.",
+                "I like trying new dishes.",
+                "Sure, I like trying new dishes.",
+                "Sure, I like to eat new dishes.",
+                "Sure, I like eating new dishes.",
+                "Sure, I like to try new foods.",
+                "Sure, I like trying new foods.",
+                "Sure, I like to try different meals.",
+                "Sure, I like trying different meals.",
+                "Sure, I like to try something new.",
+                "Sure, I like trying something new."
+            ]
+        },
+        "5": {
+            "question": "Great choice. Should we order dumplings and fried rice?",
+            "question_index": "3",
+            "next_question": {
+                "5": "Perfect, let's book a table then."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, I like to share a variety of dishes.",
+                "I like to share a variety of dishes.",
+                "I like sharing a variety of dishes.",
+                "Yes, I like sharing a variety of dishes.",
+                "Yes, I like to share different dishes.",
+                "Yes, I like sharing different dishes.",
+                "Yes, I like to share different foods.",
+                "Yes, I like sharing different foods.",
+                "Yes, I like to share various foods.",
+                "Yes, I like sharing various foods.",
+                "Yes, I like to share various dishes.",
+                "Yes, I like sharing various dishes.",
+                "Yes, I like to share a variety of foods.",
+                "Yes, I like to share a variety of foods.",
+                "Yes, I like to share many dishes.",
+                "Yes, I like sharing many dishes.",
+                "Yes, I like to share many foods.",
+                "Yes, I like sharing many foods."
+            ]
+        },
+        "6": {
+            "question": "Great idea. Should we go to the one by the beach?",
+            "question_index": "4",
+            "next_question": {
+                "5": "Perfect, let's book a table then."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, I like to eat fresh fish there.",
+                "I like to eat fresh fish there.",
+                "I like eating fresh fish there.",
+                "Yes, I like eating fresh fish there.",
+                "Yes, I like to eat fresh seafood there.",
+                "Yes, I like eating fresh seafood there.",
+                "Yes, I like to have fresh fish there.",
+                "Yes, I like having fresh fish there.",
+                "Yes, I like to have fresh seafood there.",
+                "Yes, I like having fresh seafood there.",
+                "Yes, I like to enjoy fresh fish there.",
+                "Yes, I like enjoying fresh fish there.",
+                "Yes, I like to enjoy fresh seafood there.",
+                "Yes, I like enjoying fresh seafood there."
+            ]
+        },
+        "7": {
+            "question": "Perfect, let's book a table then.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Sounds good. I hate waiting too long without a reservation.",
+                "I hate waiting too long without a reservation.",
+                "I hate to wait too long without a reservation.",
+                "I hate waiting too long.",
+                "I hate to wait too long.",
+                "Sounds good. I hate to wait too long without a reservation.",
+                "Sounds good. I hate waiting too long.",
+                "Sounds good. I hate to wait too long.",
+                "Sounds good. I hate to wait too much.",
+                "Sounds good. I hate waiting too much.",
+                "Sounds good. I hate to stand in line without reservation.",
+                "Sounds good. I hate standing in line without reservation.",
+                "Sounds good. I hate to wait in line without reservation.",
+                "Sounds good. I hate waiting in line without reservation.",
+                "Sounds good. I hate to wait too much without reservation.",
+                "Sounds good. I hate waiting too much without reservation."
+            ]
+        }
+    }
+}

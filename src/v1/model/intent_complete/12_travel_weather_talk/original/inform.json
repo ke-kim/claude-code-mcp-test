@@ -1,0 +1,384 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "요즘 긴 명절 연휴에 해외여행을 가는 사람들이 많이 늘고 있어요. 연휴를 앞두고 어느 나라로 여행을 갈지 그리고 여행지의 기후와 날씨를 알아보는 대화를 나눠 보세요.",
+            "title": "이거 네 재킷이야?"
+        },
+        "0": {
+            "is_mission": false,
+            "question": "Where would you like to travel during the long holiday?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. I want to go to Alaska.\n알래스카에 가고 싶어요.\n\n2. I want to go to Mongolia.\n몽골에 가고 싶어요.\n\n3. I want to go to Bali.\n발리에 가고 싶어요.\n\n4. I want to go to New York.\n뉴욕에 가고 싶어요."
+        },
+        "1": {
+            "is_mission": true,
+            "question": "I've been there. Let me know if you want to know about it.",
+            "mission": "미션 1\n여행지가 아름다웠는지, 즐거웠는지 질문해 보세요.\n• 필수 사용 문법\n  - Was it ~?",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. 아름다웠어요 when you were there?\n키워드: beautiful"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "I've been there. Let me know if you want to know about it.",
+            "mission": "미션 1\n여행지가 아름다웠는지, 즐거웠는지 질문해 보세요.\n• 필수 사용 문법\n  - Was it ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 거기 신났어요?\n키워드: exciting"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "I've been there. Let me know if you want to know about it.",
+            "mission": "미션 1\n여행지가 아름다웠는지, 즐거웠는지 질문해 보세요.\n• 필수 사용 문법\n  - Was it ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 편히 쉴 수 있었어요?\n키워드: relaxing / for you"
+        },
+        "4": {
+            "is_mission": true,
+            "question": "I've been there. Let me know if you want to know about it.",
+            "mission": "미션 1\n여행지가 아름다웠는지, 즐거웠는지 질문해 보세요.\n• 필수 사용 문법\n  - Was it ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 재미있었어요?\n키워드: fun / for you"
+        },
+        "5": {
+            "is_mission": true,
+            "question": "Yes, it was beautiful. The mountains and snow were amazing.",
+            "mission": "미션 2\n지금은 여행지 날씨가 어떤지 질문해 보세요.\n• 필수 사용 문법\n  - Is the weather ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 거기 지금 날씨 좋아요?\n키워드: weather / there"
+        },
+        "6": {
+            "is_mission": true,
+            "question": "Yes, it was exciting. The wide land was amazing.",
+            "mission": "미션 2\n지금은 여행지 날씨가 어떤지 질문해 보세요.\n• 필수 사용 문법\n  - Is the weather ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 거기 지금 날씨 좋아요?\n키워드: weather / there"
+        },
+        "7": {
+            "is_mission": true,
+            "question": "Yes, it was very relaxing. The ocean and the beach were so clean.",
+            "mission": "미션 2\n지금은 여행지 날씨가 어떤지 질문해 보세요.\n• 필수 사용 문법\n  - Is the weather ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 거기 지금 날씨 좋아요?\n키워드: weather / there"
+        },
+        "8": {
+            "is_mission": true,
+            "question": "Yes, it was fun. The city was full of energy.",
+            "mission": "미션 2\n지금은 여행지 날씨가 어떤지 질문해 보세요.\n• 필수 사용 문법\n  - Is the weather ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 거기 지금 날씨 좋아요?\n키워드: weather / there"
+        },
+        "9": {
+            "is_mission": false,
+            "question": "It is very cold, with highs around 6°C and lows near -5°C."
+        },
+        "10": {
+            "is_mission": false,
+            "question": "It is mild and sunny these days."
+        },
+        "11": {
+            "is_mission": false,
+            "question": "It is hot and humid, but also very lively."
+        },
+        "12": {
+            "is_mission": false,
+            "question": "It is mild and cool, with highs around 14–18°C"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Where would you like to travel during the long holiday?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Where would you like to travel during the long holiday?",
+            "question_index": "0",
+            "next_question": {
+                "1": "I've been there. Let me know if you want to know about it."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I want to go to Alaska.",
+                "I want to visit Alaska.",
+                "I'd like to go to Alaska.",
+                "I'd like to visit Alaska.",
+                "I want to take a trip to Alaska."
+            ]
+        },
+        "1": {
+            "question": "Where would you like to travel during the long holiday?",
+            "question_index": "0",
+            "next_question": {
+                "2": "I've been there. Let me know if you want to know about it."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I want to go to Mongolia.",
+                "I want to visit Mongolia.",
+                "I'd like to go to Mongolia.",
+                "I'd like to visit Mongolia.",
+                "I want to take a trip to Mongolia."
+            ]
+        },
+        "2": {
+            "question": "Where would you like to travel during the long holiday?",
+            "question_index": "0",
+            "next_question": {
+                "3": "I've been there. Let me know if you want to know about it."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I want to go to Bali.",
+                "I want to visit Bali.",
+                "I'd like to go to Bali.",
+                "I'd like to visit Bali.",
+                "I want to take a trip to Bali."
+            ]
+        },
+        "3": {
+            "question": "Where would you like to travel during the long holiday?",
+            "question_index": "0",
+            "next_question": {
+                "4": "I've been there. Let me know if you want to know about it."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I want to go to New York.",
+                "I want to visit New York.",
+                "I'd like to go to New York.",
+                "I'd like to visit New York.",
+                "I want to take a trip to New York."
+            ]
+        },
+        "4": {
+            "question": "I've been there. Let me know if you want to know about it.",
+            "question_index": "1",
+            "next_question": {
+                "5": "Yes, it was beautiful. The mountains and snow were amazing."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Was it beautiful when you were there?",
+                "Was it beautiful there?",
+                "Was it nice there?",
+                "Was it amazing there?",
+                "Was it wonderful there?",
+                "Was it nice when you were there?",
+                "Was it amazing when you were there?",
+                "Was it wonderful when you were there?"
+            ]
+        },
+        "5": {
+            "question": "I've been there. Let me know if you want to know about it.",
+            "question_index": "2",
+            "next_question": {
+                "6": "Yes, it was exciting. The wide land was amazing."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Was it exciting there?",
+                "Was it exciting for you?",
+                "Was it exciting for you there?",
+                "Was it enjoyable there?",
+                "Was it enjoyable for you?",
+                "Was it enjoyable for you there?",
+                "Was it fun for you?",
+                "Was it fun there?",
+                "Was it fun for you there?"
+            ]
+        },
+        "6": {
+            "question": "I've been there. Let me know if you want to know about it.",
+            "question_index": "3",
+            "next_question": {
+                "7": "Yes, it was very relaxing. The ocean and the beach were so clean."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Was it relaxing for you?",
+                "Was it relaxing there?",
+                "Was it relaxing for you there?",
+                "Was it relaxing when you were there?",
+                "Was it peaceful for you?",
+                "Was it peaceful there?",
+                "Was it peaceful for you there?",
+                "Was it peaceful when you were there?",
+                "Was it comfortable for you?",
+                "Was it comfortable there?",
+                "Was it comfortable for you there?",
+                "Was it comfortable when you were there?"
+            ]
+        },
+        "7": {
+            "question": "I've been there. Let me know if you want to know about it.",
+            "question_index": "4",
+            "next_question": {
+                "8": "Yes, it was fun. The city was full of energy."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Was it exciting there?",
+                "Was it exciting for you?",
+                "Was it exciting for you there?",
+                "Was it enjoyable there?",
+                "Was it enjoyable for you?",
+                "Was it enjoyable for you there?",
+                "Was it fun for you?",
+                "Was it fun there?",
+                "Was it fun for you there?"
+            ]
+        },
+        "8": {
+            "question": "Yes, it was beautiful. The mountains and snow were amazing.",
+            "question_index": "5",
+            "next_question": {
+                "9": "It is very cold, with highs around 6°C and lows near -5°C."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Is the weather nice there now?",
+                "Is the weather good there now?",
+                "Is the weather okay there now?",
+                "Is the weather nice there?",
+                "Is the weather good there?",
+                "Is the weather okay there?"
+            ]
+        },
+        "9": {
+            "question": "Yes, it was exciting. The wide land was amazing.",
+            "question_index": "6",
+            "next_question": {
+                "10": "It is mild and sunny these days."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Is the weather nice there now?",
+                "Is the weather good there now?",
+                "Is the weather okay there now?",
+                "Is the weather nice there?",
+                "Is the weather good there?",
+                "Is the weather okay there?"
+            ]
+        },
+        "10": {
+            "question": "Yes, it was very relaxing. The ocean and the beach were so clean.",
+            "question_index": "7",
+            "next_question": {
+                "11": "It is hot and humid, but also very lively."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Is the weather nice there now?",
+                "Is the weather good there now?",
+                "Is the weather okay there now?",
+                "Is the weather nice there?",
+                "Is the weather good there?",
+                "Is the weather okay there?"
+            ]
+        },
+        "11": {
+            "question": "Yes, it was fun. The city was full of energy.",
+            "question_index": "8",
+            "next_question": {
+                "12": "It is mild and cool, with highs around 14–18°C"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Is the weather nice there now?",
+                "Is the weather good there now?",
+                "Is the weather okay there now?",
+                "Is the weather nice there?",
+                "Is the weather good there?",
+                "Is the weather okay there?"
+            ]
+        },
+        "12": {
+            "question": "It is very cold, with highs around 6°C and lows near -5°C.",
+            "question_index": "9",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        },
+        "13": {
+            "question": "It is mild and sunny these days.",
+            "question_index": "10",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        },
+        "14": {
+            "question": "It is hot and humid, but also very lively.",
+            "question_index": "11",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        },
+        "15": {
+            "question": "It is mild and cool, with highs around 14–18°C",
+            "question_index": "12",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        }
+    }
+}

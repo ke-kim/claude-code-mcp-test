@@ -1,0 +1,92 @@
+첫 번째 턴 유사 답변
+ans1
+
+
+
+
+🟡 User: I’d like to eat kongguksu. Do you know a good place?  
+(나 콩국수 먹고 싶은데. 혹시 좋은 식당 알아? 라는 의미의 유사표현)
+
+I want some kongguksu. Do you know a good place?
+I want some kongguksu. Do you know a good restaurant?
+I want to eat kongguksu. Do you know a good place?
+I want to eat kongguksu. Do you know a good restaurant?
+I want to have kongguksu. Do you know a good place?
+I want to have kongguksu. Do you know a good restaurant?
+I’d like to have kongguksu. Do you know a good place?
+I’d like to have kongguksu. Do you know a good restaurant?
+I’d like to eat kongguksu. Do you know a good restaurant?
+I’d like some kongguksu. Do you know a good place?
+I’d like some kongguksu. Do you know a good restaurant?
+두 번째 턴 유사 답변
+ques1
+
+
+
+
+🟡 User:  Oh, really? How far is it from here?
+(정말이요? 여기서 얼마나 머나요? 라는 의미의  유사표현)
+
+Oh, really? How far is it?
+Oh, really? How far is it from this place?
+Oh, really? How far is it from here to there?
+Oh, really? How far is the place from here?
+Really? How far is it from here?
+Really? How far is it?
+Really? How far is it from this place?
+Really? How far is it from here to there?
+Really? How far is the place from here?
+How far is it from here?
+How far is it?
+How far is it from this place?
+How far is it from here to there?
+How far is the place from here?
+세 번째 턴 유사 답변
+ques2
+
+
+
+
+🟡 User: How long is the wait?
+(얼마나 오래 기다려야 하죠? 라는 의미의 유사표현)
+
+How long do I have to wait?
+How long do we have to wait?
+How long is the line?
+How long is the waiting time?
+How long is the waiting line?
+네 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+🟡 User:  Okay, let’s go. I will wait.
+(좋아, 가자. 기다릴게 라는 의미의 유사 표현)
+
+Okay, let’s go. I can wait.
+Sure, let’s go. I can wait.
+Sure, let’s go. I will wait.
+No problem. I can wait.
+No problem. I will wait.
+I can wait.
+I will wait.
+Okay, I can wait.
+Okay, I will wait.
+Let’s go. I can wait.
+Let’s go. I will wait.
+
+
+
+
+🟡 User: That’s too long. Let’s go another time.
+(너무 오래 기다리네. 다음에 가자(또는 다른 곳으로 가자). 라는 의미의 유사 표현)
+
+That’s too long. Let’s go somewhere else.
+That’s too long. Let’s go another place.
+That’s too long. Let’s go another restaurant.
+That’s too long. Let’s go next time.
+That’s too long. Let’s go another day.
+That’s too long. We can try later.
+That’s too long.

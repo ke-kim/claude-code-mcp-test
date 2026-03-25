@@ -1,0 +1,185 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "요즘 제빵을 취미로 하고 있어요. 직접 만든 애플파이를 친구와 나눠 먹으며, 애플파이를 만들 때 꼭 필요했던 것들에 대해 말해 보세요.",
+            "title": "너의 도움 아니었으면 난 못했을 거야."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Wow, this apple pie is delicious!",
+            "mission": "미션 1\n애플파이를 맛있게 굽기까지 꼭 필요했던 것에 대해 말해 보세요.\n• 필수 사용 문법\n  - couldn’t have p.p.(과거분사)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 나 이거 레시피 없었으면 못 만들었어.\n키워드: made / without / recipe\n\n2. 나 이거 너가 준 사과 없었으면 못 만들었어.\n키워드: made / without / your apples"
+        },
+        "1": {
+            "is_mission": false,
+            "question": "Wasn't it difficult to make?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. It was pretty difficult.\n꽤 어려웠어.\n\n2. It was easy since I followed the recipe.\n레시피 따라하니까 쉬웠어."
+        },
+        "2": {
+            "is_mission": true,
+            "question": "I only have an air fryer. I wonder if it would work.",
+            "mission": "미션 2\n오븐 없이는 애플파이를 만들 수 없었을 거라고 말해 보세요.\n• 필수 사용 문법\n  - couldn’t have p.p.(과거분사)",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 오븐이 없었으면 이거 못 만들었을 거야.\n키워드: made / without / oven"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "That's too bad. I'll just enjoy what you made."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Wow, this apple pie is delicious!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Wow, this apple pie is delicious!",
+            "question_index": "0",
+            "next_question": {
+                "1": "Wasn't it difficult to make?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I couldn’t have made this without the recipe.",
+                "I couldn’t have baked this without the recipe.",
+                "I couldn’t have made the pie without the recipe.",
+                "I couldn’t have baked the pie without the recipe.",
+                "I couldn’t have made the apple pie without the recipe.",
+                "I couldn’t have baked the apple pie without the recipe.",
+                "I couldn’t have made it without the recipe.",
+                "I couldn’t have baked it without the recipe.",
+                "I couldn’t have made this without the guide.",
+                "I couldn’t have baked this without the guide.",
+                "I couldn’t have made the pie without the guide.",
+                "I couldn’t have baked the pie without the guide.",
+                "I couldn’t have made the apple pie without the guide.",
+                "I couldn’t have baked the apple pie without the guide.",
+                "I couldn’t have made it without the guide.",
+                "I couldn’t have baked it without the guide."
+            ]
+        },
+        "1": {
+            "question": "Wow, this apple pie is delicious!",
+            "question_index": "0",
+            "next_question": {
+                "1": "Wasn't it difficult to make?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I couldn’t have made this without your apples.",
+                "I couldn’t have baked this without your apples.",
+                "I couldn’t have made the pie without your apples.",
+                "I couldn’t have baked the pie without your apples.",
+                "I couldn’t have made the apple pie without your apples.",
+                "I couldn’t have baked the apple pie without your apples.",
+                "I couldn’t have made it without your apples.",
+                "I couldn’t have baked it without your apples.",
+                "I couldn’t have made this without the apples from you.",
+                "I couldn’t have baked this without the apples from you.",
+                "I couldn’t have made the pie without the apples from you.",
+                "I couldn’t have baked the pie without the apples from you.",
+                "I couldn’t have made the apple pie without the apples from you.",
+                "I couldn’t have baked the apple pie without the apples from you.",
+                "I couldn’t have made it without the apples from you.",
+                "I couldn’t have baked it without the apples from you."
+            ]
+        },
+        "2": {
+            "question": "Wasn't it difficult to make?",
+            "question_index": "1",
+            "next_question": {
+                "2": "I only have an air fryer. I wonder if it would work."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It was pretty difficult.",
+                "It was hard.",
+                "It was pretty hard.",
+                "It was quite hard.",
+                "It was not easy.",
+                "It was difficult.",
+                "It was quite difficult."
+            ]
+        },
+        "3": {
+            "question": "Wasn't it difficult to make?",
+            "question_index": "1",
+            "next_question": {
+                "2": "I only have an air fryer. I wonder if it would work."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It was easy since I followed the recipe.",
+                "It was simple since I followed the recipe.",
+                "It was easy since I used the recipe.",
+                "It was simple since I used the recipe.",
+                "It was easy thanks to the recipe.",
+                "It was simple thanks to the recipe.",
+                "It was easy since I followed the guide.",
+                "It was simple since I followed the guide.",
+                "It was easy since I used the guide.",
+                "It was simple since I used the guide.",
+                "It was easy thanks to the guide.",
+                "It was simple thanks to the guide."
+            ]
+        },
+        "4": {
+            "question": "I only have an air fryer. I wonder if it would work.",
+            "question_index": "2",
+            "next_question": {
+                "3": "That's too bad. I'll just enjoy what you made."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I couldn’t have made this without an oven.",
+                "I couldn’t have baked this without an oven.",
+                "I couldn’t have made the pie without an oven.",
+                "I couldn’t have baked the pie without an oven.",
+                "I couldn’t have made the apple pie without an oven.",
+                "I couldn’t have baked the apple pie without an oven.",
+                "I couldn’t have made it without an oven.",
+                "I couldn’t have baked it without an oven."
+            ]
+        },
+        "5": {
+            "question": "That's too bad. I'll just enjoy what you made.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        }
+    }
+}

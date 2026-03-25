@@ -1,0 +1,173 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "크리스마스는 연말의 설레는 이벤트 중 하나죠. 크리스마스에 어느 식당에 갈 예정인지 대화를 나눠 보세요.",
+            "title": "우리 어제 먹은 떡볶이 너무 매웠어."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "What are you going to do on Christmas?",
+            "mission": "미션 1\n친구가 이전에 추천해 준 식당이 기억나는지 물어 보세요.\n• 필수 사용 문법\n  - 명사 + (that/which) + 주어 + 동사",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 네가 저번에 추천했던 식당 기억나?\n키워드: remember / restaurant / recommended last time"
+        },
+        "1": {
+            "is_mission": false,
+            "question": "Ah, the Italian restaurant?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Yeah, I’m going to go there.\n응, 거기 갈 거야."
+        },
+        "2": {
+            "is_mission": true,
+            "question": "What do you want to eat there?",
+            "mission": "미션 2\n식당에서 어떤 음식을 먹을 예정인지 말해 보세요.\n• 필수 사용 문법\n  - 명사 + (that/which) + 주어 + 동사",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 네가 추천했던 파스타가 좋을 것 같아.\n키워드: pasta / recommended / would be good\n\n2. 사람들이 작성한 후기를 확인해 볼 거야.\n키워드: will check / reviews / wrote\n\n3. 내가 시도해 보지 않은 음식을 먹고 싶어.\n키워드: I’d like to / dish / have never tried"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "What are you going to do on Christmas?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "What are you going to do on Christmas?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Ah, the Italian restaurant?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Do you remember the restaurant you recommended last time?",
+                "Do you remember the restaurant that you recommended last time?",
+                "Do you remember the restaurant which you recommended last time?",
+                "Do you remember the restaurant that you recommended?",
+                "Do you remember the restaurant which you recommended?",
+                "Do you remember the place you recommended last time?",
+                "Do you remember the restaurant you suggested last time?",
+                "Do you remember the place you suggested last time?",
+                "Do you remember the restaurant you recommended?",
+                "Do you remember the place you recommended?",
+                "Do you remember the restaurant you suggested?",
+                "Do you remember the place you suggested?"
+            ]
+        },
+        "1": {
+            "question": "Ah, the Italian restaurant?",
+            "question_index": "1",
+            "next_question": {
+                "2": "What do you want to eat there?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yeah, I’m going to go there.",
+                "I’m going to go there.",
+                "Yeah, I’m going to go that restaurant.",
+                "Yeah, I’ll go there.",
+                "Yeah, I’ll go that restaurant.",
+                "Yeah, I’ll visit there.",
+                "Yeah, I’ll visit that restaurant.",
+                "Yeah, I’m planning to go there.",
+                "Yeah, I’m planning to go that restaurant.",
+                "Yeah, I’m going to try there.",
+                "Yeah, I’m going to try that restaurant."
+            ]
+        },
+        "2": {
+            "question": "What do you want to eat there?",
+            "question_index": "2",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "The pasta you recommended would be good.",
+                "The pasta that you recommended would be good.",
+                "The pasta which you recommended would be good.",
+                "The pasta that you recommended would be great.",
+                "The pasta which you recommended would be great.",
+                "The pasta you recommended would be great.",
+                "The pasta you suggested would be good.",
+                "The pasta you suggested would be great."
+            ]
+        },
+        "3": {
+            "question": "What do you want to eat there?",
+            "question_index": "2",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I will check the reviews people wrote.",
+                "I will check the reviews that people wrote.",
+                "I will check the reviews which people wrote.",
+                "I will read the reviews people wrote.",
+                "I will look at the reviews people wrote.",
+                "I will check the comments people wrote.",
+                "I will read the comments people wrote.",
+                "I will look at the comments people wrote.",
+                "I will check the comments people left.",
+                "I will read the comments people left.",
+                "I will look at the comments people left.",
+                "I will check the reviews people left.",
+                "I will read the reviews people left.",
+                "I will look at the reviews people left."
+            ]
+        },
+        "4": {
+            "question": "What do you want to eat there?",
+            "question_index": "2",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’d like to eat the dish I have never tried.",
+                "I’d like to eat the dish that I have never tried.",
+                "I’d like to eat the dish which I have never tried.",
+                "I’d like to eat the food I have never tried.",
+                "I’d like to eat the dish I haven’t tried.",
+                "I’d like to eat the food I haven’t tried.",
+                "I want to eat the dish I have never tried.",
+                "I want to eat the food I have never tried.",
+                "I want to eat the dish I haven’t tried.",
+                "I want to eat the food I haven’t tried.",
+                "I’d like to try the dish I have never eaten.",
+                "I’d like to try the food I have never eaten.",
+                "I’d like to try the dish I haven’t eaten.",
+                "I’d like to try the food I haven’t eaten.",
+                "I want to try the dish I have never eaten.",
+                "I want to try the food I have never eaten.",
+                "I want to try the dish I haven’t eaten.",
+                "I want to try the food I haven’t eaten."
+            ]
+        }
+    }
+}

@@ -1,0 +1,57 @@
+첫 번째 턴 유사 답변
+ans1-1
+
+
+
+
+🟡 User: You are being {anger-related adjective} today.
+(오늘따라 유독 화가 나 보인다) 유사 답변
+
+You are being so {anger-related adjective} today.
+Why are you being so {anger-related adjective} today?
+Why are you being {anger-related adjective} today?
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+🟡 User: What’s wrong? You can tell me.
+(무슨 일 있는지 묻기 + 열린 자세) 유사 답변
+
+What happened? You can tell me.
+What’s the matter? You can tell me.
+What’s going on? You can tell me.
+What happened? I’m here for you.
+What’s the matter? I’m here for you.
+What’s going on? I’m here for you.
+What’s wrong?
+You can tell me.
+
+
+
+
+🟡 User: It’s clear that you’re angry.
+(누가 봐도 화나 보임) 유사 답변
+
+It’s obvious that you’re really angry.
+It’s obvious to everyone that you’re angry.
+It’s obvious to everyone that you’re really angry.
+It’s obvious that you’re angry.
+It’s clear that you’re really angry.
+세 번째 턴 유사 답변
+ans3-1
+
+
+
+
+🟡 User: I’m sorry to hear that. I hope things get better soon.
+(곧 괜찮아지길 바람) 유사 답변
+
+I’m sorry to hear that. I hope things will get better soon.
+I’m sorry to hear that. I hope everything will be okay soon.
+I’m sorry to hear that. I hope your situation gets better soon.
+I’m sorry to hear that. I hope you feel better soon.
+I’m sorry to hear that.
+I hope things get better soon.

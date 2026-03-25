@@ -1,0 +1,80 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+
+
+
+
+
+
+
+🟡 User: I didn’t have time to clean the house.
+(집을 청소할 시간이 없었음) 유사 답변
+
+I didn’t have time to clean my house.
+I didn’t have time to tidy the house.
+I didn’t have time to tidy my house.
+I didn’t have time to do the cleaning.
+I didn’t have time to clean up the house.
+I didn’t have time to clean up my house.
+I didn’t have time to do housework.
+ 
+
+
+
+
+
+
+🟡 User: I don’t have time to stay at home these days.
+(요즘 집에 머무는 시간이 없음) 유사 답변
+
+I don’t have time to be at home these days.
+I don’t have time to rest at home these days.
+I don’t have time to relax at home these days.
+I don’t have time to stay in the house these days.
+I don’t have time to stay in my house these days.
+I don’t have time to spend time at home these days.
+두 번째 턴 유사 답변
+ans2-1
+
+
+
+
+
+
+
+🟡 User: Let’s go to my room.
+(내 방으로 가자) 유사 답변
+
+Come to my room.
+Let’s go into my room.
+Follow me to my room.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+
+
+
+🟡 User: I don’t have time to read these days.
+(요즘 책 읽을 시간이 없음) 유사 답변
+
+I don’t have time to read.
+I don’t have time to read books.
+I don’t have time to read books these days.
+
+
+
+
+
+
+
+🟡 User: I didn’t have time to put the books away.
+(책을 치울 시간이 없었음) 유사 답변
+
+I didn’t have time to put them away.
+I didn’t have time to tidy the books.
+I didn’t have time to organize the books.

@@ -1,0 +1,230 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "카페에 있는데 비가 세차게 내리고 있는 상황이에요. 친구가 차를 끌고 데리러 와주기로 한 상태에서 친구와 전화 통화를 해보세요.",
+            "title": "내가 데리러 갈까?"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "I'm leaving now.",
+            "mission": "미션 1\n데리러 오는 친구에게 부탁하고 싶은 말을 해보세요.\n• 필수 사용 문법\n  - I want you + to 동사",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 전화해 줬으면 해 when you arrive.\n키워드: call me\n\n2. 빨리 와줬으면 해.\n키워드: hurry up\n\n3. 우산 좀 가져다줬으면 해.\n키워드: bring me / an umbrella"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Okay, I'm coming soon.",
+            "mission": "미션 2\n데리러 오는 친구에게 제안하는 질문을 해보세요.\n• 필수 사용 문법\n  - Do you want me + to 동사 ~?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 밖에서 기다릴까?\n키워드: wait / outside\n\n2. 네 거 뭐라도 좀 주문해 줄까?\n키워드: order / something for you"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Okay, I'll make sure to bring it.",
+            "mission": "미션 2\n데리러 오는 친구에게 제안하는 질문을 해보세요.\n• 필수 사용 문법\n  - Do you want me + to 동사 ~?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 밖에서 기다릴까?\n키워드: wait / outside\n\n2. 네 거 뭐라도 좀 주문해 줄까?\n키워드: order / something for you"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "No, that's fine. You can wait inside.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Alright, see you later.\n알겠어, 조금 이따 만나자."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Thanks, I'll have one iced café latte, please.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Alright, see you later.\n알겠어, 조금 이따 만나자."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "I'm leaving now."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "I'm leaving now.",
+            "question_index": "0",
+            "next_question": {
+                "1": "Okay, I'm coming soon."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I want you to call me when you arrive.",
+                "I want you to call me after you arrive.",
+                "I want you to call me.",
+                "I want you to text me when you arrive.",
+                "I want you to text me after you arrive.",
+                "I want you to text me.",
+                "I want you to contact me when you arrive.",
+                "I want you to contact me after you arrive.",
+                "I want you to contact me."
+            ]
+        },
+        "1": {
+            "question": "I'm leaving now.",
+            "question_index": "0",
+            "next_question": {
+                "1": "Okay, I'm coming soon."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I want you to hurry up.",
+                "I want you to come quickly.",
+                "I want you to come fast.",
+                "I want you to come here quickly.",
+                "I want you to come here fast.",
+                "I want you to hurry."
+            ]
+        },
+        "2": {
+            "question": "I'm leaving now.",
+            "question_index": "0",
+            "next_question": {
+                "2": "Okay, I'll make sure to bring it."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I want you to bring me an umbrella.",
+                "I want you to bring an umbrella for me.",
+                "I want you to bring my umbrella.",
+                "I want you to bring an umbrella with you.",
+                "I want you to bring an umbrella."
+            ]
+        },
+        "3": {
+            "question": "Okay, I'm coming soon.",
+            "question_index": "1",
+            "next_question": {
+                "3": "No, that's fine. You can wait inside."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Do you want me to wait outside?",
+                "Do you want me to wait for you outside?",
+                "Do you want me to stay outside?",
+                "Do you want me to wait in front of the building?",
+                "Do you want me to wait outside the cafe?",
+                "Do you want me to wait outside for you?",
+                "Do you want me to stand outside?"
+            ]
+        },
+        "4": {
+            "question": "Okay, I'm coming soon.",
+            "question_index": "1",
+            "next_question": {
+                "4": "Thanks, I'll have one iced café latte, please."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Do you want me to order something for you?",
+                "Do you want me to order a drink for you?",
+                "Do you want me to order something to eat?",
+                "Do you want me to order something to drink?",
+                "Do you want me to order a coffee for you?",
+                "Do you want me to buy something for you?",
+                "Do you want me to buy a drink for you?"
+            ]
+        },
+        "5": {
+            "question": "Okay, I'll make sure to bring it.",
+            "question_index": "2",
+            "next_question": {
+                "3": "No, that's fine. You can wait inside."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Do you want me to wait outside?",
+                "Do you want me to wait for you outside?",
+                "Do you want me to stay outside?",
+                "Do you want me to wait in front of the building?",
+                "Do you want me to wait outside the cafe?",
+                "Do you want me to wait outside for you?",
+                "Do you want me to stand outside?"
+            ]
+        },
+        "6": {
+            "question": "Okay, I'll make sure to bring it.",
+            "question_index": "2",
+            "next_question": {
+                "4": "Thanks, I'll have one iced café latte, please."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Do you want me to order something for you?",
+                "Do you want me to order a drink for you?",
+                "Do you want me to order something to eat?",
+                "Do you want me to order something to drink?",
+                "Do you want me to order a coffee for you?",
+                "Do you want me to buy something for you?",
+                "Do you want me to buy a drink for you?"
+            ]
+        },
+        "7": {
+            "question": "No, that's fine. You can wait inside.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Alright, see you later.",
+                "Alright, see you soon.",
+                "Okay, see you later.",
+                "Okay, see you soon.",
+                "See you later."
+            ]
+        },
+        "8": {
+            "question": "Thanks, I'll have one iced café latte, please.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Alright, see you later.",
+                "Alright, see you soon.",
+                "Okay, see you later.",
+                "Okay, see you soon.",
+                "See you later."
+            ]
+        }
+    }
+}

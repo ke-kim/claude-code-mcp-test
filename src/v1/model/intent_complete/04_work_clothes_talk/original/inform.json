@@ -1,0 +1,340 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "직장에서 평소 어떤 옷을 입는지에 대한 대화를 나눠보세요.",
+            "title": "그녀는 단 걸 안 좋아해요."
+        },
+        "0": {
+            "is_mission": false,
+            "question": "What do you usually wear to work?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. I usually wear casual clothes.\n보통 편한 옷을 입어요.\n\n2. It depends on the day.\n날마다 달라요.\n\n3. I usually wear a suit and tie.\n대부분 정장을 입어요.\n\n4. I usually wear my company uniform.\n회사 유니폼을 입어요."
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Do you wear formal clothes at work?",
+            "mission": "미션\n어떤 옷을 입는지에 관해 말해 보세요.\n• 필수 사용 문법\n  - do not 또는 don't",
+            "guide": "아래 문장을 이용해 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I sometimes wear them, but 보통은 안 입어요.\n키워드: usually\n\n2. We have an easy dress code, so 보통 정장을 안 입어요.\n키워드: formal clothes"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Do you wear jeans sometimes?",
+            "mission": "미션\n어떤 옷을 입는지에 관해 말해 보세요.\n• 필수 사용 문법\n  - do not 또는 don't",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. 보통은 안 입지만, 가끔 금요일에는 청바지를 입어요.\n키워드: jeans / on Fridays\n\n2. 우리는 복장이 자유롭지 않아서, so I have to wear a suit.\n키워드: dress code"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "Oh, okay. So, you don't have to worry about what to wear, right?",
+            "mission": "미션\n어떤 옷을 입는지에 관해 말해 보세요.\n• 필수 사용 문법\n  - do not 또는 don't",
+            "guide": "아래 문장을 이용해 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. 네, 저는 그것에 대해 걱정할 필요가 없어요.\n키워드: don’t have to / worry about"
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Oh, you're lucky to work at a good company.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Thank you for saying that.\n그렇게 말해줘서 고마워요.\n\n2. Thanks, but work is tough.\n고맙지만, 일은 힘드네요."
+        },
+        "5": {
+            "is_mission": false,
+            "question": "Oh, I see. That's too bad.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. I want to wear casual clothes on Fridays.\n금요일마다 편한 옷을 입고 싶어요.\n\n2. I look good in suits, so it’s fine.\n정장을 입으면 잘 어울리기 때문에 괜찮아요."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "What do you usually wear to work?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "What do you usually wear to work?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Do you wear formal clothes at work?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I usually wear casual clothes.",
+                "I usually wear comfortable clothes.",
+                "I usually wear jeans and a T-shirt.",
+                "I usually wear casual shirts.",
+                "I usually wear simple clothes.",
+                "I usually wear a T-shirt and pants.",
+                "I usually wear easy clothes.",
+                "I usually wear light clothes.",
+                "I usually wear casual outfits."
+            ]
+        },
+        "1": {
+            "question": "What do you usually wear to work?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Do you wear formal clothes at work?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It depends on the day.",
+                "It depends.",
+                "It depends on the weather.",
+                "It depends on my mood.",
+                "It changes every day.",
+                "It’s different every day.",
+                "It depends on my schedule.",
+                "It depends on what I’m doing."
+            ]
+        },
+        "2": {
+            "question": "What do you usually wear to work?",
+            "question_index": "0",
+            "next_question": {
+                "2": "Do you wear jeans sometimes?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I usually wear a suit and tie.",
+                "I wear a suit and tie.",
+                "I wear formal clothes.",
+                "I usually wear formal clothes.",
+                "I wear business clothes.",
+                "I usually wear business clothes.",
+                "I dress formally.",
+                "I usually dress formally.",
+                "I wear formal suits.",
+                "I usually wear formal suits."
+            ]
+        },
+        "3": {
+            "question": "What do you usually wear to work?",
+            "question_index": "0",
+            "next_question": {
+                "3": "Oh, okay. So, you don't have to worry about what to wear, right?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I usually wear my company uniform.",
+                "I wear the company uniform.",
+                "I wear my company uniform.",
+                "I wear my work uniform.",
+                "I always wear the company uniform.",
+                "I always wear my company uniform.",
+                "I always wear my work uniform.",
+                "I usually wear the company uniform.",
+                "I usually wear my work uniform.",
+                "I have a uniform, so I wear it."
+            ]
+        },
+        "4": {
+            "question": "Do you wear formal clothes at work?",
+            "question_index": "1",
+            "next_question": {
+                "4": "Oh, you're lucky to work at a good company."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I sometimes wear them, but usually don’t.",
+                "I sometimes do, but I don’t usually wear them.",
+                "I sometimes do, but usually I don’t wear them.",
+                "I sometimes wear them, but I don’t usually wear them.",
+                "I sometimes wear them, but usually I don’t wear them.",
+                "I sometimes do, but I don’t wear them often.",
+                "I sometimes do, but I don’t often wear them."
+            ]
+        },
+        "5": {
+            "question": "Do you wear formal clothes at work?",
+            "question_index": "1",
+            "next_question": {
+                "4": "Oh, you're lucky to work at a good company."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "We have an easy dress code, so I usually don’t wear formal clothes.",
+                "I usually don’t wear formal clothes.",
+                "I don’t wear formal clothes much.",
+                "We have an casual dress code, so I don’t wear formal clothes much.",
+                "Our company has a casual dress code, so I usually don’t wear formal clothes.",
+                "Our company has a casual dress code, so I don’t wear formal clothes much.",
+                "Our dress code is casual, so I usually don’t wear formal clothes.",
+                "Our dress code is casual, so I don’t wear formal clothes much."
+            ]
+        },
+        "6": {
+            "question": "Do you wear jeans sometimes?",
+            "question_index": "2",
+            "next_question": {
+                "4": "Oh, you're lucky to work at a good company."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Usually I don’t, but sometimes I wear jeans on Fridays.",
+                "Usually I don’t wear jeans.",
+                "Usually I don’t wear them.",
+                "Usually I don’t, but I sometimes wear jeans.",
+                "Usually I don’t, but I sometimes wear casual clothes like jeans on Fridays.",
+                "Usually I don’t, but I sometimes wear them on Fridays.",
+                "Usually I don’t, but sometimes I wear jeans.",
+                "Usually I don’t, but sometimes I wear casual clothes like jeans on Fridays.",
+                "Usually I don’t, but sometimes I wear them on Fridays.",
+                "Usually I don’t wear jeans, but I sometimes wear them.",
+                "Usually I don’t wear jeans, but I sometimes wear casual clothes like them on Fridays.",
+                "Usually I don’t wear jeans, but I sometimes wear them on Fridays.",
+                "Usually I don’t wear jeans, but sometimes I wear them.",
+                "Usually I don’t wear jeans, but sometimes I wear casual clothes like them on Fridays.",
+                "Usually I don’t wear jeans, but sometimes I wear them on Fridays."
+            ]
+        },
+        "7": {
+            "question": "Do you wear jeans sometimes?",
+            "question_index": "2",
+            "next_question": {
+                "5": "Oh, I see. That's too bad."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "We don’t have a casual dress code, so I have to wear a suit.",
+                "We don’t have a casual dress code.",
+                "Our company doesn’t have a casual dress code, so I have to wear a suit.",
+                "We don’t have a casual dress code, so I have to wear formal clothes.",
+                "Our company doesn’t have a casual dress code, so I have to wear formal clothes.",
+                "We don’t have a casual dress code, so I must wear a suit.",
+                "Our company doesn’t have a casual dress code, so I must wear a suit."
+            ]
+        },
+        "8": {
+            "question": "Oh, okay. So, you don't have to worry about what to wear, right?",
+            "question_index": "3",
+            "next_question": {
+                "4": "Oh, you're lucky to work at a good company."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, I don’t have to worry about it.",
+                "No, I don’t have to worry about clothes.",
+                "No, I don’t have to worry about what to wear.",
+                "No, I don’t need to worry about it.",
+                "No, I don’t need to worry about clothes.",
+                "No, I don’t need to worry about what to wear."
+            ]
+        },
+        "9": {
+            "question": "Oh, you're lucky to work at a good company.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Thank you for saying that.",
+                "Thanks for saying that.",
+                "I appreciate that.",
+                "Thank you so much.",
+                "Thanks, I appreciate it.",
+                "Thank you, I’m happy to hear that."
+            ]
+        },
+        "10": {
+            "question": "Oh, you're lucky to work at a good company.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Thanks, but work is tough.",
+                "Work is tough.",
+                "Thanks, but work is hard.",
+                "Thanks, but work is really hard.",
+                "Thanks, but work is not easy.",
+                "Thanks, but work is difficult.",
+                "Thanks, but work is very hard.",
+                "Thanks, but work is too hard.",
+                "Thanks, but work is stressful.",
+                "Thanks, but work is really tough."
+            ]
+        },
+        "11": {
+            "question": "Oh, I see. That's too bad.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I want to wear casual clothes on Fridays.",
+                "I want to dress casually on Fridays.",
+                "I want to wear comfortable clothes on Fridays.",
+                "I want to wear something casual on Fridays.",
+                "I’d like to dress casually on Fridays.",
+                "I’d like to wear comfortable clothes on Fridays.",
+                "I’d like to wear something casual on Fridays.",
+                "I want casual clothes on Fridays."
+            ]
+        },
+        "12": {
+            "question": "Oh, I see. That's too bad.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I look good in suits, so it’s fine.",
+                "It’s fine.",
+                "I look nice in suits, so it’s fine.",
+                "I look good in a suit, so it’s fine.",
+                "I look good in a suit, so it’s fine.",
+                "I look nice in suits, so I don’t mind.",
+                "I look good in a suit, so I don’t mind.",
+                "I look good in suits, so I don’t mind.",
+                "I look good in a suit, so I don’t mind.",
+                "I look nice in suits, so that’s okay.",
+                "I look good in a suit, so that’s okay.",
+                "I look good in suits, so that’s okay.",
+                "I look good in a suit, so that’s okay."
+            ]
+        }
+    }
+}

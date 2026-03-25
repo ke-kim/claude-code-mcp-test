@@ -1,0 +1,239 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "해외 또는 국내 여행을 가기 위해 먼저 여행을 다녀온 친구에게 어디로 여행을 갔는지, 누구와 여행을 다녀왔는지 묻는 대화를 나눠 보세요.",
+            "title": "너 거기서 얼마나 일했다고 했지?"
+        },
+        "0": {
+            "is_mission": false,
+            "question": "Ah! I really want to travel.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Me too. I’ll go abroad on my next vacation.\n나도. 나는 다음 휴가 때 해외로 여행 갈 거야.\n\n2. Me too. I’ll travel on this vacation, in Korea or abroad.\n나도. 나는 이번 휴가에 한국이든 해외든 여행을 갈 거야."
+        },
+        "1": {
+            "is_mission": true,
+            "question": "It's great to travel abroad. I went to the U.S., remember?",
+            "mission": "미션 1\n친구가 예전에 말해줬던 여행지가 어디였는지 다시 한번 질문해 보세요.\n• 필수 사용 문법\n  - 의문사 + did you say + 주어 + 동사 ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 미국 어디로 갔었다고 했지?\n키워드: in the U.S. / you went"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "There are many nice places in Korea. I went to the East Sea, remember?",
+            "mission": "미션 1\n친구가 예전에 말해줬던 여행지가 어디였는지 다시 한번 질문해 보세요.\n• 필수 사용 문법\n  - 의문사 + did you say + 주어 + 동사 ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 동해 어디로 갔었다고 했지?\n키워드: in the East Sea / you went"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "I went to the West Coast like L.A. and San Francisco.",
+            "mission": "미션 2\n누구와 여행 갔었는지 다시 한번 질문해 보세요.\n• 필수 사용 문법\n  - 의문사 + did you say + 주어 + 동사 ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 누구랑 같이 갔었다고 했지?\n키워드: went there with"
+        },
+        "4": {
+            "is_mission": true,
+            "question": "I stayed at a resort in Samcheok.",
+            "mission": "미션 2\n누구와 여행 갔었는지 다시 한번 질문해 보세요.\n• 필수 사용 문법\n  - 의문사 + did you say + 주어 + 동사 ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 누구랑 같이 갔었다고 했지?\n키워드: went there with"
+        },
+        "5": {
+            "is_mission": false,
+            "question": "I went with one of my closest friends. It was so much fun.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. That sounds great. I’ll ask my friend to go with me.\n멋지네. 내 친구에게 같이 가자고 얘기해야겠어."
+        },
+        "6": {
+            "is_mission": false,
+            "question": "I went with my parents for a family trip. It was wonderful.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. You’re so kind. I should take my parents on a trip, too.\n너 참 착하다. 나도 우리 부모님 모시고 여행 가야겠어."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Ah! I really want to travel."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Ah! I really want to travel.",
+            "question_index": "0",
+            "next_question": {
+                "1": "It's great to travel abroad. I went to the U.S., remember?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Me too. I’ll go abroad on my next vacation.",
+                "I’ll go abroad on my next vacation.",
+                "Me too. I’ll go abroad on my next holiday.",
+                "Me too. I’ll go abroad during my next vacation.",
+                "Me too. I’ll go abroad during my next holiday."
+            ]
+        },
+        "1": {
+            "question": "Ah! I really want to travel.",
+            "question_index": "0",
+            "next_question": {
+                "2": "There are many nice places in Korea. I went to the East Sea, remember?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Me too. I’ll travel on this vacation, in Korea or abroad.",
+                "I’ll travel on this vacation, in Korea or abroad.",
+                "Me too. I’ll travel on this holiday, in Korea or abroad.",
+                "Me too. I’ll travel on my vacation, in Korea or abroad.",
+                "Me too. I’ll travel during this vacation, in Korea or abroad.",
+                "Me too. I’ll travel during this holiday, in Korea or abroad.",
+                "Me too. I’ll travel on this vacation, maybe in Korea or abroad.",
+                "Me too. I’ll travel on this holiday, maybe in Korea or abroad.",
+                "Me too. I’ll travel on my vacation, maybe in Korea or abroad.",
+                "Me too. I’ll travel during this vacation, maybe in Korea or abroad.",
+                "Me too. I’ll travel during this holiday, maybe in Korea or abroad."
+            ]
+        },
+        "2": {
+            "question": "It's great to travel abroad. I went to the U.S., remember?",
+            "question_index": "1",
+            "next_question": {
+                "3": "I went to the West Coast like L.A. and San Francisco."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Where in the U.S. did you say you went?",
+                "Which city in the U.S. did you say you went to?",
+                "What part of the U.S. did you say you went to?",
+                "What part of the U.S. did you say you visited?",
+                "Where in the U.S.A. did you say you went?",
+                "Which city in the U.S.A. did you say you went to?",
+                "What part of the U.S.A. did you say you went to?",
+                "What part of the U.S.A. did you say you visited?",
+                "Where in America did you say you went?",
+                "Which city in America did you say you went to?",
+                "What part of America did you say you went to?",
+                "What part of America did you say you visited?"
+            ]
+        },
+        "3": {
+            "question": "There are many nice places in Korea. I went to the East Sea, remember?",
+            "question_index": "2",
+            "next_question": {
+                "4": "I stayed at a resort in Samcheok."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Where in the East Sea did you say you went?",
+                "What part of the East Sea did you say you traveled to?",
+                "What part of the East Sea did you say you went to?",
+                "What part of the East Sea did you say you visited?",
+                "Which area in the East Sea did you say you traveled to?",
+                "Which area in the East Sea did you say you went to?",
+                "Which area in the East Sea did you say you visited?",
+                "Where in the East Sea did you say you traveled?",
+                "Where in the East Sea did you say you visited?"
+            ]
+        },
+        "4": {
+            "question": "I went to the West Coast like L.A. and San Francisco.",
+            "question_index": "3",
+            "next_question": {
+                "5": "I went with one of my closest friends. It was so much fun."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Who did you say you went there with?",
+                "Who did you say you went with?",
+                "Who did you say you traveled with?",
+                "Who did you say you went on the trip with?",
+                "Who did you say you stayed there with?",
+                "Who did you say you spent time there with?",
+                "Who did you say you went on vacation with?"
+            ]
+        },
+        "5": {
+            "question": "I stayed at a resort in Samcheok.",
+            "question_index": "4",
+            "next_question": {
+                "6": "I went with my parents for a family trip. It was wonderful."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Who did you say you went there with?",
+                "Who did you say you went with?",
+                "Who did you say you traveled with?",
+                "Who did you say you went on the trip with?",
+                "Who did you say you stayed there with?",
+                "Who did you say you spent time there with?",
+                "Who did you say you went on vacation with?"
+            ]
+        },
+        "6": {
+            "question": "I went with one of my closest friends. It was so much fun.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That sounds great. I’ll ask my friend to go with me.",
+                "That sounds great. I’ll ask my friend to travel with me.",
+                "That sounds great. I’ll invite my friend to go with me.",
+                "That sounds great. I’ll invite my friend to travel with me.",
+                "That sounds good. I’ll ask my friend to go with me.",
+                "That sounds good. I’ll ask my friend to travel with me.",
+                "That sounds good. I’ll invite my friend to go with me.",
+                "That sounds good. I’ll invite my friend to travel with me."
+            ]
+        },
+        "7": {
+            "question": "I went with my parents for a family trip. It was wonderful.",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "You’re so kind. I should take my parents on a trip, too.",
+                "You’re so kind. I should go on a trip with my parents, too.",
+                "You’re so kind. I should take my parents on vacation, too.",
+                "You’re so kind. I should travel with my parents, too.",
+                "You’re very kind. I should take my parents on a trip, too.",
+                "You’re very kind. I should go on a trip with my parents, too.",
+                "You’re very kind. I should take my parents on vacation, too.",
+                "You’re very kind. I should travel with my parents, too.",
+                "You’re kind. I should take my parents on a trip, too.",
+                "You’re kind. I should go on a trip with my parents, too.",
+                "You’re kind. I should take my parents on vacation, too.",
+                "You’re kind. I should travel with my parents, too."
+            ]
+        }
+    }
+}

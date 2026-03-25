@@ -1,0 +1,162 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+
+
+
+
+
+
+
+🟡 User: I tried not to waste my vacation days.
+(휴가를 낭비하지 않으려고 노력했어.) 유사 답변
+
+I tried not to waste vacation days.
+I tried to save my vacation days.
+I tried not to take my vacation days too often.
+I tried to keep my vacation days.
+I tried not to take my vacation days for small reasons.
+I tried to use my vacation days carefully.
+I tried not to take my vacation days without a good reason.
+
+
+
+
+
+
+
+🟡 User: I tried to finish the work before the deadline.
+(마감기한보다 일찍 일을 끝내려고 노력했어.) 유사 답변
+
+I tried to complete the work before the deadline.
+I tried to complete everything before the deadline.
+I tried to finish everything before the deadline.
+I tried to finish the task before the deadline.
+I tried to complete the task before the deadline.
+I tried to finish my work before the deadline.
+I tried to complete my work before the deadline.
+I tried to finish my task before the deadline.
+I tried to complete my task before the deadline.
+I tried to finish the work early.
+
+
+
+
+
+
+
+🟡 User: I tried to adjust the work schedule.
+(업무 일정을 조정하려고 노력했어.) 유사 답변
+
+I tried to change the work schedule.
+I tried to change the schedule.
+I tried to adjust the schedule.
+I tried to change the team schedule.
+I tried to adjust the team schedule.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+ans2-4
+
+
+
+
+
+
+
+🟡 User: I don’t mind working all month.
+(나는 한달 내내 일하는 걸 꺼리지 않아.) 유사 답변
+
+I don’t mind working for the whole month.
+I don’t mind working all month long.
+I don’t mind working the entire month.
+I don’t mind working the full month.
+
+
+
+
+
+
+
+🟡 User: I don’t mind working on weekends.
+(나는 주말에 일하는 걸 꺼리지 않아.) 유사 답변
+
+I don’t mind working on Saturday and Sunday.
+I don’t mind working on both Saturday and Sunday.
+I don’t mind going to the office on weekends.
+I don’t mind staying at work on weekends.
+I don’t mind working through the weekend.
+
+
+
+
+
+
+
+🟡 User: I don’t mind staying up all night.
+(나는 밤새우는 걸 꺼리지 않아.) 유사 답변
+
+I don’t mind staying awake all night.
+I don’t mind working all night.
+I don’t mind staying up late at night.
+I don’t mind staying up very late.
+I don’t mind doing my work all night.
+I don’t mind working through the night.
+I don’t mind staying awake for work.
+
+
+
+
+
+
+
+🟡 User: My coworkers don’t mind changing the schedule.
+(내 동료들은 일정을 바꾸는 걸 꺼리지 않아.) 유사 답변
+
+My coworkers don’t mind adjusting the schedule.
+My coworkers don’t mind changing the work schedule.
+My coworkers don’t mind adjusting the work schedule.
+My coworkers don’t mind changing the plan.
+My coworkers don’t mind adjusting the plan.
+My teammates don’t mind changing the schedule.
+My teammates don’t mind adjusting the schedule.
+My teammates don’t mind changing the work schedule.
+My teammates don’t mind adjusting the work schedule.
+My teammates don’t mind changing the plan.
+My teammates don’t mind adjusting the plan.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+
+
+
+🟡 User: I can go on a trip during a long vacation.
+(긴 휴가 동안 여행을 갈 수 있어.) 유사 답변
+
+During a long vacation, I can go on a trip.
+I can go on a trip during a vacation.
+I can travel during a long vacation.
+I can take a trip during a long vacation.
+I can enjoy a trip during a long vacation.
+
+
+
+
+
+
+
+🟡 User: I can get energy back during a long vacation.
+(긴 휴가 동안 에너지를 회복할 수 있어.) 유사 답변
+
+During a long vacation, I can get energy back.
+I can get energy back during a vacation.
+I can rest during a long vacation.
+I can relax during a long vacation.
+I can feel better during a long vacation.
+I can recharge during a long vacation.

@@ -1,0 +1,160 @@
+첫 번째 턴 유사 답변
+ans1-1
+ 
+
+
+
+
+
+
+🟡 User: No, I didn’t visit them.
+(아니, 안 다녀왔어.) 유사 답변
+
+I didn’t visit them.
+No, I didn’t go.
+No, I didn’t go there.
+No, I didn’t go to see them.
+No, I didn’t go to see my grandparents.
+No, I didn’t visit my grandparents.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+
+
+
+🟡 User: I used to visit my grandparents almost every month.
+(예전에는 거의 매달마다 조부모님 댁에 갔어.) 유사 답변
+
+I used to visit my grandparents every month.
+I used to go to my grandparents’ house every month.
+I used to go to my grandparents’ house almost every month.
+I used to see my grandparents every month.
+I used to see my grandparents almost every month.
+I used to go almost every month.
+
+
+
+
+
+
+
+🟡 User: I used to visit my grandparents every three months.
+(예전에는 세 달마다 조부모님 댁에 갔어.) 유사 답변
+
+I used to go to my grandparents’ house every three months.
+I used to see my grandparents every three months.
+I used to go every three month.
+
+
+
+
+
+
+
+🟡 User: I used to visit my grandparents every holiday.
+(예전에는 매 명절마다 조부모님 댁에 갔어.) 유사 답변
+
+I used to go to my grandparents’ house every holiday.
+I used to see my grandparents every holiday.
+I used to spend holidays with my grandparents.
+I used to visit my grandparents during holidays.
+I used to go to my grandparents’ house during holidays.
+I used to see my grandparents during holidays.
+I used to go every holiday.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+ans3-4
+
+
+
+
+
+
+
+🟡 User: I used to watch dramas with them.
+(예전에는 조부모님과 드라마를 봤어.) 유사 답변
+
+I used to watch TV with them.
+I used to watch dramas with them.
+I used to watch TV shows with them.
+I used to watch dramas together with them.
+I used to watch TV together with them.
+I used to enjoy watching TV with them.
+I used to enjoy watching dramas with them.
+I used to watch dramas with my grandparents.
+I used to watch TV with my grandparents.
+I used to watch dramas with my grandparents.
+I used to watch TV shows with my grandparents.
+I used to watch dramas together with my grandparents.
+I used to watch TV together with my grandparents.
+I used to enjoy watching TV with my grandparents.
+I used to enjoy watching dramas with my grandparents.
+
+
+
+
+
+
+
+🟡 User: I used to eat home-cooked meals made by them.
+(예전에는 조부모님이 만들어주신 집밥을 먹었어.) 유사 답변
+
+I used to eat home-cooked meals.
+I used to eat home-cooked meals made by my grandparents.
+I used to eat home-cooked meals my grandparents made.
+I used to eat home-cooked meals they made.
+I used to eat meals made by my grandparents.
+I used to eat meals made by them.
+I used to eat my grandparents’ home-cooked meals.
+I used to eat their home-cooked meals.
+I used to eat meals cooked by my grandparents.
+I used to eat meals cooked by them.
+
+
+
+
+
+
+
+🟡 User: I used to play board games with my whole family.
+(예전에는 온 가족과 보드게임을 했어.) 유사 답변
+
+I used to play board games with my family.
+I used to play games with my whole family.
+I used to play board games with all my family.
+I used to play board games together with my family.
+I used to play board games together with my whole family.
+I used to enjoy playing board games with my whole family.
+I used to spend time playing board games with whole my family.
+I used to play board games with my family on holidays.
+I used to play board games with my whole family on holidays.
+
+
+
+
+
+
+
+🟡 User: I used to help make holiday food.
+(예전에는 명절 음식 만드는 걸 도왔어.) 유사 답변
+
+I used to help my family make holiday food.
+I used to help my grandparents make holiday food.
+I used to help make traditional holiday food.
+I used to help prepare holiday food.
+I used to help prepare food for the holidays.
+I used to help prepare traditional holiday food.
+I used to help my family prepare holiday food.
+I used to help my grandparents prepare holiday food.
+I used to help cook holiday food.
+I used to help cook food for the holidays.
+I used to help cook traditional holiday food.
+I used to help my family cook holiday food.
+I used to help my grandparents cook holiday food.

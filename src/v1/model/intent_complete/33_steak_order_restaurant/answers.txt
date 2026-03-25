@@ -1,0 +1,117 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+
+
+
+
+🟡 User: I'd like to get a steak.
+(스테이크 주문) 유사 답변
+
+I would like to get a steak, please.
+I would like to get a steak today.
+I would like to get this steak.
+I would like to get this steak, please.
+I would like to get the steak.
+I would like to get the steak, please.
+I would like a steak.
+I would like a steak, please.
+I would like a steak today.
+I would like this steak.
+I would like this steak, please.
+I would like the steak.
+I would like the steak, please.
+I would like to have a steak.
+I would like to have a steak, please.
+I would like to have a steak today.
+I would like to have this steak.
+I would like to have this steak, please.
+I would like to have the steak.
+I would like to have the steak, please.
+I would like to order a steak.
+I would like to order a steak, please.
+I would like to order a steak today.
+I would like to order this steak.
+I would like to order this steak, please.
+I would like to order the steak.
+I would like to order the steak, please.
+I would like to try a steak.
+I would like to try a steak, please
+I would like to try a steak today.
+I would like to try this steak.
+I would like to try this steak, please.
+I would like to try the steak.
+I would like to try the steak, please.
+
+
+
+
+🟡 User: I’d like to order what you recommend.
+(추천해주는 거 먹고 싶음) 유사 답변
+
+I would like to try what you recommend.
+I would like to eat what you recommend.
+I would like to have what you recommend.
+I would like to go with your recommendation.
+I would like to choose what you recommend.
+I would like to take your recommendation.
+I would like to follow your recommendation.
+두 번째 턴 유사 답변
+ans2-1
+
+
+
+
+🟡 User: I’d like it {doneness of steak}.
+(스테이크 익힘 정도 선택) 유사 답변
+
+I’d like it {doneness of steak}.
+I’d like the steak {doneness of steak}.
+I’d like this steak {doneness of steak}.
+I’d like a steak {doneness of steak}.
+I’d like my steak {doneness of steak}.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+🟡 User: I’d like a glass of red wine, please.
+(와인 마시겠다는 의미) 유사 답변
+
+I’d like some red wine, please.
+I’d like some red wine, thank you.
+I’d like some red wine.
+I’d like one glass of red wine, please.
+I’d like one glass of red wine, thank you.
+I’d like one glass of red wine.
+I’d like a glass of red wine, thank you.
+I’d like a glass of red wine.
+
+
+
+
+🟡 User: I’ll think about it.
+(고민해보겠다는 의미) 유사 답변
+
+I’ll have it later, thank you.
+I’m good for now, maybe later.
+I’ll decide in a moment.
+I need a little time to think.
+I’ll decide soon, thank you.
+I’ll think about it, thank you.
+
+
+
+
+🟡 User: No, thank you. I’ll skip the wine.
+(와인 안 마시겠다는 의미) 유사 답변
+
+No, thank you. I’ll skip it.
+No, thank you. I don’t feel like wine.
+No, thank you. I won’t drink wine.
+No, thank you. I’m okay, thanks.
+No, thank you.
+I’ll skip the wine.

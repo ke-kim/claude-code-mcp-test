@@ -1,0 +1,141 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "한국어를 배우는 외국인들이 많이 늘고 있어요. 한국어를 어떻게 공부하면 좋을지 대화를 나누면서 조언해 보세요.",
+            "title": "너네 만난 지 얼마나 됐어?"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Learning Korean is really hard.",
+            "mission": "미션 1\n한국에 얼마나 있었는지 물어 보세요.\n• 필수 사용 문법\n  - How long~?\n  - 현재완료(have been)",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 한국에 얼마나 오래 있었어요?\n키워드: have been / in Korea"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "I've been here for one year.",
+            "mission": "미션 2\n한국어 공부를 얼마나 했는지 물어 보세요.\n• 필수 사용 문법\n  - How long~?\n  - 현재완료(have been)",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 한국어 공부를 한 건 얼마나 됐어요?\n키워드: have studied / Korean"
+        },
+        "2": {
+            "is_mission": false,
+            "question": "Only for three months, but I practice every day.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. That makes sense. You’ve only studied for 3 months.\n이해가 되네요. 공부한 지 3개월밖에 안 되셨잖아요.\n\n2. That’s a good start. You’ll get better.\n좋은 출발이네요. 더 나아질 거예요."
+        },
+        "3": {
+            "is_mission": false,
+            "question": "I'll try hard!"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Learning Korean is really hard."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Learning Korean is really hard.",
+            "question_index": "0",
+            "next_question": {
+                "1": "I've been here for one year."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How long have you been in Korea?",
+                "How long have you been here?",
+                "How long have you lived here?",
+                "How long have you been living in Korea?",
+                "How long have you stayed in Korea?",
+                "How long have you been in this country?",
+                "How long have you spent in Korea?",
+                "How long have you been around in Korea?"
+            ]
+        },
+        "1": {
+            "question": "I've been here for one year.",
+            "question_index": "1",
+            "next_question": {
+                "2": "Only for three months, but I practice every day."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How long have you studied Korean?",
+                "How long have you been studying Korean?",
+                "How long have you been learning Korean?",
+                "How long have you learned Korean?",
+                "How long have you been taking Korean lessons?",
+                "How long have you taken Korean lessons?",
+                "How long have you been practicing Korean?",
+                "How long have you practiced Korean?"
+            ]
+        },
+        "2": {
+            "question": "Only for three months, but I practice every day.",
+            "question_index": "2",
+            "next_question": {
+                "3": "I'll try hard!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That makes sense. You've only studied for 3 months.",
+                "That makes sense.",
+                "You've only studied for 3 months.",
+                "That makes sense. You only studied for 3 months.",
+                "That makes sense. It’s only been three months.",
+                "That makes sense. It’s only three months."
+            ]
+        },
+        "3": {
+            "question": "Only for three months, but I practice every day.",
+            "question_index": "2",
+            "next_question": {
+                "3": "I'll try hard!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That’s a good start. You’ll get better.",
+                "That’s a good start.",
+                "You’ll get better.",
+                "That’s a good start. Your skills will improve.",
+                "That’s a good start. You’ll keep getting better.",
+                "That’s a nice start. You’ll get better.",
+                "That’s a nice start. Your skills will improve.",
+                "That’s a nice start. You’ll keep getting better."
+            ]
+        },
+        "4": {
+            "question": "I'll try hard!",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        }
+    }
+}

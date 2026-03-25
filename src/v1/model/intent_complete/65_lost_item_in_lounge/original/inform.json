@@ -1,0 +1,160 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "친구가 휴게실에서 물건을 잃어버린 상황이에요. 잃어버린 물건을 찾아주며 대화를 나눠 보세요.",
+            "title": "제가 온라인으로 주문한 건 이건데, 이게 왔네요(?)"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "I can't find it... I used it just once...",
+            "mission": "미션 1\n잃어버린 물건에 대해 자세히 말해보라고 요청해 보세요.\n• 필수 사용 문법\n  - Tell me + what + 주어 + 동사",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 네가 잃어버린 것에 대해 좀 더 말해봐.\n키워드: Tell me more about / lost"
+        },
+        "1": {
+            "is_mission": false,
+            "question": "The orange pen I used yesterday is missing!",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Oh, you mean the dark orange one.\n아, 그 진한 주황색 말하는 거구나."
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Yes. Let's look for it together now.",
+            "mission": "미션 2\n함께 찾다가 발견한 것이 있습니다. 그것이 찾고 있는 것인지 물어 보세요. 또는 상대가 잃어버린 것을 못 찾겠다고 말해 보세요.\n• 필수 사용 문법\n  - Tell me + what + 주어 + 동사",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 이게 네가 찾고 있었던 거야?\n키워드: Is this / looking for\n\n2. 네가 잃어버린 거 못 찾겠어.\n키워드: I can’t find / lost"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Oh, exactly! Thanks."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "I think I should look more."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "I can't find it... I used it just once..."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "I can't find it... I used it just once...",
+            "question_index": "0",
+            "next_question": {
+                "1": "The orange pen I used yesterday is missing!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Tell me more about what you lost.",
+                "Tell me more about the thing that you lost.",
+                "Tell me more about the thing which you lost.",
+                "Please tell me more about what you lost.",
+                "Please explain more about what you lost.",
+                "Explain more about what you lost.",
+                "Can you tell me more about what you lost?",
+                "I want to know more about what you lost."
+            ]
+        },
+        "1": {
+            "question": "The orange pen I used yesterday is missing!",
+            "question_index": "1",
+            "next_question": {
+                "2": "Yes. Let's look for it together now."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh, you mean the dark orange one.",
+                "You mean the dark orange one.",
+                "Oh, you mean the dark orange pen.",
+                "You mean the dark orange pen."
+            ]
+        },
+        "2": {
+            "question": "Yes. Let's look for it together now.",
+            "question_index": "2",
+            "next_question": {
+                "3": "Oh, exactly! Thanks."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Is this what you were looking for?",
+                "Is this the thing that you were looking for?",
+                "Is this the thing which you were looking for?",
+                "Is this what you were trying to find?",
+                "Is this what you wanted to find?",
+                "Is this what you are trying to find?",
+                "Is this pen what you were looking for?",
+                "Is this pen what you were trying to find?",
+                "Is this pen what you wanted to find?",
+                "Is this pen what you are trying to find?",
+                "Is it what you were looking for?",
+                "Is it what you were trying to find?",
+                "Is it what you wanted to find?",
+                "Is it what you are trying to find?",
+                "Is this what we were looking for?",
+                "Is this pen what we were looking for?",
+                "Is it what we were looking for?"
+            ]
+        },
+        "3": {
+            "question": "Yes. Let's look for it together now.",
+            "question_index": "2",
+            "next_question": {
+                "4": "I think I should look more."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I can’t find what you lost.",
+                "I can’t find the thing that you lost.",
+                "I can’t find the thing which you lost.",
+                "I can’t see what you lost."
+            ]
+        },
+        "4": {
+            "question": "Oh, exactly! Thanks.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        },
+        "5": {
+            "question": "I think I should look more.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        }
+    }
+}

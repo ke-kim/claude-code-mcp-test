@@ -1,0 +1,333 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "최근 북한산이 외국인들이 관광 명소가 되어 북한산 어디에 가든 외국인들을 쉽게 볼 수 있어요. 북한산 등산 경험과 계획에 관해 대화를 나눠보세요.",
+            "title": "현재완료 경험 긍정/ 부정"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Have you ever tried hiking Bukhansan?",
+            "mission": "미션 1\n북한산을 등산해 본 적이 있는지 없는지 답변해 보세요.\n• 필수 사용 문법\n  - have (not) + p.p.(과거분사)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 아니요, 거기서 등산해 본 적 없어요.\n키워드: tried hiking / there\n\n2. 거기 한 번 가본 적 있어요.\n키워드: there / once\n\n3. 거기 여러 번 가본 적 있어요.\n키워드: there / several times"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Don't you like hiking?",
+            "mission": "미션 2\n등산과 관련된 경험이 있는지 말해 보세요.\n\n2-1\n등산해 본 적이 없는지, 북한산 등산 경험이 없는지 말해 보세요.\n• 필수 사용 문법\n  - have (not) + p.p.(과거분사)\n\n2-2\n겨울에 북한산 등산 경험에 관해 말해 보세요.\n• 필수 사용 문법\n  - have (not) + p.p.(과거분사)",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. 아니요, 등산해 본 적 없어요.\n키워드: tried hiking\n\n2. I do like hiking, 북한산은 아직 가본 적 없어요.\n키워드: tried / yet"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Have you ever been to Bukhansan in winter? It's absolutely amazing.",
+            "mission": "미션 2\n등산과 관련된 경험이 있는지 말해 보세요.\n\n2-1\n등산해 본 적이 없는지, 북한산 등산 경험이 없는지 말해 보세요.\n• 필수 사용 문법\n  - have (not) + p.p.(과거분사)\n\n2-2\n겨울에 북한산 등산 경험에 관해 말해 보세요.\n• 필수 사용 문법\n  - have (not) + p.p.(과거분사)",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. 아니요, 겨울엔 거기 가본 적 없어요. It’s dangerous, isn’t it?\n키워드: been there / in winter\n\n2. 네, 겨울에 거기 가본 적 있어요. The scenery was incredible.\n키워드: been there / in winter"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Bukhansan is really beautiful and amazing. Let's go together.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Sorry, I’ll pass.\n미안해요, 저는 패스할게요.\n\n2. That sounds great.\n좋아요."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Not really. If you prepare hiking poles, it's not that dangerous.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Then, I’ll give it a try this winter.\n그러면, 이번 겨울에 해볼게요."
+        },
+        "5": {
+            "is_mission": false,
+            "question": "How about going together this winter?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. That sounds great.\n좋아요."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Have you ever tried hiking Bukhansan?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Have you ever tried hiking Bukhansan?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Don't you like hiking?"
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, I haven’t tried hiking there before.",
+                "No, I haven’t hiked there.",
+                "No, I haven’t hiked there before.",
+                "No, I haven’t tried hiking there.",
+                "No, I haven’t tried hiking Bukhansan.",
+                "No, I haven’t tried hiking Bukhansan before.",
+                "No, I haven’t tried there before.",
+                "No, I haven’t tried there.",
+                "No, I haven’t tried Bukhansan.",
+                "No, I haven’t tried Bukhansan before.",
+                "No, I haven’t hiked Bukhansan.",
+                "No, I haven’t hiked Bukhansan before.",
+                "No, I have never hiked there.",
+                "No, I have never hiked there before.",
+                "No, I have never tried hiking there.",
+                "No, I have never tried hiking there before.",
+                "No, I have never tried hiking Bukhansan.",
+                "No, I have never tried hiking Bukhansan before.",
+                "No, I have never hiked Bukhansan.",
+                "No, I have never hiked Bukhansan before.",
+                "No, I have never tried there before.",
+                "No, I have never tried there.",
+                "No, I have never tried Bukhansan.",
+                "No, I have never tried Bukhansan before."
+            ]
+        },
+        "1": {
+            "question": "Have you ever tried hiking Bukhansan?",
+            "question_index": "0",
+            "next_question": {
+                "2": "Have you ever been to Bukhansan in winter? It's absolutely amazing."
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’ve been there once.",
+                "I have hiked there once.",
+                "I have hiked Bukhansan once.",
+                "I have tried hiking there once.",
+                "I have tried hiking Bukhansan once.",
+                "I have been Bukhansan once."
+            ]
+        },
+        "2": {
+            "question": "Have you ever tried hiking Bukhansan?",
+            "question_index": "0",
+            "next_question": {
+                "2": "Have you ever been to Bukhansan in winter? It's absolutely amazing."
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’ve been there several times.",
+                "I have hiked there several times.",
+                "I have hiked Bukhansan several times.",
+                "I have tried hiking there several times.",
+                "I have tried hiking Bukhansan several times.",
+                "I have been Bukhansan several times."
+            ]
+        },
+        "3": {
+            "question": "Don't you like hiking?",
+            "question_index": "1",
+            "next_question": {
+                "3": "Bukhansan is really beautiful and amazing. Let's go together."
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, I haven’t tried hiking before.",
+                "No, I haven’t tried before.",
+                "No, I haven’t hiked before.",
+                "No, I haven’t tried yet.",
+                "No, I haven’t hiked yet.",
+                "No, I’ve never tried before.",
+                "No, I’ve never hiked before.",
+                "No, I’ve never tried yet.",
+                "No, I’ve never hiked yet."
+            ]
+        },
+        "4": {
+            "question": "Don't you like hiking?",
+            "question_index": "1",
+            "next_question": {
+                "3": "Bukhansan is really beautiful and amazing. Let's go together."
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I do like hiking, but I haven’t tried Bukhansan yet.",
+                "I haven’t tried Bukhansan yet.",
+                "I haven’t climbed Bukhansan yet.",
+                "I do like hiking, but I haven’t tried there yet.",
+                "I do like hiking, but I haven’t hiked there yet.",
+                "I do like hiking, but I haven’t hiked Bukhansan yet.",
+                "I do like hiking, but I haven’t tried hiking there yet.",
+                "I do like hiking, but I haven’t tried hiking Bukhansan yet.",
+                "I do like hiking, but I have never tried Bukhansan yet.",
+                "I do like hiking, but I have never tried there yet.",
+                "I do like hiking, but I have never hiked there yet.",
+                "I do like hiking, but I have never hiked Bukhansan yet.",
+                "I do like hiking, but I have never tried hiking there yet.",
+                "I do like hiking, but I have never tried hiking Bukhansan yet.",
+                "I like hiking, but I haven’t tried Bukhansan yet.",
+                "I like hiking, but I haven’t tried there yet.",
+                "I like hiking, but I haven’t hiked there yet.",
+                "I like hiking, but I haven’t hiked Bukhansan yet.",
+                "I like hiking, but I haven’t tried hiking there yet.",
+                "I like hiking, but I haven’t tried hiking Bukhansan yet.",
+                "I like hiking, but I have never tried Bukhansan yet.",
+                "I like hiking, but I have never tried there yet.",
+                "I like hiking, but I have never hiked there yet.",
+                "I like hiking, but I have never hiked Bukhansan yet.",
+                "I like hiking, but I have never tried hiking there yet.",
+                "I like hiking, but I have never tried hiking Bukhansan yet."
+            ]
+        },
+        "5": {
+            "question": "Have you ever been to Bukhansan in winter? It's absolutely amazing.",
+            "question_index": "2",
+            "next_question": {
+                "4": "Not really. If you prepare hiking poles, it's not that dangerous."
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, I haven’t been there in winter. It’s dangerous, isn’t it?",
+                "No, I haven’t been there in winter. Isn’t it dangerous?",
+                "No, I haven’t been Bukhansan in winter. It’s dangerous, isn’t it?",
+                "No, I haven’t been Bukhansan in winter. Isn’t it dangerous?",
+                "No, I have never been there in winter. It’s dangerous, isn’t it?",
+                "No, I have never been there in winter. Isn’t it dangerous?",
+                "No, I have never been Bukhansan in winter. It’s dangerous, isn’t it?",
+                "No, I have never been Bukhansan in winter. Isn’t it dangerous?"
+            ]
+        },
+        "6": {
+            "question": "Have you ever been to Bukhansan in winter? It's absolutely amazing.",
+            "question_index": "2",
+            "next_question": {
+                "5": "How about going together this winter?"
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, I have been there in winter. The scenery was incredible.",
+                "Yes, I have been there in winter.",
+                "Yes, I have been there in winter. The scenery was amazing.",
+                "Yes, I have been Bukhansan in winter. The scenery was incredible.",
+                "Yes, I have been Bukhansan in winter. The scenery was amazing.",
+                "Yes, I have been there in winter. The scenery was nice.",
+                "Yes, I have been Bukhansan in winter. The scenery was nice."
+            ]
+        },
+        "7": {
+            "question": "Bukhansan is really beautiful and amazing. Let's go together.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Sorry, I’ll pass.",
+                "Sorry, I can’t.",
+                "Sorry, I can’t go.",
+                "Sorry, I’m not ready.",
+                "Sorry, I don’t want to hike.",
+                "Sorry, I don’t think I can.",
+                "Sorry, I don’t like hiking."
+            ]
+        },
+        "8": {
+            "question": "Bukhansan is really beautiful and amazing. Let's go together.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That sounds great.",
+                "That's a good idea!",
+                "That's a nice idea!",
+                "That's a great idea!",
+                "That sounds good!",
+                "That sounds nice!"
+            ]
+        },
+        "9": {
+            "question": "Not really. If you prepare hiking poles, it's not that dangerous.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Then, I’ll give it a try this winter.",
+                "Then, I’ll try it this winter.",
+                "Then, I’ll go hiking this winter.",
+                "Then, I’ll try hiking this winter.",
+                "Then, I’ll go there this winter.",
+                "Then, I’ll go to Bukhansan this winter."
+            ]
+        },
+        "10": {
+            "question": "How about going together this winter?",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That sounds great.",
+                "That's a good idea!",
+                "That's a nice idea!",
+                "That's a great idea!",
+                "That sounds good!",
+                "That sounds nice!"
+            ]
+        }
+    }
+}

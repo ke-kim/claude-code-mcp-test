@@ -1,0 +1,80 @@
+첫 번째 턴 유사 답변
+ans1-1
+ 
+
+
+
+
+
+
+🟡 User: I was invited to my friend’s wedding and went there.
+(친구 결혼식 초대 받아서 다녀옴.) 유사 답변
+
+I was invited to my friend’s wedding and attended it.
+I was invited to my friend’s wedding and I attended it.
+I was invited to my friend’s wedding and I went there.
+I was invited to a friend’s wedding and went there.
+I was invited to a friend’s wedding and attended it.
+I was invited to a friend’s wedding and I attended it.
+I was invited to a friend’s wedding and I went there.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+
+
+
+🟡 User: I was given a mobile wedding invitation.
+(모바일 청첩장 받음.) 유사 답변
+
+A mobile wedding invitation was sent to me.
+An online wedding invitation was sent to me.
+A mobile wedding invitation was given to me.
+An online wedding invitation was given to me.
+I was given an online wedding invitation.
+
+
+
+
+
+
+
+🟡 User: I was given a wedding invitation when I met my friends.
+(친구들 만났을 때 청첩장 받음.) 유사 답변
+
+I was given a wedding invitation in person.
+I was given a wedding invitation when I was with my friends.
+A wedding invitation was given to me when I met my friends.
+A wedding invitation was given to me when I was with my friends.
+ 
+
+
+
+
+
+
+🟡 User: It was delivered to my home.
+(집으로 배송됨) 유사 답변
+
+A wedding invitation was delivered to my home.
+I was sent a wedding invitation.
+세 번째 턴 유사 답변
+ans3-1
+
+
+
+
+
+
+
+🟡 User: Don’t forget to send me your wedding invitation.
+(청첩장 저한테 보내는 거 잊지 마세요.) 유사 답변
+
+Please send me your wedding invitation!
+Don’t forget to invite me to your wedding.
+I want to get your wedding invitation.
+Don’t forget to send your wedding invitation to me.

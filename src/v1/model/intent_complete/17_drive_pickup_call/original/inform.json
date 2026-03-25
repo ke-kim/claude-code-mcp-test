@@ -1,0 +1,256 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "친구의 차를 타고 드라이브 가기로 한 상황이에요. 친구의 집 앞에 도착했는데 친구가 어디에 있는지, 무슨 차에 타야 하는지 모르므로 전화로 질문해 보세요.",
+            "title": "저 가방들은 뭐야?"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Hey! I'm waiting for you.",
+            "mission": "미션 1\n현재 위치를 물어보세요.\n• 필수 사용 문법\n  - Where is/are ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 어디야?\n키워드: where / you"
+        },
+        "1": {
+            "is_mission": false,
+            "question": "I'm in my car now. Where are you?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. I’m in front of your house.\n너희 집 앞이야.\n\n2. I’m in the parking lot.\n주차장에 있어.\n\n3. I’m on the first floor.\n1층에 있어."
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Come out to the street, then you'll see my car.",
+            "mission": "미션 2\n차의 색이나 모델, 번호 등에 대해 질문해 보세요.\n• 필수 사용 문법\n  - What is/are ~?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 네 차가 무슨 색이야?\n키워드: what color\n\n2. 네 차의 차종이 뭐야?\n키워드: what / car model\n\n3. 네 차 번호가 뭐야?\n키워드: what / car number"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "It's red, so you can find it easily.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I found your car. I’m coming.\n너 차 찾았어. 바로 갈게."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "It's a Tesla Model 3.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I found your car. I’m coming.\n너 차 찾았어. 바로 갈게."
+        },
+        "5": {
+            "is_mission": false,
+            "question": "It's 2-0-1-6.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I found your car. I’m coming.\n너 차 찾았어. 바로 갈게."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Hey! I'm waiting for you."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Hey! I'm waiting for you.",
+            "question_index": "0",
+            "next_question": {
+                "1": "I'm in my car now. Where are you?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Where are you?",
+                "Where are you now?",
+                "Where are you waiting for me?",
+                "Where are you waiting?",
+                "Where are you waiting now?",
+                "Where are you waiting for me now?",
+                "Where are you now?"
+            ]
+        },
+        "1": {
+            "question": "I'm in my car now. Where are you?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Come out to the street, then you'll see my car."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m in front of your house.",
+                "I am right in front of your house.",
+                "I am in front of your house.",
+                "I am standing in front of your house.",
+                "I am just in front of your house.",
+                "I am at the entrance of your house.",
+                "I am waiting in front of your house."
+            ]
+        },
+        "2": {
+            "question": "I'm in my car now. Where are you?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Come out to the street, then you'll see my car."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m in the parking lot.",
+                "I am at the parking lot.",
+                "I am near the parking lot.",
+                "I am standing in the parking lot.",
+                "I am waiting in the parking lot.",
+                "I am in the garage.",
+                "I am standing at the parking lot.",
+                "I am waiting at the parking lot.",
+                "I am near the garage.",
+                "I am in front of the parking lot.",
+                "I am close to the parking lot.",
+                "I am standing near the parking lot."
+            ]
+        },
+        "3": {
+            "question": "I'm in my car now. Where are you?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Come out to the street, then you'll see my car."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m on the first floor.",
+                "I am on the first floor.",
+                "I am standing on the first floor.",
+                "I am waiting on the first floor.",
+                "I am near the first floor.",
+                "I am close to the first floor.",
+                "I am at the first floor entrance.",
+                "I am on the first floor now.",
+                "I am just on the first floor."
+            ]
+        },
+        "4": {
+            "question": "Come out to the street, then you'll see my car.",
+            "question_index": "2",
+            "next_question": {
+                "3": "It's red, so you can find it easily."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "What color is your car?",
+                "What color is the car?"
+            ]
+        },
+        "5": {
+            "question": "Come out to the street, then you'll see my car.",
+            "question_index": "2",
+            "next_question": {
+                "4": "It's a Tesla Model 3."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "What is your car model?",
+                "What is the car model?",
+                "What is your car type?",
+                "What is the car type?"
+            ]
+        },
+        "6": {
+            "question": "Come out to the street, then you'll see my car.",
+            "question_index": "2",
+            "next_question": {
+                "5": "It's 2-0-1-6."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "What is your car number?",
+                "What is your plate number?",
+                "What is your license plate number?",
+                "What is the car number?",
+                "What is the plate number?",
+                "What is the license plate number?"
+            ]
+        },
+        "7": {
+            "question": "It's red, so you can find it easily.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I found your car. I’m coming.",
+                "I found your car. I am on my way there.",
+                "I found your car. I am coming to your car.",
+                "I found your car. I am heading there.",
+                "I found your car. I am near your car now.",
+                "I found your car. I am almost there.",
+                "I found your car.",
+                "I’m coming."
+            ]
+        },
+        "8": {
+            "question": "It's a Tesla Model 3.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I found your car. I’m coming.",
+                "I found your car. I am on my way there.",
+                "I found your car. I am coming to your car.",
+                "I found your car. I am heading there.",
+                "I found your car. I am near your car now.",
+                "I found your car. I am almost there.",
+                "I found your car.",
+                "I’m coming."
+            ]
+        },
+        "9": {
+            "question": "It's 2-0-1-6.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I found your car. I’m coming.",
+                "I found your car. I am on my way there.",
+                "I found your car. I am coming to your car.",
+                "I found your car. I am heading there.",
+                "I found your car. I am near your car now.",
+                "I found your car. I am almost there.",
+                "I found your car.",
+                "I’m coming."
+            ]
+        }
+    }
+}

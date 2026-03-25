@@ -1,0 +1,151 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+ans1-4
+🟡 User: I do laundry {number of times expressions} a week.
+(일주일에 몇번) 유사 답변 
+
+I wash my clothes {number of times expressions} a week.
+I clean my clothes {number of times expressions} a week.
+I clean my laundry {number of times expressions} a week.
+I wash my laundry {number of times expressions} a week.
+I do my clothes washing {number of times expressions} a week.
+I do the laundry {number of times expressions} a week.
+I wash my clothes {number of times expressions} per week.
+I do my laundry {number of times expressions} per week.   
+I clean my laundry {number of times expressions} per week.
+I wash clothes {number of times expressions} a week.
+I wash the clothes {number of times expressions} a week.
+🟡 User: I do laundry every {day of the week}. (무슨 요일마다) 유사 답변
+
+I wash my clothes every {day of the week}.
+I clean my clothes every {day of the week}.
+I clean my laundry every {day of the week}.
+I wash my laundry every {day of the week}.
+I do my clothes washing every {day of the week}.
+I do the laundry every {day of the week}.
+I do my laundry every {day of the week}.
+I wash clothes every {day of the week}.
+I wash the clothes every {day of the week}.
+🟡 User: I do laundry every other day.(격일로) 유사 답변
+
+I wash my clothes every other day.
+I clean my clothes every other day.
+I clean my laundry every other day.
+I wash my laundry every other day.
+I do my clothes washing every other day.
+I do the laundry every other day.
+I do my laundry every other day.
+I wash clothes every other day.
+I wash the clothes every other day.
+🟡 User: I do laundry every day.(매일) 유사 답변
+
+I wash my clothes every day.
+I clean my clothes every day.
+I clean my laundry every day.
+I wash my laundry every day.
+I do my clothes washing every day.
+I do the laundry every day.
+I do my laundry every day.
+I wash clothes every day.
+I wash the clothes every day.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+🟡 User: I wash my bedding {number of times expressions} a month.
+(한 달에 몇번) 유사 답변
+
+I change and wash my bedding {number of times expressions} a month.
+I wash my bed linens {number of times expressions} a month.
+I wash my bed sheets {number of times expressions} a month.
+I do my bedding laundry {number of times expressions} a month.
+I clean my bedding {number of times expressions} a month.
+I do the laundry for my bedding {number of times expressions} a month.
+🟡 User: I wash my bedding every {length of time}. (얼마마다 한번) 유사 답변
+(length of time: 시간의 길이 → 2주일, 1주일, 한 달 등)
+
+I change and wash my bedding every {length of time}.
+I wash my bed linens every {length of time}.
+I wash my bed sheets every {length of time}.
+I do my bedding laundry every {length of time}.
+I clean my bedding every {length of time}.
+I do the laundry for my bedding every {length of time}.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+🟡 User: Yes, I have a lot of housework.
+(집안일 많음) 유사 답변
+
+Yes, I have a lot of housework when I live alone.
+Yes, I have many chores.
+Yes, I have a lot to do at home.
+Yes, there is a lot of housework.
+Yes, I have many things to clean.
+Yes, I do a lot of cleaning.
+Yes, I do many chores.
+Yes, I have a lot of cleaning to do.
+Yes, I have many house duties.
+Yes, I have many chores when I live alone.
+Yes, I have a lot to do at home when I live alone.
+Yes, there is a lot of housework when I live alone.
+Yes, I have many things to clean when I live alone.
+Yes, I do a lot of cleaning when I live alone.
+Yes, I do many chores when I live alone.
+Yes, I have a lot of cleaning to do when I live alone.
+Yes, I have many house duties when I live alone.
+🟡 User: It depends on the day. (때에 따라 다름) 유사 답변
+
+It changes every day.
+It’s different every day.
+It’s not always the same.
+It’s different depending on the day.
+Some days I do a lot, some days I do less.
+It’s not the same every day.
+It varies from day to day.
+It’s different from day to day.
+I have a bit sometimes, but not always.
+🟡 User: No, I don’t have a lot of housework. (집안일 적음) 유사 답변
+
+No, I don’t have many chores.
+No, I have only a little housework.
+No, it’s not hard to do housework.
+No, I don’t have much to clean.
+No, I have few jobs at home.
+No, I don’t have a lot to do.
+No, I have little housework.
+No, I don’t do many house chores.
+No, I don’t have many things to clean.
+No, I have little cleaning to do.
+No, I have few chores to do.
+No, I don’t have a lot of housework when I live alone.
+No, I don’t have many chores when I live alone.
+No, I have only a little housework when I live alone.
+No, it’s not hard to do housework when I live alone.
+No, I don’t have much to clean when I live alone.
+No, I have few jobs at home when I live alone.
+No, I don’t have a lot to do when I live alone.
+No, I have little housework when I live alone.
+No, I don’t do many house chores when I live alone.
+No, I don’t have many things to clean when I live alone.
+No, I have little cleaning to do when I live alone.
+No, I have few chores to do when I live alone.
+네 번째 턴 유사 답변
+ans4-1
+🟡 User: Don’t worry. Living alone is good.
+(혼자 사는 건 좋음) 유사 답변
+
+Don’t worry. Living alone is fine.
+Don’t worry. Living alone is nice.
+Don’t worry. Living alone is not bad.
+Don’t worry. Living alone is not too bad.
+Don’t worry. Living alone is fun.
+Don’t worry. Living alone is great.
+Don’t worry. Living alone is cool.
+Don’t worry. Living alone is really good.
+Don’t worry. Living alone is interesting.
+Don’t worry. Living alone is a good experience.
+Don’t worry. Living alone is very nice.
+Don’t worry. Living alone is good for you.
+Don’t worry. Living alone is a good thing.

@@ -1,0 +1,198 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+🟡 User:  I get up at {time} and go to work at {time}. 
+(일어나는 시간과 출근 시간을 언급) 유사 답변
+
+I get up at {time} and go to work by {time}.
+I wake up at {time} and go to work at {time}.
+I wake up at {time} and go to work by {time}.
+I wake up at {time} and go to the office at {time}.
+I wake up at {time} and go to the office by {time}.
+I get out of bed at {time} and go to work by {time}.
+I get up around {time} and start work at {time}.
+I get up by {time} and go to work at {time}.
+I get up at {time} and head to work at {time}.
+I get up at {time} and head to work by {time}.
+I wake up around {time} and go to the office at {time}.
+I get up at {time} and start work at {time}.
+🟡 User:  I work from home. I get up at {time} and start work at {time}.
+(재택근무자가 일어나는 시간과 일 시작 시간을 언급) 유사 답변
+
+I get up at {time} and start work at {time}.
+I work at home. I usually wake up at {time} and begin at {time}.
+I don’t go to the office. I get up at {time} and start work at {time}.
+I work remotely. I wake up around {time} and start working at {time}.
+I work from home. I get up late, around {time}, and begin work at {time}.
+I don’t commute. I wake up at {time} and start at {time}.
+I work online. I get up at {time} and start work at {time}.
+I stay home for work. I wake up at {time} and work from {time}.
+I work from home, so I wake up around {time} and start at {time}.
+I work at home. I usually get up at {time} and begin at {time}.
+I work at home. I get up at {time} and start my work at {time}.
+I work online, so I get up at {time} and begin at {time}.
+I don’t go to an office. I wake up at {time} and start at {time}.
+🟡 User:  I have flexible work hours, so I get up at different times.  (유연근무자가 일어나는 시간과 출근하는 시간을 언급) 유사 답변
+
+I get up at different times.
+I have flexible hours. I wake up at different times. 
+I have flexible hours, so I wake up at different times. 
+I have flexible hours. I get up based on my schedule.
+I have flexible hours, so I get up based on my schedule.
+I have flexible work hours. I get up at different times.
+I have flexible work hours, so I get up at different times.
+I have flexible work hours. I wake up at different times. 
+I have flexible work hours, so I wake up at different times. 
+I have flexible work hours. I get up based on my schedule.
+I have flexible work hours, so I get up based on my schedule.
+I work flexibly. I get up at different times.
+I work flexibly, so I get up at different times.
+I work flexibly. I wake up at different times. 
+I work flexibly, so I wake up at different times. 
+I work flexibly. I get up based on my schedule.
+I work flexibly, so I get up based on my schedule.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+ans2-4
+🟡 User: I go to a restaurant with my coworkers.
+(동료와 점심 먹는다는 내용의) 유사 답변
+
+I go to a restaurant with my colleagues.
+I go to a restaurant with my team members.
+I go to a restaurant with my teammates.
+I go to a restaurant with my work colleagues.
+I have lunch with my coworkers.
+I have lunch with my colleagues.
+I have lunch with my team members.
+I have lunch with my teammates.
+I have lunch with my work colleagues.
+I eat lunch with my coworkers.
+I eat lunch with my colleagues.
+I eat lunch with my team members.
+I eat lunch with my peers.
+I eat lunch with my teammates.
+I eat lunch with my work colleagues.
+I go to lunch with my coworkers.
+I go to lunch with my colleagues.
+I go to lunch with my team members.
+I go to lunch with my peers.
+I go to lunch with my teammates.
+I go to lunch with my work colleagues.
+I grab lunch with my coworkers.
+I grab lunch with my colleagues.
+I grab lunch with my team members.
+I grab lunch with my peers.
+I grab lunch with my teammates.
+I grab lunch with my work colleagues.
+I enjoy lunch with my coworkers.
+I enjoy lunch with my colleagues.
+I enjoy lunch with my team members.
+I enjoy lunch with my peers.
+I enjoy lunch with my teammates.
+I enjoy lunch with my work colleagues.
+🟡 User: I make lunch at home. 
+(집에서 직접 요리해서 먹는다는 내용의) 유사 답변
+
+I cook lunch by myself.
+I cook lunch at home.
+I cook lunch and eat it alone.
+I cook lunch alone.
+I make lunch by myself.
+I make lunch at home.
+I make lunch and eat it alone.
+I make lunch alone.
+I usually make my own lunch by myself.
+I usually make my own lunch at home.
+I usually make my own lunch and eat it alone.
+I usually make my own lunch alone.
+I make a simple meal by myself.
+I make a simple meal at home.
+I make a simple meal and eat it alone.
+I make a simple meal alone.
+🟡 User: I order lunch with a delivery app. 
+(배달해서 먹는다는 내용의) 유사 답변
+
+I usually order lunch online.
+I order food.
+I usually order food.
+I order food with a delivery app.
+I order food with a delivery application.
+I usually order food with a delivery app.
+I usually order food with a delivery application.
+I use an app to order lunch.
+I use an application to order lunch.
+🟡 User: I eat {simple food} alone.
+(혼자 간단한 음식을 먹는다는 내용의) 유사 답변
+
+I have {simple food} alone.
+I just have {simple food} alone.
+I just grab a {simple food} alone.
+I just grab a {simple food} and eat alone.
+I eat {simple food} by myself. 
+I have {simple food} by myself.
+I just have {simple food} by myself.
+I just grab a {simple food} and eat alone.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+ans3-4
+🟡 User: I go to the gym and work out hard.
+(퇴근 후 운동한다는 의미의) 유사 답변
+
+I go to the gym after work.
+I exercise after work.
+I work out after work.
+I enjoy working out after work.
+I enjoy exercising after work.
+I enjoy going to the gym after work.
+I love to exercise after work.
+I love to work out after work.
+I love to go to the gym after work.
+🟡 User: I just watch TV or YouTube.
+(그냥 TV보거나 유튜브 본다는 의미의) 유사 답변
+
+I usually just watch TV or YouTube.
+I just watch TV or YouTube after work.
+I usually just watch TV or YouTube after work.
+I spend my time watching TV or YouTube.
+After work, I just watch TV or YouTube.
+I just watch TV shows or YouTube.
+I usually just watch TV shows or YouTube.
+I just watch TV or YouTube to relax.
+I usually just watch TV or YouTube to relax.
+🟡 User:  I sometimes meet up with friends for a drink.
+(가끔 친구 만나서 술 한잔 한다는 의미의) 유사 답변
+
+I sometimes have a drink with my friends.
+Sometimes I have a drink with my friends.
+Sometimes I meet my friends and have a drink.
+I sometimes meet my friends and have a drink.
+I hang out with friends and drink sometimes.
+I like to meet friends for a drink sometimes.
+I sometimes go for drinks with my friends.
+I meet my friends sometimes to have a drink.
+I sometimes enjoy a drink with my friends.
+Sometimes I enjoy a drink with my friends.
+🟡 User:  Work ends late, so I just go home and sleep.
+(야근으로 힘들어서 집에 가서 그냥 잔다는 의미의) 유사 답변
+
+I just go home and sleep.
+Work ends late, so I go to bed right away.
+Work ends late, so I only have time to sleep.
+Work ends late, so I go to bed early.
+Work finishes late, so I just go home and sleep.
+Work finishes late, so I go to bed right away.
+Work finishes late, so I only have time to sleep.
+Work finishes late, so I go to bed early.
+I come home late, so I just go home and sleep.
+I come home late, so I go to bed right away.
+I come home late, so I only have time to sleep.
+I come home late, so I go to bed early.
+I get off work late, so I just go home and sleep.
+I get off work late, so I go to bed right away.
+I get off work late, so I only have time to sleep.
+I get off work late, so I go to bed early.

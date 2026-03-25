@@ -1,0 +1,232 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "친구를 집에 초대해서 시간 가는 줄 모르고 놀다가 밤이 늦었어요. 집에 가야 한다고 말하는 친구에게 자신의 뜻을 얘기해 보세요.",
+            "title": "조동사 can, will"
+        },
+        "0": {
+            "is_mission": false,
+            "question": "Oh! It's already 11. I should get going.",
+            "guide": "아래 문장을 말해 보세요.\n\nReally? Time flies.\n정말로? 시간이 정말 빨리 가네."
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Is there any public transportation running at this hour?",
+            "mission": "미션 1\n대중교통을 아직 탈 수 있냐는 질문에 답해 보세요.\n• 필수 사용 문법\n  - 조동사 can",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Around this time, 아직 지하철을 탈 수 있어.\n키워드: still catch\n\n2. It’s too late. 원하면 자고 가도 돼.\n키워드: stay over / if\n\n3. 집까지 데려다 줄 수 있어.\n키워드: give / a ride home"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Then I'd better hurry.",
+            "mission": "미션 2\n오늘 밤 혹은 앞으로의 계획에 대해 말해 보세요.\n\n2-1\n다음에 또 재밌게 놀자고 말해 보세요.\n• 필수 사용 문법\n  - 조동사 will\n\n2-2\n밤늦게까지 놀자고 말해 보세요.\n• 필수 사용 문법\n  - 조동사 will\n\n2-3\n택시를 잡아주겠다고 말해 보세요.\n• 필수 사용 문법\n  - 조동사 will",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 그래, 다음에 또 같이 즐겁게 시간 보내자.\n키워드: another fun time / next time"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "Really? Are you sure that's okay?",
+            "mission": "미션 2\n오늘 밤 혹은 앞으로의 계획에 대해 말해 보세요.\n\n2-1\n다음에 또 재밌게 놀자고 말해 보세요.\n• 필수 사용 문법\n  - 조동사 will\n\n2-2\n밤늦게까지 놀자고 말해 보세요.\n• 필수 사용 문법\n  - 조동사 will\n\n2-3\n택시를 잡아주겠다고 말해 보세요.\n• 필수 사용 문법\n  - 조동사 will",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Of course! 밤새 놀아보자!\n키워드: hang out / all night"
+        },
+        "4": {
+            "is_mission": true,
+            "question": "Oh no, you don't have to. You must be tired too.",
+            "mission": "미션 2\n오늘 밤 혹은 앞으로의 계획에 대해 말해 보세요.\n\n2-1\n다음에 또 재밌게 놀자고 말해 보세요.\n• 필수 사용 문법\n  - 조동사 will\n\n2-2\n밤늦게까지 놀자고 말해 보세요.\n• 필수 사용 문법\n  - 조동사 will\n\n2-3\n택시를 잡아주겠다고 말해 보세요.\n• 필수 사용 문법\n  - 조동사 will",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 그러면 택시 잡아줄게.\n키워드: grab a taxi"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Oh! It's already 11. I should get going."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Oh! It's already 11. I should get going.",
+            "question_index": "0",
+            "next_question": {
+                "1": "Is there any public transportation running at this hour?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "\"Really? Time flies.\"",
+                "Time flies.",
+                "Really? Time really flies.",
+                "Really? Time passed quickly.",
+                "Really? Time passed so quickly.",
+                "Really? Time went by so fast.",
+                "Really? Time went by so quickly."
+            ]
+        },
+        "1": {
+            "question": "Is there any public transportation running at this hour?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Then I'd better hurry."
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "\"Around this time, you can still catch the subway.\"",
+                "You can still catch the subway.",
+                "You can still take the subway.",
+                "You can still use the subway.",
+                "You can still ride the subway.",
+                "You can still get on the subway.",
+                "You can still make it to the subway.",
+                "Around this time, you can still take the subway.",
+                "Around this time, you can still use the subway.",
+                "Around this time, you can still ride the subway.",
+                "Around this time, you can still get on the subway.",
+                "Around this time, you can still make it to the subway."
+            ]
+        },
+        "2": {
+            "question": "Is there any public transportation running at this hour?",
+            "question_index": "1",
+            "next_question": {
+                "3": "Really? Are you sure that's okay?"
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "\"It’s too late. You can stay over if you want.\"",
+                "You can stay over if you want.",
+                "It’s too late. You can sleep here if you want.",
+                "It’s too late. You can stay if you want.",
+                "It’s too late. You can stay over tonight if you want.",
+                "It’s too late. You can just stay here if you want.",
+                "It’s too late. You can sleep over if you want.",
+                "It’s too late. You can stay with me tonight if you want.",
+                "It’s too late. You can stay over.",
+                "It’s too late. You can sleep here.",
+                "It’s too late. You can stay here."
+            ]
+        },
+        "3": {
+            "question": "Is there any public transportation running at this hour?",
+            "question_index": "1",
+            "next_question": {
+                "4": "Oh no, you don't have to. You must be tired too."
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-3"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "\"I can give you a ride home.\"",
+                "I can give you a ride.",
+                "I can give you a lift.",
+                "I can drive you home.",
+                "I can take you home."
+            ]
+        },
+        "4": {
+            "question": "Then I'd better hurry.",
+            "question_index": "2",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "\"Yeah, we'll have another fun time together next time.\"",
+                "We’ll have another fun time together next time.",
+                "Yes, we'll have another fun time together next time.",
+                "Yeah, we’ll have fun together again next time.",
+                "Yes, we’ll have fun together again next time.",
+                "Yeah, we’ll hang out more next time.",
+                "Yes, we’ll hang out more next time.",
+                "Yeah, we’ll have more fun next time.",
+                "Yes, we’ll have more fun next time.",
+                "Yeah, we’ll have another great time together next time.",
+                "Yes, we’ll have another great time together next time."
+            ]
+        },
+        "5": {
+            "question": "Really? Are you sure that's okay?",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "\"Of course! We'll hang out all night.\"",
+                "We’ll hang out all night.",
+                "Of course! We'll hang out all night together.",
+                "Of course! We will stay up all night.",
+                "Of course! We will stay up all night together.",
+                "Of course! We will talk all night long.",
+                "Of course! We will talk all night long together.",
+                "Of course! We will spend all night.",
+                "Of course! We will spend all night together.",
+                "Of course! We will have fun all night long."
+            ]
+        },
+        "6": {
+            "question": "Oh no, you don't have to. You must be tired too.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-3"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "\"Then I’ll grab a taxi for you.”",
+                "I’ll grab a taxi.",
+                "Then I’ll grab a taxi.",
+                "I’ll grab a taxi for you.",
+                "Then I’ll get a taxi for you.",
+                "Then I’ll call a taxi for you.",
+                "Then I’ll grab a cab for you.",
+                "Then I’ll get a cab for you.",
+                "Then I’ll call a cab for you."
+            ]
+        }
+    }
+}

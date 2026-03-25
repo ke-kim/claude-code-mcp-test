@@ -1,0 +1,184 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+
+
+
+
+🟡 User:  Yeah, it's pouring right now. (‘지금 비가 아주 많이 오고 있다’라는 의미의 유사표현)
+
+Yeah, it’s pouring down right now.
+Yeah, it’s raining a lot right now.
+Yeah, it’s raining heavily right now.
+Yeah, it’s raining so much right now.
+Yeah, it’s pouring now.
+Yeah, it’s pouring down now.
+Yeah, it’s raining a lot now.
+Yeah, it’s raining heavily now.
+Yeah, it’s raining so much now.
+It’s pouring right now.
+It’s pouring down right now.
+It’s raining a lot right now.
+It’s raining heavily right now.
+It’s raining so much right now.
+It’s pouring now.
+It’s pouring down now.
+It’s raining a lot now.
+It’s raining heavily now.
+It’s raining so much now.
+
+
+
+
+🟡 User:  It's raining just a little.
+(‘비가 살짝 오고 있다’라는 의미의 유사표현)
+
+It’s raining just a little now.
+It’s raining a little now.
+It’s raining a bit now.
+It’s raining just a bit now.
+It’s raining only a little now.
+It’s raining just a little right now.
+It’s raining a little right now.
+It’s raining a bit right now.
+It’s raining just a bit right now.
+It’s raining only a little right now.
+It’s raining just a little outside.
+It’s raining a little outside.
+It’s raining a bit outside.
+It’s raining just a bit outside.
+It’s raining only a little outside.
+
+
+
+
+🟡 User: No, it's not raining yet. (‘아직 비가 오지 않고 있다’라는 의미의 유사표현)
+
+No, it’s not raining right now.
+No, it’s not raining now.
+No, it’s not raining outside.
+No, it’s not raining outside yet.
+It's not raining yet.
+It’s not raining right now.
+It’s not raining now.
+It’s not raining outside.
+It’s not raining outside yet.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+ans2-4
+
+
+
+
+🟡 User:  I'm checking the weather on the app right now. (‘나는 지금 날씨 앱을 확인하고 있다’라는 의미의 유사표현)
+
+I’m checking the weather app right now.
+I’m checking the weather on my phone right now.
+I’m checking the weather on my phone now.
+I’m checking the weather right now.
+I’m checking the weather now.
+I’m looking at the weather app right now.
+I’m looking at the weather app now.
+I’m looking at the weather on my phone right now.
+I’m looking at the weather on my phone now.
+
+
+
+
+🟡 User: No! Mom is waiting at the station.  (‘엄마가 역에서 기다리고 있다’라는 의미의 유사표현)
+
+Mom is waiting at the station.
+No! Mom is waiting for us at the station.
+No! Mom is waiting for us at the station now.
+No! Mom is waiting for us at the station right now.
+No! Mom is waiting right now at the station.
+No! Mom is waiting now at the station.
+No! Mom is waiting near the station.
+No! Mom is waiting at the station now.
+No! Mom is waiting at the station right now.
+
+
+
+
+🟡 User: Okay, I'm putting on my shoes now. (‘나는 지금 신발을 신고 있다’라는 의미의 유사표현)
+
+Okay, I’m wearing my shoes now.
+Okay, I’m wearing my shoes right now.
+Okay, I’m putting my shoes on now.
+Okay, I’m putting my shoes on right now.
+Okay, I’m putting on my shoes right now.
+I’m wearing my shoes now.
+I’m wearing my shoes right now.
+I'm putting on my shoes now.
+I’m putting my shoes on now.
+I’m putting my shoes on right now.
+I’m putting on my shoes right now.
+
+
+
+
+🟡 User: Okay, I'm carrying an umbrella. (‘비가 올까봐 내가 지금 우산을 챙기고 있다’라는 의미의 유사표현)
+
+Okay, I’m carrying an umbrella with me.
+Okay, I’m carrying my umbrella.
+Okay, I’m carrying my umbrella with me.
+Okay, I’m bringing an umbrella.
+Okay, I’m bringing an umbrella with me.
+Okay, I’m bringing my umbrella.
+Okay, I’m bringing my umbrella with me.
+I'm carrying an umbrella.
+I’m carrying an umbrella with me.
+I’m carrying my umbrella.
+I’m carrying my umbrella with me.
+I’m bringing an umbrella.
+I’m bringing an umbrella with me.
+I’m bringing my umbrella.
+I’m bringing my umbrella with me.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+🟡 User: It says the rain will stop in 30 minutes. (‘30분 뒤에 비가 그친대요’라는 의미의 유사표현)
+
+The rain will stop in 30 minutes. 
+The rain will stop after 30 minutes. 
+The rain will stop within 30 minutes. 
+It says the rain will stop after 30 minutes. 
+It says the rain will stop within 30 minutes. 
+It says that the rain will stop in 30 minutes. 
+It says that the rain will stop after 30 minutes. 
+It says that the rain will stop within 30 minutes.
+Tha app says it will stop after 30 minutes. 
+Tha app says it will stop within 30 minutes. 
+Tha app says that it will stop in 30 minutes. 
+Tha app says that it will stop after 30 minutes. 
+Tha app says that it will stop within 30 minutes.
+
+
+
+
+🟡 User: Let’s take a big umbrella. (‘안 젖기 위해 큰 우산을 가져가자’라는 의미의 유사표현)
+
+Let’s bring a big umbrella.
+Let’s carry a big umbrella.
+Let’s take our big umbrella.
+Let’s bring our big umbrella.
+Let’s carry our big umbrella.
+
+
+
+
+🟡 User: That's a good idea! ('좋은 생각이에요'라는 의미의 유사표현)
+
+That's a nice idea!
+That's a great idea!
+That sounds good!
+That sounds nice!
+That sounds great!

@@ -1,0 +1,286 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "주말에 계획에 관해 대화를 나눠보세요.",
+            "title": "내 발음과 강세가 좋아지는 꿀팁 5가지"
+        },
+        "0": {
+            "is_mission": false,
+            "question": "What are you doing this weekend?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. I’m thinking of going to the mall.\n쇼핑몰에 갈까 생각 중이에요.\n\n2. I might go for a walk in the park.\n공원 산책 갈지도 몰라요."
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Are you planning to buy something?",
+            "mission": "미션\n다음에 주의하여 발음을 해보세요.\n1. mall 또는 park에 간다고 말해보기\n2. /mall/, /tall/, /saw/의 /ɔ:/를 /ㅗ/가 아닌 /ㅓ/로 발음하기\n3. 단어나 문장의 강세가 없는 부분은 힘을 빼고 /ㅡ/로 말해보기\n4. /k/, /t/, /p/가 s 뒤에나 모음 사이에 올 때는 /ㄲ/, /ㄸ/, /ㅃ/로 발음하기",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Yes, I’m looking for a new cell phone.\n네, 새 휴대폰을 찾고 있어요.\n\n2. No, I just want to stop by a cafe.\n아니요. 그냥 카페에 잠깐 들르고 싶어요."
+        },
+        "2": {
+            "is_mission": true,
+            "question": "That sounds relaxing. Are you going with someone?",
+            "mission": "미션\n다음에 주의하여 발음을 해보세요.\n1. mall 또는 park에 간다고 말해보기\n2. /mall/, /tall/, /saw/의 /ɔ:/를 /ㅗ/가 아닌 /ㅓ/로 발음하기\n3. 단어나 문장의 강세가 없는 부분은 힘을 빼고 /ㅡ/로 말해보기\n4. /k/, /t/, /p/가 s 뒤에나 모음 사이에 올 때는 /ㄲ/, /ㄸ/, /ㅃ/로 발음하기",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Yes, I’m going with my friend. He is tall and good-looking.\n네, 제 친구랑 가요. 그는 키가 크고 잘생겼어요.\n\n2. Maybe alone. I might call my cousin.\n아마 혼자 갈 거예요. 사촌에게 전화할 수도 있어요."
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Cool. I can give you a ride.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Thanks! That would be great.\n고마워요! 그러면 좋겠어요."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Okay. I hope you have a good time.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Thanks! I’m sure I will.\n고마워요! 분명히 그럴 거예요."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "What are you doing this weekend?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "What are you doing this weekend?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Are you planning to buy something?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m thinking of going to the mall.",
+                "I want to go to the mall.",
+                "I plan to go to the mall.",
+                "I may go to the mall.",
+                "I might go to the mall.",
+                "I am going to the mall.",
+                "I will go to the mall.",
+                "I feel like going to the mall.",
+                "I think I will go to the mall.",
+                "I’m going shopping at the mall.",
+                "I’m going to visit the mall.",
+                "I want to visit the mall.",
+                "Maybe I go to the mall.",
+                "I may visit the mall.",
+                "I plan to visit the mall.",
+                "I think I’ll visit the mall."
+            ]
+        },
+        "1": {
+            "question": "What are you doing this weekend?",
+            "question_index": "0",
+            "next_question": {
+                "2": "That sounds relaxing. Are you going with someone?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I might go for a walk in the park.",
+                "I may walk in the park.",
+                "I want to walk in the park.",
+                "I will walk in the park.",
+                "I think I’ll walk in the park.",
+                "I am going to the park to walk.",
+                "Maybe I’ll go to the park.",
+                "I plan to walk in the park.",
+                "I might go to the park for a walk.",
+                "I feel like walking in the park.",
+                "I want to go to the park.",
+                "I may visit the park.",
+                "I will take a walk in the park.",
+                "Maybe I will walk in the park.",
+                "I think I’ll walk in the park.",
+                "I may take a walk in the park."
+            ]
+        },
+        "2": {
+            "question": "Are you planning to buy something?",
+            "question_index": "1",
+            "next_question": {
+                "3": "Cool. I can give you a ride."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, I’m looking for a new cell phone.",
+                "Yes, I need a new cell phone.",
+                "Yes, I want a new cell phone.",
+                "Yes, I want to buy a new cell phone.",
+                "Yes, I will buy a new cell phone.",
+                "Yes, I plan to get a new cell phone.",
+                "Yes, I plan to buy a new cell phone.",
+                "Yes, I’m buying a new cell phone.",
+                "Yes, I’m finding a new cell phone.",
+                "Yes, I go to get a new cell phone.",
+                "Yes, I hope to get a new cell phone.",
+                "Yes, I shop for a new cell phone.",
+                "Yes, I’ll get a new cell phone."
+            ]
+        },
+        "3": {
+            "question": "Are you planning to buy something?",
+            "question_index": "1",
+            "next_question": {
+                "3": "Cool. I can give you a ride."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, I just want to stop by a café.",
+                "No, I will go to a café.",
+                "No, I’ll visit a café.",
+                "No, I’ll stop at a café.",
+                "No, I’ll go to drink coffee at a cafe.",
+                "No, I may go to a café.",
+                "No, I can go to a café.",
+                "No, I want coffee at a cafe.",
+                "No, I want to drink coffee at a cafe.",
+                "No, I go to have coffee at a cafe.",
+                "No, just to a café.",
+                "No, I like to visit a café.",
+                "No, maybe a café.",
+                "No, I’ll drop by a café."
+            ]
+        },
+        "4": {
+            "question": "That sounds relaxing. Are you going with someone?",
+            "question_index": "2",
+            "next_question": {
+                "4": "Okay. I hope you have a good time."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "\"Yes, I'm going with my friend. He is tall and good-looking.\"",
+                "Yes, I’m going with my friend. He is tall and good-looking.",
+                "Yes, my friend will come. He is tall and good-looking.",
+                "Yes, I go with my tall, good-looking friend.",
+                "Yes, I’m with my tall and good-looking friend.",
+                "Yes, I go with my friend. He is tall and good-looking.",
+                "Yes, I will go with my friend. He is tall and good-looking.",
+                "Yes, I’m going with my tall friend. He is good-looking.",
+                "Yes, my friend goes with me. He is tall and good-looking.",
+                "Yes, I will join my tall and good-looking friend.",
+                "Yes, I am with my tall, good-looking friend.",
+                "Yes, my tall friend comes. He looks good.",
+                "Yes, I’m going with my friend. He looks nice.",
+                "Yes, my tall friend is coming. He is good-looking.",
+                "Yes, I’m going with my friend. He is tall and handsome.",
+                "Yes, my friend will come. He is tall and handsome.",
+                "Yes, I go with my tall, handsome friend.",
+                "Yes, I’m with my tall and handsome friend.",
+                "Yes, I go with my friend. He is tall and handsome.",
+                "Yes, I will go with my friend. He is tall and handsome.",
+                "Yes, I’m going with my tall friend. He is handsome.",
+                "Yes, my friend goes with me. He is tall and handsome.",
+                "Yes, I will join my tall and handsome friend.",
+                "Yes, I am with my tall, handsome friend.",
+                "Yes, my tall friend comes. He looks handsome.",
+                "Yes, I’m going with my friend. He looks handsome.",
+                "Yes, my tall friend is coming. He is handsome."
+            ]
+        },
+        "5": {
+            "question": "That sounds relaxing. Are you going with someone?",
+            "question_index": "2",
+            "next_question": {
+                "4": "Okay. I hope you have a good time."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Maybe alone. I might call my cousin.",
+                "Maybe I go alone, but I may call my cousin.",
+                "I may go alone, but I might call my cousin too.",
+                "Maybe alone, but I may ask my cousin.",
+                "I may go alone, but maybe I call my cousin.",
+                "Maybe just me, but I can call my cousin.",
+                "I think alone, but I may call my cousin.",
+                "I may be alone, but I can call my cousin.",
+                "I might go alone, but I can ask my cousin.",
+                "Alone, maybe, but I might call my cousin.",
+                "I can go alone, but maybe I call my cousin.",
+                "Maybe I will go alone, but I may call my cousin.",
+                "I may go alone, or I can call my cousin.",
+                "I think I go alone, but I can call my cousin.",
+                "Maybe only me, but I might call my cousin.",
+                "I might be alone, but I may ask my cousin to come."
+            ]
+        },
+        "6": {
+            "question": "Cool. I can give you a ride.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Thanks! That would be great.",
+                "Thanks! That is nice.",
+                "Thanks! Sounds good.",
+                "Thanks! Good idea.",
+                "Thanks! That’s great.",
+                "Thanks! I like that.",
+                "Thanks! I appreciate that.",
+                "Thanks! I love that.",
+                "Thanks! That’s kind.",
+                "Thanks! Okay, good.",
+                "Thanks! Very nice.",
+                "Thanks! That’s fine.",
+                "Thanks! Sure.",
+                "Thanks! I say yes.",
+                "Thanks! Good plan.",
+                "Thanks! Very good."
+            ]
+        },
+        "7": {
+            "question": "Okay. I hope you have a good time.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Thanks! I’m sure I will.",
+                "Thanks! Yes, I will.",
+                "Thanks! I will.",
+                "Thanks! I’m sure I will.",
+                "Thanks! I think so.",
+                "Thanks! Yes, sure.",
+                "Thanks! I will enjoy.",
+                "Thanks! I plan to.",
+                "Thanks! Yes, I can.",
+                "Thanks! Sure I will.",
+                "Thanks! I hope so.",
+                "Thanks! I will have fun."
+            ]
+        }
+    }
+}

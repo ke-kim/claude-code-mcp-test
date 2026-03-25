@@ -1,0 +1,72 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+
+
+
+
+🟡 User: There’s a shopping mall near my office.
+(회사 근처 쇼핑몰) 유사 답변
+
+There is a shopping mall close to my office.
+There is a shopping mall not far from my office.
+There is a shopping mall nearby my office.
+There is a shopping mall a few minutes from my office.
+
+
+
+
+🟡 User: There’ a new shopping mall in my neighborhood. (동네에 생긴 새로운 쇼핑몰) 유사 답변
+
+There is a new shopping mall nearby my neighborhood.
+There is a new shopping mall close to my house.
+There is a new shopping mall not far from my neighborhood.
+There is a new shopping mall in our neighborhood.
+There is a new shopping mall just a few minutes from my neighborhood.
+두 번째 턴 유사 답변
+ans2-1
+
+
+
+
+🟡 User: There are almost no people.
+(거의 없음) 유사 답변
+
+There are hardly any people.
+There are just a small number of people.
+There are nearly no people here.
+There are few people.
+There are almost no people here.
+There are very few people.
+There are few people around.
+There are almost no people inside.
+There are almost no people in this place.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+🟡 User: Sure, you can come now.
+(쇼핑몰로 와도 됨) 유사 답변
+
+Sure, you can come.
+Sure, you can come here.
+Sure, you can come over.
+Sure, you can come here now.
+Sure, you can come anytime.
+Sure, come now.
+
+
+
+
+🟡 User: Sorry, I’m busy shopping.
+(쇼핑몰로 안 왔으면 좋겠음) 유사 답변
+
+Sorry, I’m busy now.
+Sorry, I’m shopping now.
+Sorry, I can’t meet now.
+Sorry, I’m not free now.
+Sorry, I’m tired now.
+Sorry, I can’t see you now.

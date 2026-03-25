@@ -1,0 +1,224 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+
+
+
+
+
+
+
+🟡 User:  Yes, I have a friend who lives in Sydney. (네, 시드니에 사는 친구가 있어요. 라는 의미의 유사표현)
+
+I have a friend who lives in Sydney.
+Yes, I have a friend who is from Sydney.
+Yes, I know a friend who is living in Sydney.
+Yes, I have a friend who stays in Sydney.
+Yes, there’s a friend who lives in Sydney.
+Yes, there’s a friend who is living in Sydney.
+
+
+
+
+
+
+
+🟡 User: Yes, I have a friend who lives in Moscow. (네, 나는 모스크바에 사는 친구가 있어요. 라는 의미의 유사표현)
+
+I have a friend who lives in Moscow.
+Yes, I have a friend who is from Moscow.
+Yes, I know a friend who is living in Moscow.
+Yes, I have a friend who stays in Moscow.
+Yes, there’s a friend who lives in Moscow.
+Yes, there’s a friend who is living in Moscow.
+
+
+
+
+
+
+
+🟡 User: Yes, I have a friend who lives in Madrid. (네, 나는 마드리드에 사는 친구가 있어요. 라는 의미의 유사표현)
+
+I have a friend who lives in Madrid.
+Yes, I have a friend who is from Madrid.
+Yes, I know a friend who is living in Madrid.
+Yes, I have a friend who stays in Madrid.
+Yes, there’s a friend who lives in Madrid.
+Yes, there’s a friend who is living in Madrid.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+
+
+
+🟡 User:  We became friends in an online game community. (우리는 온라인 게임 커뮤니티에서 친구가 됐어요. 라는 의미의 유사표현)
+
+We met through an online game community.
+We got close in an online game community.
+We got to know each other in an online game community.
+We first met in an online game community.
+We met in an online game community.
+We became friends in an online game.
+We met through an online game.
+We got close in an online game.
+We first met in an online game.
+We met in an online game.
+
+
+
+
+
+
+
+🟡 User:  We got to know each other on a language exchange app. (우리는 언어 교환 앱에서 서로 알게 됐어요. 라는 의미의 유사표현)
+
+We talked through a language exchange app.
+We got close on a language exchange app.
+We got to know each other on a language exchange app.
+We first talked on a language exchange app.
+We talked on a language exchange app.
+We became friends on a language exchange app.
+We met on a language exchange app.
+
+
+
+
+
+
+
+🟡 User:  I met him when I traveled to Spain. (내가 스페인 여행했을 때 만났어. 라는 의미의 유사표현)
+
+We met each other when I traveled to Spain.
+I got to know him when I traveled to Spain.
+I met him during my trip to Spain.
+We met each other during my trip to Spain.
+I got to know him during my trip to Spain.
+I met him on my trip to Spain.
+We met each other on my trip to Spain.
+I got to know him on my trip to Spain.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+
+
+
+🟡 User:  Yes, I met him last summer when he came to Seoul. (네, 그가 서울에 왔을 때 작년에 만났어요. 라는 의미의 유사표현)
+
+I met him last summer when he came to Seoul.
+Yes, I met him when he came to Seoul.
+Yes, I met him last summer in Seoul.
+Yes, I met him last summer during his visit to Seoul.
+Yes, I met him last summer when he traveled to Seoul.
+Yes, I met him last summer when he was staying in Seoul.
+Yes, I met him last summer when he was in Seoul.
+Yes, I met him last summer when he came to Seoul.
+
+
+
+
+
+
+
+🟡 User:  Not yet, but we video chat almost every week. (아직 직접 만나진 못했지만 거의 매주 영상 통화를 해요. 라는 의미의 유사표현)
+
+We video chat almost every week.
+Not yet, but we have video calls almost every week.
+Not yet, but we do video chats almost every week.
+Not yet, but we talk on video calls almost every week.
+Not yet, but we do video calls almost every week.
+Not yet, but we video chat nearly every week.
+Not yet, but we have video calls nearly every week.
+Not yet, but we do video chats nearly every week.
+Not yet, but we talk on video calls nearly every week.
+Not yet, but we do video calls nearly every week.
+
+
+
+
+
+
+
+🟡 User:  Yes, we stay in touch online. (네, 온라인으로 계속 연락하고 가끔 통화도 해요. 라는 의미의 유사표현)
+
+We stay in touch online.
+Yes, we keep in contact online.
+Yes, we stay connected online.
+Yes, we chat online regularly.
+Yes, we keep in touch through the internet.
+Yes, we communicate online.
+네 번째 턴 유사 답변
+ans4-1
+ans4-2
+ans4-3
+
+
+
+
+
+
+
+🟡 User:  He’s the friend who will kindly guide me in Australia. (호주에서 친절하게 가이드해줄 친구지. 라는 의미의 유사표현)
+
+He’s the friend who will kindly guide me in Sydney.
+He’s the one who will guide me kindly in Australia.
+He’s the friend who will guide me kindly in Australia.
+He’s the friend who will guide me in Australia.
+He’s the one who will guide me in Australia.
+He’s the friend who will help me travel in Australia.
+He’s the one who will help me travel in Australia.
+He’s the friend who will travel with me in Australia.
+He’s the one who will travel with me in Australia.
+
+
+
+
+
+
+
+🟡 User: He’s the friend who offers a different view on international issues. (국제 이슈를 다르게 보는 시각을 갖게 해주는 친구지. 라는 의미의 유사표현)
+
+He’s the friend who offers a fresh view on international issues.
+He’s the friend who helps me see international issues differently.
+He’s the friend who lets me think about international issues differently.
+He’s the friend who gives me a different view on international issues.
+He’s the friend who gives me a fresh view on international issues.
+He’s the one who offers a different view on international issues.
+He’s the one who offers a fresh view on international issues.
+He’s the one who helps me see international issues differently.
+He’s the one who lets me think about international issues differently.
+He’s the one who gives me a different view on international issues.
+He’s the one who gives me a fresh view on international issues.
+
+
+
+
+
+
+
+🟡 User: He’s the friend who kindly teaches me Spanish. (나에게 스페인어를 친절하게 가르쳐주는 친구지. 라는 의미의 유사표현)
+
+He’s the friend who kindly teaches me Spanish.
+He’s the friend who teaches me Spanish.
+He’s the friend who kindly helps me learn Spanish.
+He’s the friend who helps me learn Spanish.
+He’s the friend who kindly helps me with Spanish.
+He’s the friend who helps me with Spanish.
+He’s the one who kindly teaches me Spanish.
+He’s the one who kindly teaches me Spanish.
+He’s the one who teaches me Spanish.
+He’s the one who kindly helps me learn Spanish.
+He’s the one who helps me learn Spanish.
+He’s the one who kindly helps me with Spanish.
+He’s the one who helps me with Spanish.

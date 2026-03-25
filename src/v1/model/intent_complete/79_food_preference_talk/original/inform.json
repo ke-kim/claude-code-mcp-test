@@ -1,0 +1,211 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "오이를 좋아하는 사람과 그렇지 않은 사람이 있어요. 오이 맛이 유독 강하게 나는 피클을 먹어봤다는 말에 오이를 좋아하는지 싫어하는지 말해 보세요.",
+            "title": "이래서 우리가 친구인 거야."
+        },
+        "0": {
+            "is_mission": false,
+            "question": "Did you try this pickle?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Yes, why?\n응, 왜?"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "The cucumber taste is really strong.",
+            "mission": "미션 1\n오이 맛이 강해서 좋은지, 싫은지 말해 보세요.\n• 필수 사용 문법\n  - That is why + 주어 + 동사",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 그래서 내가 그거 좋아하는 거야.\n키워드: like / it \n\n2. 그래서 나도 그거 안 좋아하는 거야.\n키워드: don't like / it"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "You know, cucumbers can be a bit refreshing sometimes.",
+            "mission": "미션 2\n언제부터 오이를 좋아하게/싫어하게 됐는지 말해 보세요.\n• 필수 사용 문법\n  - That is when + 주어 + 동사",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I’ve felt the same. 그때가 오이를 즐겨 먹기 시작한 때야.\n키워드: started enjoying"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "You know, cucumbers can be a bit bitter sometimes.",
+            "mission": "미션 2\n언제부터 오이를 좋아하게/싫어하게 됐는지 말해 보세요.\n• 필수 사용 문법\n  - That is when + 주어 + 동사",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I’ve felt the same. 그때가 생오이를 안 먹기 시작한 때야.\n키워드: stopped / fresh cucumbers"
+        },
+        "4": {
+            "is_mission": false,
+            "question": "I didn't know you like cucumbers!"
+        },
+        "5": {
+            "is_mission": false,
+            "question": "I don't like fresh cucumbers either."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Did you try this pickle?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Did you try this pickle?",
+            "question_index": "0",
+            "next_question": {
+                "1": "The cucumber taste is really strong."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, why?",
+                "Yeah, why?",
+                "Sure, why?",
+                "Yes, what’s up?",
+                "Yeah, what’s up?",
+                "Sure, what’s up?"
+            ]
+        },
+        "1": {
+            "question": "The cucumber taste is really strong.",
+            "question_index": "1",
+            "next_question": {
+                "2": "You know, cucumber can be a bit refreshing sometimes."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That is why I like it.",
+                "That is why I love it.",
+                "That is why I enjoy it.",
+                "That is why I like it so much.",
+                "This is why I like it a lot.",
+                "That is why I really like it.",
+                "That is why I like this.",
+                "That is why I love this.",
+                "That is why I enjoy this.",
+                "That is why I like this so much.",
+                "This is why I like this a lot.",
+                "That is why I really like this.",
+                "That is why I like this pickle.",
+                "That is why I love this pickle.",
+                "That is why I enjoy this pickle.",
+                "That is why I like this pickle so much.",
+                "This is why I like this pickle a lot.",
+                "That is why I really like this pickle."
+            ]
+        },
+        "2": {
+            "question": "The cucumber taste is really strong.",
+            "question_index": "1",
+            "next_question": {
+                "3": "You know, cucumber can be a bit bitter sometimes."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That is why I don’t like it, too.",
+                "That is why I really don’t like it, too.",
+                "That is why I hate it, too.",
+                "That is why I don’t enjoy it, too.",
+                "That is why I don’t like this, too.",
+                "That is why I really don’t like this, too.",
+                "That is why I hate this, too.",
+                "That is why I don’t enjoy this, too.",
+                "That is why I don’t like this pickle, too.",
+                "That is why I really don’t like this pickle, too.",
+                "That is why I hate this pickle, too.",
+                "That is why I don’t enjoy this pickle, too.",
+                "That is why I don’t like it.",
+                "That is why I really don’t like it.",
+                "That is why I hate it.",
+                "That is why I don’t enjoy it."
+            ]
+        },
+        "3": {
+            "question": "You know, cucumbers can be a bit refreshing sometimes.",
+            "question_index": "2",
+            "next_question": {
+                "4": "I didn't know you like cucumbers!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’ve felt the same. That is when I started enjoying cucumbers.",
+                "That is when I started enjoying cucumbers.",
+                "I’ve felt the same. That is when I began enjoying cucumbers.",
+                "I’ve felt the same. That is when I started liking cucumbers.",
+                "I’ve felt the same. That is when I began liking cucumbers.",
+                "I’ve felt the same. That is when I started eating cucumbers.",
+                "I’ve felt the same. That is when I began eating cucumbers.",
+                "I’ve felt the same. That is when I started to enjoy cucumbers.",
+                "I’ve felt the same. That is when I began to enjoy cucumbers.",
+                "I’ve felt the same. That is when I started to like cucumbers.",
+                "I’ve felt the same. That is when I began to like cucumbers.",
+                "I’ve felt the same. That is when I started to eat cucumbers.",
+                "I’ve felt the same. That is when I began to eat cucumbers."
+            ]
+        },
+        "4": {
+            "question": "You know, cucumbers can be a bit bitter sometimes.",
+            "question_index": "3",
+            "next_question": {
+                "5": "I don't like fresh cucumbers either."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’ve felt the same. That is when I stopped eating fresh cucumbers.",
+                "That is when I stopped eating fresh cucumbers.",
+                "I’ve felt the same. That is when I began avoiding fresh cucumbers.",
+                "I’ve felt the same. That is when I began to avoid fresh cucumbers.",
+                "I’ve felt the same. That is when I started avoiding fresh cucumbers.",
+                "I’ve felt the same. That is when I started to avoid fresh cucumbers.",
+                "I’ve felt the same. That is when I decided not to eat fresh cucumbers.",
+                "I’ve felt the same. That is when I stopped enjoying fresh cucumbers."
+            ]
+        },
+        "5": {
+            "question": "I didn't know you like cucumbers!",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        },
+        "6": {
+            "question": "I don't like fresh cucumbers either.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        }
+    }
+}

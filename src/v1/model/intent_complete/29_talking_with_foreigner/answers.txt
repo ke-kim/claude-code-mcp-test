@@ -1,0 +1,157 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+
+
+
+
+🟡 User: Have you ever been to Korea?
+(한국 와본 적/여행해 본 적 있는지) 유사 답변
+
+Have you ever visited Korea?
+Have you ever been in Korea?
+Have you ever had a chance to come to Korea?
+Have you ever come to Korea?
+Have you ever experienced Korea?
+Have you ever traveled to Korea?
+Have you ever spent time in Korea?
+Have you ever stayed in Korea?
+
+
+
+
+🟡 User: Have you ever taken the subway in Korea? (한국 지하철 타본 적 있는지) 유사 답변
+
+Have you ever ridden the Korean subway?
+Have you ever experienced the Korean subway?
+Have you ever used the Korean subway?
+Have you ever taken the Korean subway?
+Have you ever ridden the subway in Korea?
+Have you ever used the subway in Korea?
+Have you ever experienced the subway in Korea?
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+🟡 User: Have you ever tried Korean food?
+(한국 음식 먹어본 적 있는지) 유사 답변
+
+Have you ever tried Korean dishes?
+Have you ever eaten Korean dishes?
+Have you ever eaten Korean food?
+Have you ever experienced Korean dishes?
+Have you ever experienced Korean food?
+Have you ever tasted Korean dishes?
+Have you ever tasted Korean food?
+Have you ever enjoyed Korean dishes?
+Have you ever enjoyed Korean food?
+Have you ever had Korean dishes?
+Have you ever had Korean food?
+Have you ever had Korean dishes?
+Have you ever had Korean food?
+
+
+
+
+🟡 User: Have you ever listened to K-pop?
+(케이팝 들어본 적 있는지) 유사 답변
+
+Have you ever listened to K-pop songs?
+Have you ever tried listening to K-pop?
+Have you ever tried listening to K-pop songs?
+Have you ever experienced K-pop?
+Have you ever experienced K-pop songs?
+Have you ever enjoyed K-pop?
+Have you ever enjoyed K-pop songs?
+Have you ever tried K-pop?
+Have you ever tried K-pop songs?
+
+
+
+
+🟡 User: Have you ever tried on a hanbok?
+(한복 입어본 적 있는지) 유사 답변
+
+Have you ever worn a hanbok?
+Have you ever tried wearing a hanbok?
+Have you ever dressed in a hanbok?
+Have you ever experienced wearing a hanbok?
+Have you ever tried a hanbok?
+Have you ever worn Korean traditional clothing?
+Have you ever tried on Korean traditional clothing?
+Have you ever had the chance to wear a hanbok?
+Have you ever tried dressing in a hanbok?
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+🟡 User: You should try it. It’s so tasty!
+(맛있으니 먹어보라는 의미) 유사 답변
+
+You should try it. It’s really tasty!
+You should try it. It’s delicious!
+You should try it. It tastes nice!
+You have to try it. It’s delicious!
+You have to try it. It’s so tasty!
+You have to try it. It’s really tasty!
+You have to try it. It tastes nice!
+Give it a try. It’s so tasty!
+Give it a try. It’s really tasty!
+Give it a try. It’s delicious!
+Give it a try. It tastes nice!
+Try some. It’s so tasty!
+Try some. It’s really tasty!
+Try some. It’s delicious!
+Try some. It tastes nice!
+You should try it.
+It’s so tasty!
+
+
+
+
+🟡 User: Give it a try. You might like it.
+(좋아할 것 같으니 들어보라는 의미) 유사 답변
+
+Give it a try. You might love it.
+Give it a try. You might enjoy it.
+You should listen to K-pop. You might like it.
+You should listen to K-pop. You might love it.
+You should listen to K-pop. You might enjoy it.
+You should try K-pop. You might like it.
+You should try K-pop. You might love it.
+You should try K-pop. You might enjoy it.
+Give it a listen. You might like it.
+Give it a listen. You might love it.
+Give it a listen. You might enjoy it.
+Give it a try.
+You might like it.
+
+
+
+
+🟡 User: You’ll feel like you’re in a K-drama.
+(한국 드라마에 들어온 느낌일 거라는 의미) 유사 답변
+
+You’ll feel like you’re in a Korean drama.
+You’ll feel as if you are in a K-drama.
+You’ll feel as if you are in a Korean drama.
+You’ll feel like a character in a K-drama.
+You’ll feel like a character in a Korean drama.
+You’ll feel like you’re walking in a K-drama.
+You’ll feel like you’re walking in a Korean drama.
+You’ll feel like you just entered a K-drama scene.
+You’ll feel like you just entered a Korean drama scene.
+You’ll feel like you’re part of a K-drama.
+You’ll feel like you’re part of a Korean drama.
+You’ll feel like you’re in a scene from a K-drama.
+You’ll feel like you’re in a scene from a Korean drama.
+You’ll feel like a main character in a K-drama.
+You’ll feel like a main character in a Korean drama.

@@ -1,0 +1,382 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "요즘 K-Food가 세계적으로 큰 인기를 끌고 있어요. 당신은 삽겹살과, 삼계탕, 떡볶이를 좋아하는데 이 중 하나를 우리나라 음식에 관심이 많은 외국인 친구에게 추천해 보세요.",
+            "title": "이 피자 내가 여태껏 먹어본 것 중에 제일 맛있어!"
+        },
+        "0": {
+            "is_mission": false,
+            "question": "Do you have any Korean dishes you want to recommend?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. How about Samgyeopsal?\n삼겹살은 어때?\n\n2. How about Samgyetang?\n삼계탕은 어때?\n\n3. How about Tteokbokki?\n떡볶이는 어때?"
+        },
+        "1": {
+            "is_mission": false,
+            "question": "What is it?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. It’s Korean-style grilled pork belly.\n한국 스타일의 돼지고기구이야."
+        },
+        "2": {
+            "is_mission": false,
+            "question": "What is it?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. It’s a traditional Korean chicken soup.\n한국 전통 닭 수프야."
+        },
+        "3": {
+            "is_mission": false,
+            "question": "What is it?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. It’s a spicy Korean dish made with rice cakes.\n떡으로 만든 매운 한국 음식이야."
+        },
+        "4": {
+            "is_mission": true,
+            "question": "Does it taste good?",
+            "mission": "미션 1\n추천하는 음식이 외국인들 사이에서 가장 인기 있는 한국 음식이라고 말해 보세요.\n• 필수 사용 문법\n  - the + 최상급 (-(e)st / most)",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Yes, it tastes amazing. 가장 인기 있는 한국 음식이야 among foreigners.\n키워드: popular / Korean dishes"
+        },
+        "5": {
+            "is_mission": true,
+            "question": "Does it taste good?",
+            "mission": "미션 1\n추천하는 음식이 외국인들 사이에서 가장 인기 있는 한국 음식이라고 말해 보세요.\n• 필수 사용 문법\n  - the + 최상급 (-(e)st / most)",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Yes, it tastes amazing. 가장 인기 있는 한국 음식이야 among foreigners.\n키워드: popular / Korean dishes"
+        },
+        "6": {
+            "is_mission": true,
+            "question": "Does it taste good?",
+            "mission": "미션 1\n추천하는 음식이 외국인들 사이에서 가장 인기 있는 한국 음식이라고 말해 보세요.\n• 필수 사용 문법\n  - the + 최상급 (-(e)st / most)",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Yes, it tastes amazing. 가장 인기 있는 한국 음식이야 among foreigners.\n키워드: popular / Korean dishes"
+        },
+        "7": {
+            "is_mission": true,
+            "question": "Do you know any good restaurants that serve Samgyeopsal?",
+            "mission": "미션 2\n식당 하나를 추천하며 지금까지 가본 곳 중 가장 최고의 식당이었다고 말해 보세요.\n• 필수 사용 문법\n  - the + 최상급 (-(e)st / most)",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I know one place. 내가 여태껏 먹어본 것 중에 최고의 삼겹살이었어.\n키워드: It was / best / ever had"
+        },
+        "8": {
+            "is_mission": true,
+            "question": "Do you know any good restaurants that serve Samgyetang?",
+            "mission": "미션 2\n식당 하나를 추천하며 지금까지 가본 곳 중 가장 최고의 식당이었다고 말해 보세요.\n• 필수 사용 문법\n  - the + 최상급 (-(e)st / most)",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I know one place. 내가 여태껏 먹어본 것 중에 최고의 삼계탕이었어.\n키워드: It was / best / ever had"
+        },
+        "9": {
+            "is_mission": true,
+            "question": "Do you know any good restaurants that serve Tteokbokki?",
+            "mission": "미션 2\n식당 하나를 추천하며 지금까지 가본 곳 중 가장 최고의 식당이었다고 말해 보세요.\n• 필수 사용 문법\n  - the + 최상급 (-(e)st / most)",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I know one place. 내가 여태껏 먹어본 것 중에 최고의 떡볶이였어.\n키워드: It was / best / ever had"
+        },
+        "10": {
+            "is_mission": false,
+            "question": "Wow! Thanks for the recommendation."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Do you have any Korean dishes you want to recommend?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Do you have any Korean dishes you want to recommend?",
+            "question_index": "0",
+            "next_question": {
+                "1": "What is it?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How about Samgyeopsal﻿?",
+                "What about Samgyeopsal﻿?",
+                "Would you like to try Samgyeopsal﻿?",
+                "What about having Samgyeopsal﻿?",
+                "What about trying Samgyeopsal﻿?",
+                "How about having Samgyeopsal﻿?",
+                "How about trying Samgyeopsal﻿?",
+                "How would you like some Samgyeopsal﻿?"
+            ]
+        },
+        "1": {
+            "question": "Do you have any Korean dishes you want to recommend?",
+            "question_index": "0",
+            "next_question": {
+                "2": "What is it?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How about Samgyetang﻿?",
+                "What about Samgyetang﻿?",
+                "Would you like to try Samgyetang﻿?",
+                "What about having Samgyetang﻿?",
+                "What about trying Samgyetang﻿?",
+                "How about having Samgyetang﻿?",
+                "How about trying Samgyetang﻿?",
+                "How would you like some Samgyetang﻿?"
+            ]
+        },
+        "2": {
+            "question": "Do you have any Korean dishes you want to recommend?",
+            "question_index": "0",
+            "next_question": {
+                "3": "What is it?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How about Tteokbokki﻿?",
+                "What about Tteokbokki﻿?",
+                "Would you like to try Tteokbokki﻿?",
+                "What about having Tteokbokki﻿?",
+                "What about trying Tteokbokki﻿?",
+                "How about having Tteokbokki﻿?",
+                "How about trying Tteokbokki﻿?",
+                "How would you like some Tteokbokki﻿?"
+            ]
+        },
+        "3": {
+            "question": "What is it?",
+            "question_index": "1",
+            "next_question": {
+                "4": "Does it taste good?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It’s Korean-style grilled pork belly.",
+                "It is Korean grilled pork.",
+                "It is Korean-style grilled pork.",
+                "It is Korean grilled pork belly.",
+                "It is Korean pork barbecue.",
+                "It is Korean pork belly.",
+                "It is a Korean pork dish.",
+                "It is a Korean dish of pork belly."
+            ]
+        },
+        "4": {
+            "question": "What is it?",
+            "question_index": "2",
+            "next_question": {
+                "5": "Does it taste good?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It’s a traditional Korean chicken soup.",
+                "It is a Korean chicken soup.",
+                "It is a Korean soup with chicken.",
+                "It is Korean-style chicken soup.",
+                "It is chicken soup in Korean style."
+            ]
+        },
+        "5": {
+            "question": "What is it?",
+            "question_index": "3",
+            "next_question": {
+                "6": "Does it taste good?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It’s a spicy Korean dish made with rice cakes.",
+                "It is a Korean spicy rice cake dish.",
+                "It’s a spicy Korean dish with rice cakes.",
+                "It is a Korean dish with rice cakes",
+                "It is Korean-style spicy rice cakes.",
+                "It is a spicy Korean dish made of rice cakes."
+            ]
+        },
+        "6": {
+            "question": "Does it taste good?",
+            "question_index": "4",
+            "next_question": {
+                "7": "Do you know any good restaurants that serve Samgyeopsal?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, it tastes amazing. It’s the most popular Korean dishes among foreigners.",
+                "Yes, it tastes amazing. It’s the most popular Korean dishes.",
+                "Yes, it tastes amazing. It’s the most famous Korean dishes among foreigners.",
+                "Yes, it tastes amazing. It’s the most loved Korean dishes among foreigners.",
+                "Yes, it tastes good. It’s the most popular Korean dishes among foreigners.",
+                "Yes, it tastes good. It’s the most famous Korean dishes among foreigners.",
+                "Yes, it tastes good. It’s the most loved Korean dishes among foreigners.",
+                "It tastes amazing. It’s the most popular Korean dishes among foreigners.",
+                "It tastes amazing. It’s the most famous Korean dishes among foreigners.",
+                "It tastes amazing. It’s the most loved Korean dishes among foreigners.",
+                "Yes, it tastes amazing. It’s the most popular Korean food among foreigners.",
+                "Yes, it tastes amazing. It’s the most famous Korean food among foreigners.",
+                "Yes, it tastes amazing. It’s the most loved Korean food among foreigners."
+            ]
+        },
+        "7": {
+            "question": "Does it taste good?",
+            "question_index": "5",
+            "next_question": {
+                "8": "Do you know any good restaurants that serve Samgyetang?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, it tastes amazing. It’s the most popular Korean dishes among foreigners.",
+                "Yes, it tastes amazing. It’s the most popular Korean dishes.",
+                "Yes, it tastes amazing. It’s the most famous Korean dishes among foreigners.",
+                "Yes, it tastes amazing. It’s the most loved Korean dishes among foreigners.",
+                "Yes, it tastes good. It’s the most popular Korean dishes among foreigners.",
+                "Yes, it tastes good. It’s the most famous Korean dishes among foreigners.",
+                "Yes, it tastes good. It’s the most loved Korean dishes among foreigners.",
+                "It tastes amazing. It’s the most popular Korean dishes among foreigners.",
+                "It tastes amazing. It’s the most famous Korean dishes among foreigners.",
+                "It tastes amazing. It’s the most loved Korean dishes among foreigners.",
+                "Yes, it tastes amazing. It’s the most popular Korean food among foreigners.",
+                "Yes, it tastes amazing. It’s the most famous Korean food among foreigners.",
+                "Yes, it tastes amazing. It’s the most loved Korean food among foreigners."
+            ]
+        },
+        "8": {
+            "question": "Does it taste good?",
+            "question_index": "6",
+            "next_question": {
+                "9": "Do you know any good restaurants that serve Tteokbokki?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, it tastes amazing. It’s the most popular Korean dishes among foreigners.",
+                "Yes, it tastes amazing. It’s the most popular Korean dishes.",
+                "Yes, it tastes amazing. It’s the most famous Korean dishes among foreigners.",
+                "Yes, it tastes amazing. It’s the most loved Korean dishes among foreigners.",
+                "Yes, it tastes good. It’s the most popular Korean dishes among foreigners.",
+                "Yes, it tastes good. It’s the most famous Korean dishes among foreigners.",
+                "Yes, it tastes good. It’s the most loved Korean dishes among foreigners.",
+                "It tastes amazing. It’s the most popular Korean dishes among foreigners.",
+                "It tastes amazing. It’s the most famous Korean dishes among foreigners.",
+                "It tastes amazing. It’s the most loved Korean dishes among foreigners.",
+                "Yes, it tastes amazing. It’s the most popular Korean food among foreigners.",
+                "Yes, it tastes amazing. It’s the most famous Korean food among foreigners.",
+                "Yes, it tastes amazing. It’s the most loved Korean food among foreigners."
+            ]
+        },
+        "9": {
+            "question": "Do you know any good restaurants that serve Samgyeopsal?",
+            "question_index": "7",
+            "next_question": {
+                "10": "Wow! Thanks for the recommendation."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I know one place. It was the best Samgyeopsal﻿ I’ve ever had.",
+                "I know one place. It served the best Samgyeopsal that I've ever had.",
+                "I know one place. It had the best Samgyeopsal that I've ever had.",
+                "I know one place. They served the best Samgyeopsal that I've ever had.",
+                "I know a good place. It was the best Samgyeopsal﻿ I’ve ever had.",
+                "I know a good place. It served the best Samgyeopsal that I've ever had.",
+                "I know a good place. It had the best Samgyeopsal that I've ever had.",
+                "I know a good place. They served the best Samgyeopsal that I've ever had.",
+                "I know one place. It was the best Samgyeopsal﻿ I’ve ever eaten.",
+                "I know one place. It served the best Samgyeopsal that I've ever eaten.",
+                "I know one place. It had the best Samgyeopsal that I've ever eaten.",
+                "I know one place. They served the best Samgyeopsal that I've ever eaten.",
+                "I know a good place. It was the best Samgyeopsal﻿ I’ve ever eaten.",
+                "I know a good place. It served the best Samgyeopsal that I've ever eaten.",
+                "I know a good place. It had the best Samgyeopsal that I've ever eaten.",
+                "I know a good place. They served the best Samgyeopsal that I've ever eaten."
+            ]
+        },
+        "10": {
+            "question": "Do you know any good restaurants that serve Samgyetang?",
+            "question_index": "8",
+            "next_question": {
+                "10": "Wow! Thanks for the recommendation."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I know one place. It was the best Samgyetang﻿ I’ve ever had.",
+                "I know one place. It served the best Samgyetang that I've ever had.",
+                "I know one place. It had the best Samgyetang that I've ever had.",
+                "I know one place. They served the best Samgyetang that I've ever had.",
+                "I know a good place. It was the best Samgyetang﻿ I’ve ever had.",
+                "I know a good place. It served the best Samgyetang that I've ever had.",
+                "I know a good place. It had the best Samgyetang that I've ever had.",
+                "I know a good place. They served the best Samgyetang that I've ever had.",
+                "I know one place. It was the best Samgyetang﻿ I’ve ever eaten.",
+                "I know one place. It served the best Samgyetang that I've ever eaten.",
+                "I know one place. It had the best Samgyetang that I've ever eaten.",
+                "I know one place. They served the best Samgyetang that I've ever eaten.",
+                "I know a good place. It was the best Samgyetang﻿ I’ve ever eaten.",
+                "I know a good place. It served the best Samgyetang that I've ever eaten.",
+                "I know a good place. It had the best Samgyetang that I've ever eaten.",
+                "I know a good place. They served the best Samgyetang that I've ever eaten."
+            ]
+        },
+        "11": {
+            "question": "Do you know any good restaurants that serve Tteokbokki?",
+            "question_index": "9",
+            "next_question": {
+                "10": "Wow! Thanks for the recommendation."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I know one place. It was the best Tteokbokki﻿ I’ve ever had.",
+                "I know one place. It served the best Tteokbokki that I've ever had.",
+                "I know one place. It had the best Tteokbokki that I've ever had.",
+                "I know one place. They served the best Tteokbokki that I've ever had.",
+                "I know a good place. It was the best Tteokbokki﻿ I’ve ever had.",
+                "I know a good place. It served the best Tteokbokki that I've ever had.",
+                "I know a good place. It had the best Tteokbokki that I've ever had.",
+                "I know a good place. They served the best Tteokbokki that I've ever had.",
+                "I know one place. It was the best Tteokbokki﻿ I’ve ever eaten.",
+                "I know one place. It served the best Tteokbokki that I've ever eaten.",
+                "I know one place. It had the best Tteokbokki that I've ever eaten.",
+                "I know one place. They served the best Tteokbokki that I've ever eaten.",
+                "I know a good place. It was the best Tteokbokki﻿ I’ve ever eaten.",
+                "I know a good place. It served the best Tteokbokki that I've ever eaten.",
+                "I know a good place. It had the best Tteokbokki that I've ever eaten.",
+                "I know a good place. They served the best Tteokbokki that I've ever eaten."
+            ]
+        },
+        "12": {
+            "question": "Wow! Thanks for the recommendation.",
+            "question_index": "10",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        }
+    }
+}

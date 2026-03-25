@@ -1,0 +1,354 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "마지막으로 다녀왔던 여행에 대해 대화를 나눠 보세요. 다녀왔던 여행지와 그곳에서의 추억을 함께 떠올려 보세요.",
+            "title": "작년에 학교 때문에 다른 도시로 이사를 갔어요."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "I went on a trip last week. When did you last go abroad, and where to?",
+            "mission": "미션 1\n자신이 다녀왔던 여행에 대해 말해 보세요.\n• 필수 사용 문법\n  - 일반동사 과거 긍정",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. {기간}전에 {외국 나라 이름}을 여행했어.\n키워드: traveled / ago\n2. 국내 여행만 다녔어.\n키워드: went on trips / only / Korea\n3. I know the place, but 세부적인 걸 잊어버렸어.\n키워드: forgot / details"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Oh really? What did you do there?",
+            "mission": "미션 2\n구체적인 여행 관련 경험을 말해 보세요.\n• 필수 사용 문법\n  - 일반동사 과거 긍정",
+            "guide": "아래 문장을 말해 보세요.\n\n1. {해외 관광지}에 방문했어.\n키워드: visited"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Oh, really? Where did you travel?",
+            "mission": "미션 2\n구체적인 여행 관련 경험을 말해 보세요.\n• 필수 사용 문법\n  - 일반동사 과거 긍정",
+            "guide": "아래 문장을 말해 보세요.\n\n1. {한국 도시}에 갔어.\n키워드: went to"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "Sounds like it was a long time ago. Where did you travel?",
+            "mission": "미션 2\n구체적인 여행 관련 경험을 말해 보세요.\n• 필수 사용 문법\n  - 일반동사 과거 긍정",
+            "guide": "아래 문장을 말해 보세요.\n\n1. {외국 나라 이름}에 방문했어.\n키워드: visited"
+        },
+        "4": {
+            "is_mission": false,
+            "question": "How was your trip?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. It was a {positive adjective} trip.\n{긍정적 표현}한 여행이었어."
+        },
+        "5": {
+            "is_mission": false,
+            "question": "Can you tell me roughly what the trip was like?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. It was a {positive adjective} trip.\n{긍정적 표현}한 여행이었어."
+        },
+        "6": {
+            "is_mission": false,
+            "question": "Sounds great. Do you have any plans for your next trip?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Yes, I have some plans.\n응, 나 계획 있어.\n2. It depends on my schedule.\n내 일정에 따라 달라.\n3. No, I have no plans.\n아니, 나 계획 없어."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "I went on a trip last week. When did you last go abroad, and where to?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "I went on a trip last week. When did you last go abroad, and where to?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Oh really? What did you do there?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                "[region]",
+                "[length of time]"
+            ],
+            "answers": [
+                "I traveled to [region] [length of time] ago.",
+                "I went to [region] [length of time] ago.",
+                "I visited [region] [length of time] ago.",
+                "I took a trip to [region] [length of time] ago.",
+                "I had a trip to [region] [length of time] ago.",
+                "I went on vacation to [region] [length of time] ago.",
+                "I explored [region] [length of time] ago.",
+                "I spent time in [region] [length of time] ago.",
+                "I traveled around [region] [length of time] ago.",
+                "I spent my holiday in [region] [length of time] ago.",
+                "I had a vacation in [region] [length of time] ago.",
+                "I went sightseeing in [region] [length of time] ago.",
+                "I spent days in [region] [length of time] ago.",
+                "I had a great time in [region] [length of time] ago.",
+                "I enjoyed my trip to [region] [length of time] ago."
+            ]
+        },
+        "1": {
+            "question": "I went on a trip last week. When did you last go abroad, and where to?",
+            "question_index": "0",
+            "next_question": {
+                "2": "Oh, really? Where did you travel?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I went on trips only in Korea.",
+                "I traveled only in Korea.",
+                "I visited cities in Korea.",
+                "I went to places in Korea.",
+                "I took trips only in Korea.",
+                "I went on trips within Korea.",
+                "I visited different parts of Korea.",
+                "I traveled within Korea.",
+                "I visited many places within Korea.",
+                "I traveled across Korea.",
+                "I went to several cities in Korea.",
+                "I went to many cities in Korea."
+            ]
+        },
+        "2": {
+            "question": "I went on a trip last week. When did you last go abroad, and where to?",
+            "question_index": "0",
+            "next_question": {
+                "3": "Sounds like it was a long time ago. Where did you travel?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I know the place, but I forgot the details.",
+                "I remember the place, but I forgot the details.",
+                "I know the place, but I forgot the small things.",
+                "I remember the place, but I forgot the small things.",
+                "I remember the place, but I forgot what happened there.",
+                "I know the place, but I forgot what happened there.",
+                "I know the place, but I forgot some details.",
+                "I remember the place, but I forgot some details.",
+                "I know the site, but I forgot the details of it.",
+                "I remember the site, but I forgot the details of it.",
+                "I forgot the details.",
+                "I forgot the small things.",
+                "I forgot what happened there.",
+                "I forgot some details.",
+                "I forgot the details of it."
+            ]
+        },
+        "3": {
+            "question": "Oh really? What did you do there?",
+            "question_index": "1",
+            "next_question": {
+                "4": "How was your trip?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                "[tourist site not in Korea]"
+            ],
+            "answers": [
+                "I visited [tourist site not in Korea].",
+                "I went to [tourist site not in Korea].",
+                "I enjoyed [tourist site not in Korea].",
+                "I spent time at [tourist site not in Korea].",
+                "I had fun at [tourist site not in Korea].",
+                "I took photos at [tourist site not in Korea].",
+                "I joined a tour to [tourist site not in Korea].",
+                "I learned about [tourist site not in Korea].",
+                "I walked around [tourist site not in Korea].",
+                "I explored [tourist site not in Korea].",
+                "I spent a day at [tourist site not in Korea].",
+                "I enjoyed a tour of [tourist site not in Korea]."
+            ]
+        },
+        "4": {
+            "question": "Oh, really? Where did you travel?",
+            "question_index": "2",
+            "next_question": {
+                "4": "How was your trip?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                "[name of city in Korea]"
+            ],
+            "answers": [
+                "I went to [name of city in Korea].",
+                "I visited [name of city in Korea].",
+                "I spent time in [name of city in Korea].",
+                "I had fun in [name of city in Korea].",
+                "I explored [name of city in Korea].",
+                "I spent some days in [name of city in Korea].",
+                "I traveled [name of city in Korea]."
+            ]
+        },
+        "5": {
+            "question": "Sounds like it was a long time ago. Where did you travel?",
+            "question_index": "3",
+            "next_question": {
+                "5": "Can you tell me roughly what the trip was like?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                "[name of country except Korea]"
+            ],
+            "answers": [
+                "I visited [name of country except Korea].",
+                "I went to [name of country except Korea].",
+                "I spent time in [name of country except Korea].",
+                "I had fun in [name of country except Korea].",
+                "I explored [name of country except Korea].",
+                "I spent some days in [name of country except Korea].",
+                "I traveled [name of country except Korea]."
+            ]
+        },
+        "6": {
+            "question": "How was your trip?",
+            "question_index": "4",
+            "next_question": {
+                "6": "Sounds great. Do you have any plans for your next trip?"
+            },
+            "essential_word": [
+                "[positive adjective]"
+            ],
+            "answers": [
+                "It was a [positive adjective] trip.",
+                "The trip was [positive adjective].",
+                "My trip was [positive adjective].",
+                "I had a [positive adjective] trip.",
+                "It was very [positive adjective].",
+                "The travel was [positive adjective].",
+                "My travel was [positive adjective].",
+                "The journey was [positive adjective].",
+                "It felt like a [positive adjective] trip.",
+                "The trip was really [positive adjective].",
+                "The trip was so [positive adjective].",
+                "It was such a [positive adjective] trip.",
+                "My travel was really [positive adjective].",
+                "I thought the trip was [positive adjective].",
+                "It was a very [positive adjective] trip.",
+                "I enjoyed a [positive adjective] trip.",
+                "The journey was really [positive adjective].",
+                "The travel was really [positive adjective]."
+            ]
+        },
+        "7": {
+            "question": "Can you tell me roughly what the trip was like?",
+            "question_index": "5",
+            "next_question": {
+                "6": "Sounds great. Do you have any plans for your next trip?"
+            },
+            "essential_word": [
+                "[positive adjective]"
+            ],
+            "answers": [
+                "It was a [positive adjective] trip.",
+                "The trip was [positive adjective].",
+                "My trip was [positive adjective].",
+                "I had a [positive adjective] trip.",
+                "It was very [positive adjective].",
+                "The travel was [positive adjective].",
+                "My travel was [positive adjective].",
+                "The journey was [positive adjective].",
+                "It felt like a [positive adjective] trip.",
+                "The trip was really [positive adjective].",
+                "The trip was so [positive adjective].",
+                "It was such a [positive adjective] trip.",
+                "My travel was really [positive adjective].",
+                "I thought the trip was [positive adjective].",
+                "It was a very [positive adjective] trip.",
+                "I enjoyed a [positive adjective] trip.",
+                "The journey was really [positive adjective].",
+                "The travel was really [positive adjective]."
+            ]
+        },
+        "8": {
+            "question": "Sounds great. Do you have any plans for your next trip?",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, I have some plans.",
+                "Yes, I have plans.",
+                "Yes, I have a plan.",
+                "Yes, I have a plan to travel.",
+                "Yes, I have a trip soon.",
+                "Yes, I have a travel plan.",
+                "Yes, I have plans to travel.",
+                "Yes, I have some travel plans.",
+                "Yes, I have plans for a trip.",
+                "Yes, I have plans for travel.",
+                "Yes, I have a trip in mind.",
+                "Yes, I am planning a trip.",
+                "Yes, I am thinking about travel.",
+                "Yes, I will go on a trip.",
+                "Yes, I will travel abroad.",
+                "Yes, I plan to travel soon.",
+                "Yes, I will take a trip.",
+                "Yes, I am ready to travel.",
+                "Yes, I am thinking of traveling."
+            ]
+        },
+        "9": {
+            "question": "Sounds great. Do you have any plans for your next trip?",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It depends on my schedule.",
+                "It depends on my work.",
+                "It depends on my health.",
+                "It depends on my budget.",
+                "It depends on my money.",
+                "It depends on the situation.",
+                "It depends on my study.",
+                "It depends on what happens."
+            ]
+        },
+        "10": {
+            "question": "Sounds great. Do you have any plans for your next trip?",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, I have no plans.",
+                "No, I don’t have any plans.",
+                "No, I don’t have plans.",
+                "No, I don’t want to travel.",
+                "No, I am not planning a trip.",
+                "No, I have nothing planned.",
+                "No, I am not going anywhere.",
+                "No, I have no travel plans.",
+                "No, I am not ready to travel.",
+                "No, I don’t plan another trip.",
+                "No, I don’t want to go anywhere.",
+                "No, I have no trip in mind.",
+                "No, I am not going abroad.",
+                "No, I don’t plan any trips.",
+                "No, I am not thinking about travel.",
+                "No, I have no plans for travel."
+            ]
+        }
+    }
+}

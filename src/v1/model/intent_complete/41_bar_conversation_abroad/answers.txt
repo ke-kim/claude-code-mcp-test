@@ -1,0 +1,82 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+
+
+
+
+🟡 User: Yes, it’s my first time here.
+(오늘 처음 와봄) 유사 답변
+
+It’s my first time here.
+It’s my first time.
+Yes, it’s my first time.
+Yes, I’m new here.
+I’m new here.
+It’s my first visit.
+Yes, It’s my first visit.
+ 
+
+
+
+🟡 User: No, I was here a few days ago. 
+(며칠 전에 와봄) 유사 답변
+
+I was here a few days ago.
+I came here a few days ago.
+I came a few days ago.
+I visited a few days ago.
+No, I came here a few days ago.
+No, I came a few days ago.
+No, I visited a few days ago.
+두 번째 턴 유사 답변
+ans2-1
+
+
+
+
+🟡 User: What time do you open and close?
+(네, 여기 몇 시에 열고 닫아요?) 유사 답변
+
+What time do you guys open and close?
+What time do you open and close each day?
+세 번째 턴 유사 답변
+ans3-1
+
+
+
+
+🟡 User: Oh, you stay open late!
+(늦게까지 영업하시네요) 유사 답변
+
+Oh, you’re open late!
+Oh, you stay open so late!
+Oh, you’re open so late!
+Oh, you’re open so late at night!
+Oh, you’re open until late at night!
+Oh, you’re open pretty late!
+Oh, you’re open pretty late at night!
+Oh, you’re open longer than I thought!
+You stay open late!
+You’re open late!
+You stay open so late!
+You’re open so late!
+You’re open so late at night!
+You’re open until late at night!
+You’re open pretty late!
+You’re open pretty late at night!
+You’re open longer than I thought!
+네 번째 턴 유사 답변
+ans4-1
+
+
+
+
+🟡 User: I taught myself English.
+(영어 독학함) 유사 답변
+
+I taught myself.
+I taught myself how to speak English.
+I taught myself English speaking.
+I taught myself English at home.
+I taught myself English without a teacher.

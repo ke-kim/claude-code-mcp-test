@@ -1,0 +1,92 @@
+ans1-1
+ans1-2
+
+
+
+
+🟡 User: My nose is stuffy and my throat hurts a lot.  → (코가 막히고 목이 많이 아파요. 라는 의미의 유사표현)
+
+My nose is stuffy and my throat hurts.
+I have a stuffy nose and a sore throat.
+I have a stuffy nose and my throat hurts a lot.
+I have a blocked nose and sore throat.
+My nose is blocked and my throat hurts a lot.
+I have a blocked nose and my throat hurts a lot.
+
+
+
+
+🟡 User:  I have a stomachache after meals.  →( 식사 후에 배가 아파요. 라는 의미의 유사표현)
+
+I have a stomachache.
+I have a stomachache after eating.
+I have a stomachache after I eat.
+My stomach hurts after meals.
+My stomach hurts after eating.
+My stomach hurts after I eat.
+I feel stomach pain after meals.
+I feel stomach pain after eating.
+I feel stomach pain after I eat.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+🟡 User:Do I have to take a COVID test?  → (제가 코로나 검사를 받아야 하나요? 라는 의미의 유사표현)
+
+Do I have to get a COVID test?
+Do I have to take a COVID-19 test?
+Do I have to get a COVID-19 test?
+Do I have to take a test for COVID?
+Do I have to take a test for COVID-19?
+🟡User:  Should I be worried?  → (제가 걱정해야 하나요? 라는 의미의 유사표현)
+
+Should I be worried about it?
+Should I be concerned?
+Should I feel worried?
+Should I be nervous about this?
+Should I feel concerned?
+Should I be worried about my health?
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+🟡 User: Should I take some medicine?  →( 제가 약을 먹어야 하나요? 라는 의미의 유사표현)
+
+Should I take any medicine?
+Should I take a pill?
+Should I take any pills?
+Should I take some tablets?
+Should I take any tablets?
+Should I take something for it?
+
+
+
+
+🟡 User:  Do I have to change my diet completely?  →(제가 식단을 완전히 바꿔야 하나요? 라는 의미의 유사표현)
+
+Do I have to change my diet?
+Do I have to change my whole diet?
+Do I have to change my eating habits completely?
+Do I have to completely change my diet?
+Do I have to change everything I eat?
+Do I have to completely change my eating habits?
+Do I have to change all of my meals?
+네 번째 턴 유사 답변
+ans4
+
+
+
+
+🟡 User: Okay, I’ll do that. Thank you.  →( 네, 그렇게 할게요. 감사합니다. 이라는 의미의 유사표현)
+
+Okay, I’ll do that.
+Okay, I’ll follow your advice. Thank you.
+Okay, I’ll take your advice. Thank you
+Okay, I’ll follow your suggestion. Thank you.
+Okay, I’ll take care of it. Thank you.

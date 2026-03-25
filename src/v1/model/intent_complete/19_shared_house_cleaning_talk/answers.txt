@@ -1,0 +1,140 @@
+첫 번째 턴 유사 답변
+ans1-1
+
+
+
+
+🟡 User: Who cleaned the kitchen?
+(부엌 청소 누가 했는지 묻기) 유사 답변
+
+Who cleaned here?
+Who did the kitchen today?
+Who did the cleaning in the kitchen?
+Who made the kitchen so clean?
+Who made the kitchen look nice?
+Who finished the kitchen cleaning?
+Who cleaned up today?
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+🟡 User: What made the kitchen so clean?
+(부엌이 깨끗해진 이유 묻기) 유사 답변
+
+What made it so clean here?
+What kept the kitchen clean?
+What made everything clean?
+What made it look so nice?
+What made it look nice?
+What made the kitchen good?
+What made the kitchen nice?
+
+
+
+
+🟡 User: What’s different in the kitchen?
+(부엌에 생긴 변화 묻기) 유사 답변
+
+What is different here?
+What is organized here?
+What is different today?
+What is different in the kitchen?
+What’s different?
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+🟡 User: My turn is on {day of the week}.
+(청소 당번 요일 언급) 유사 답변
+
+I clean on {day of the week}.
+I do kitchen duty on {day of the week}.
+It’s my turn on {day of the week}.
+My turn comes on {day of the week}.
+I have to clean on {day of the week}.
+I will clean on {day of the week}.
+I will do on {day of the week}.
+
+
+
+
+🟡 User: It’s my turn next week.
+(다음주 청소 당번임) 유사 답변
+
+I will do kitchen duty next week.
+My turn is next week.
+My turn comes next week.
+I have to clean next week.
+I will clean next week.
+I will do next week.
+
+
+
+
+🟡 User: I don’t know my turn.
+(언제 당번인지 모름) 유사 답변
+
+I don’t know my cleaning day.
+I don’t know my duty day.
+I am not sure about my turn.
+I am not sure when I clean.
+I am not sure about the schedule.
+I don’t know the day I clean.
+I am confused about my turn.
+I don’t know the cleaning schedule.
+I don’t know when I’m on duty.
+I don’t know when I should clean.
+I don’t know my cleaning day yet.
+I can’t remember my turn.
+I can’t remember my duty day.
+I can’t remember my cleaning day.
+I forgot my cleaning day.
+I forgot my duty day.
+I forgot my turn.
+
+네 번째 턴 유사 답변
+ans4-1
+ans4-2
+
+
+
+
+🟡 User: Don’t worry. I’ll do my best.
+(청소에 최선을 다할 것임) 유사 답변
+
+Don’t worry. I will clean well.
+Don’t worry. I will clean carefully.
+Don’t worry. I will do a good job.
+Don’t worry. I will do my duty well.
+Don’t worry. I am going to clean well.
+Don’t worry. I am going to do my best.
+Don’t worry. I will try my best.
+Don’t worry.
+I’ll do my best.
+
+
+
+
+🟡 User: I’ll check it.
+(당번 확인해 볼 것임) 유사 답변
+
+I will check the schedule.
+I will check the cleaning chart.
+I will see my turn.
+I will look at the schedule.
+I will look it up.
+I will check the duty chart.
+I will check the cleaning schedule.
+I will see my cleaning day.
+I will see my duty day.
+I will look at it.
+I will check it quickly.
+I will see it now.
+I will check my schedule.

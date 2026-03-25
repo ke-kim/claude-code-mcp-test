@@ -1,0 +1,166 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "점심시간에 맛집을 가려는데 인기가 많아 줄이 꽤 길다고 하네요. 어떻게 할지 대화를 나눠 보세요.",
+            "title": "지하철역이 얼마나 멀어요?"
+        },
+        "0": {
+            "is_mission": false,
+            "question": "What do you want to eat for lunch?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I’d like to eat kongguksu. Do you know a good place?\n저는 콩국수가 먹고 싶어요. 좋은 식당 알아요?"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Of course! I know the best place for that.",
+            "mission": "미션 1\n식당이 얼마나 멀리 있는지 물어 보세요.\n• 필수 사용 문법\n  - How far is/are ~?",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Oh, really? 여기서 얼마나 멀어요?\n키워드: how far / from here"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "It's just a 5-minute walk. But it's very popular, so we might have to wait.",
+            "mission": "미션 2\n입장까지 얼마나 기다려야 하는지 질문해 보세요.\n• 필수 사용 문법\n  - How long is/are ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 얼마나 오래 기다려야 해요?\n키워드: how long / the wait"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Usually more than 20 minutes.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Okay, let’s go. I will wait.\n좋아요, 가시죠. 기다릴게요.\n\n2. That’s too long. Let’s go another time.\n너무 오래 기다리네요. 다음에 가요."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "What do you want to eat for lunch?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "What do you want to eat for lunch?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Of course! I know the best place for that."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’d like to eat kongguksu. Do you know a good place?",
+                "I want some kongguksu. Do you know a good place?",
+                "I want some kongguksu. Do you know a good restaurant?",
+                "I want to eat kongguksu. Do you know a good place?",
+                "I want to eat kongguksu. Do you know a good restaurant?",
+                "I want to have kongguksu. Do you know a good place?",
+                "I want to have kongguksu. Do you know a good restaurant?",
+                "I’d like to have kongguksu. Do you know a good place?",
+                "I’d like to have kongguksu. Do you know a good restaurant?",
+                "I’d like to eat kongguksu. Do you know a good restaurant?",
+                "I’d like some kongguksu. Do you know a good place?",
+                "I’d like some kongguksu. Do you know a good restaurant?"
+            ]
+        },
+        "1": {
+            "question": "Of course! I know the best place for that.",
+            "question_index": "1",
+            "next_question": {
+                "2": "It's just a 5-minute walk. But it's very popular, so we might have to wait."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh, really? How far is it from here?",
+                "Oh, really? How far is it?",
+                "Oh, really? How far is it from this place?",
+                "Oh, really? How far is it from here to there?",
+                "Oh, really? How far is the place from here?",
+                "Really? How far is it from here?",
+                "Really? How far is it?",
+                "Really? How far is it from this place?",
+                "Really? How far is it from here to there?",
+                "Really? How far is the place from here?",
+                "How far is it from here?",
+                "How far is it?",
+                "How far is it from this place?",
+                "How far is it from here to there?",
+                "How far is the place from here?"
+            ]
+        },
+        "2": {
+            "question": "It's just a 5-minute walk. But it's very popular, so we might have to wait.",
+            "question_index": "2",
+            "next_question": {
+                "3": "Usually more than 20 minutes."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How long is the wait?",
+                "How long do I have to wait?",
+                "How long do we have to wait?",
+                "How long is the line?",
+                "How long is the waiting time?",
+                "How long is the waiting line?"
+            ]
+        },
+        "3": {
+            "question": "Usually more than 20 minutes.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Okay, let’s go. I will wait.",
+                "Okay, let’s go. I can wait.",
+                "Sure, let’s go. I can wait.",
+                "Sure, let’s go. I will wait.",
+                "No problem. I can wait.",
+                "No problem. I will wait.",
+                "I can wait.",
+                "I will wait.",
+                "Okay, I can wait.",
+                "Okay, I will wait.",
+                "Let’s go. I can wait.",
+                "Let’s go. I will wait."
+            ]
+        },
+        "4": {
+            "question": "Usually more than 20 minutes.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That’s too long. Let’s go another time.",
+                "That’s too long. Let’s go somewhere else.",
+                "That’s too long. Let’s go another place.",
+                "That’s too long. Let’s go another restaurant.",
+                "That’s too long. Let’s go next time.",
+                "That’s too long. Let’s go another day.",
+                "That’s too long. We can try later.",
+                "That’s too long."
+            ]
+        }
+    }
+}

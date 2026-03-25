@@ -1,0 +1,232 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+
+
+
+
+🟡 User: I love your bag.
+(가방에 대한 호감 표시) 유사 답변
+
+I really like your bag.
+I really love your bag.
+I like your bag.
+Oh. I love your bag.
+Oh. I like your bag.
+I like the color of your bag.
+I love the color of your bag.
+I like the style of your bag.
+I love the style of your bag.
+I like the design of your bag.
+I love the design of your bag.
+I like your new bag a lot.
+I love your new bag a lot.
+I like the shape of your bag.
+I love the shape of your bag.
+I love your bag so much.
+I like your bag so much.
+I love your bag color.
+I like your bag color.
+I love your bag design.
+I like your bag design.
+I love your bag style.
+I like your bag style.
+I really like the color of your bag.
+I really love the color of your bag.
+I really like the style of your bag.
+I really love the style of your bag.
+I really like the design of your bag.
+I really love the design of your bag.
+I really like your new bag a lot.
+I really love your new bag a lot.
+I really like the shape of your bag.
+I really love the shape of your bag.
+I really love your bag color.
+I really like your bag color.
+I really love your bag design.
+I really like your bag design.
+I really love your bag style.
+I really like your bag style.
+
+
+
+
+🟡 User: Your bag looks {positive adjective}. (가방 묘사 및 주관적인 느낌) 유사 답변
+
+Your bag looks {positive adjective}.
+Your bag is {positive adjective}.
+Your bag seems {positive adjective}.
+Your bag feels {positive adjective}.
+Your bag is really {positive adjective}.
+Your bag looks really {positive adjective}.
+Your bag seems really {positive adjective}.
+Your bag feels really {positive adjective}.
+Your bag is so {positive adjective}.
+Your bag looks so {positive adjective}.
+Your bag seems so {positive adjective}.
+Your bag feels so {positive adjective}.
+Your bag is very {positive adjective}.
+Your bag looks very {positive adjective}.
+Your bag seems very {positive adjective}.
+Your bag feels very {positive adjective}.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+🟡 User: I like {color except white} bags.
+(좋아하는 가방 색 언급) 유사 답변
+
+I love {color except white} bags.
+I like {color except white} bags a lot.
+I really like {color except white} bags.
+I really love {color except white} bags.
+I love {color except white} bags a lot.
+I prefer {color except white} bags.
+I always like {color except white} bags.
+I always love {color except white} bags.
+I like {color except white} bags very much.
+I love {color except white} bags very much.
+I like {color except white} bags the most.
+I love {color except white} bags the most.
+I like only {color except white} bags.
+I like every {color except white} bag.
+I like buying {color except white} bags.
+I love {color except white}.
+I like {color except white}.
+I prefer {color except white}.
+I like {color except white} a lot.
+I love {color except white} a lot.
+I really like {color except white}.
+I really love {color except white}.
+I always choose {color except white}.
+I always pick {color except white}.
+I look good in {color except white}.
+
+
+
+
+🟡 User: I like white bags too. (나도 하얀색 가방 좋아함) 유사 답변
+
+I also like white bags.
+Me too, I like white bags.
+I like bags in white color as well.
+I like white bags as well.
+White bags are my favorite too.
+I also love white bags.
+I love white bags too.
+White bags are nice, I like them too.
+I also enjoy white bags.
+I enjoy white bags too.
+I’m into white bags too.
+White bags are good, I like them too.
+I also prefer white bags.
+I prefer white bags too.
+I also think white bags are nice.
+
+
+
+
+🟡 User: I don’t care about bag colors. (색깔 상관 없음) 유사 답변
+
+It doesn’t matter to me.
+The color doesn’t matter to me.
+I don’t mind the color.
+I don’t mind the bag color.
+Any color is fine.
+I like all colors.
+I like every color.
+The color is not important.
+All colors are good.
+I’m okay with any color.
+I’m fine with all colors.
+Any color works.
+The color doesn’t matter.
+Any color is okay.
+I don’t care about colors.
+I don’t choose by color.
+Color is not important to me.
+I don’t care about colors.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+🟡 User: I bought the bag at a {retail store}.
+(가방 산 경로 언급) 유사 답변
+
+I bought this bag at a {retail store}.
+I got this bag at a {retail store}.
+I purchased this bag at a {retail store}.
+I found this bag at a {retail store}.
+I bought this bag at the {retail store}.
+I got this bag at the {retail store}.
+I purchased this bag at the {retail store}.
+I found this bag at the {retail store}.
+I bought this at a {retail store}.
+I got this at a {retail store}.
+I purchased this at a {retail store}.
+I found this at a {retail store}.
+I bought this at the {retail store}.
+I got this at the {retail store}.
+I purchased this at the {retail store}.
+I found this at the {retail store}.
+I got the bag at a {retail store}.
+I purchased the bag at a {retail store}.
+I found the bag at a {retail store}.
+I bought the bag at the {retail store}.
+I got the bag at the {retail store}.
+I purchased the bag at the {retail store}.
+I found the bag at the {retail store}.
+
+
+
+
+🟡 User: I made the bag myself. (직접 만든 가방임) 유사 답변
+
+I sewed the bag myself.
+I handmade the bag myself.
+I designed the bag myself.
+I stitched the bag myself.
+I knitted the bag myself.
+I made the bag.
+I sewed the bag.
+I handmade the bag.
+I designed the bag.
+I stitched the bag.
+I knitted the bag.
+I made this bag myself.
+I sewed this bag myself.
+I handmade this bag myself.
+I designed this bag myself.
+I stitched this bag myself.
+I knitted this bag myself.
+I made this bag.
+I sewed this bag.
+I handmade this bag.
+I designed this bag.
+I stitched this bag.
+I knitted this bag.
+
+
+
+
+🟡 User: I got this as a present. (선물로 받음) 유사 답변
+
+I got the bag as a gift.
+I received the bag as a gift.
+I got this bag as a gift.
+I received this bag as a gift.
+I got this as a gift.
+I received this as a gift.
+I got the bag as a present.
+I received the bag as a present.
+I got this bag as a present.
+I received this bag as a present.
+I received this as a present.

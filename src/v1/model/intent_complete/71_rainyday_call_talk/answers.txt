@@ -1,0 +1,102 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+
+
+
+
+
+
+
+🟡 User: I want you to call me when you arrive.
+(도착하면 전화/연락해줬으면 해.) 유사 답변
+
+I want you to call me after you arrive.
+I want you to call me.
+I want you to text me when you arrive.
+I want you to text me after you arrive.
+I want you to text me.
+I want you to contact me when you arrive.
+I want you to contact me after you arrive.
+I want you to contact me.
+
+
+
+
+
+
+
+🟡 User: I want you to hurry up.
+(빨리 와줬으면 해.) 유사 답변
+
+I want you to come quickly.
+I want you to come fast.
+I want you to come here quickly.
+I want you to come here fast.
+I want you to hurry.
+
+
+
+
+
+
+
+🟡 User: I want you to bring me an umbrella.
+(우산 좀 가져다줬으면 해.) 유사 답변
+
+I want you to bring an umbrella for me.
+I want you to bring my umbrella.
+I want you to bring an umbrella with you.
+I want you to bring an umbrella.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+
+
+
+🟡 User: Do you want me to wait outside?
+(밖에서 기다릴까?) 유사 답변
+
+Do you want me to wait for you outside?
+Do you want me to stay outside?
+Do you want me to wait in front of the building?
+Do you want me to wait outside the cafe?
+Do you want me to wait outside for you?
+Do you want me to stand outside?
+
+
+
+
+
+
+
+🟡 User: Do you want me to order something for you?
+(너 거 뭐라도 좀 주문해줄까?) 유사 답변
+
+Do you want me to order a drink for you?
+Do you want me to order something to eat?
+Do you want me to order something to drink?
+Do you want me to order a coffee for you?
+Do you want me to buy something for you?
+Do you want me to buy a drink for you?
+세 번째 턴 유사 답변
+ans3-1
+
+
+
+
+
+
+
+🟡 User: Alright, see you later.
+(알겠어 조금 이따 만나자) 유사 답변
+
+Alright, see you soon.
+Okay, see you later.
+Okay, see you soon.
+See you later.

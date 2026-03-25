@@ -1,0 +1,81 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+
+
+
+
+🟡 User: That is not mine.
+(자신의 음료가 아님) 유사 답변
+
+That is not my coffee.
+That is not my drink.
+That is not my latte.
+That is not my beverage.
+That is not my cafe latte.
+This is not my coffee.
+This is not my drink.
+This is not my latte.
+This is not my beverage.
+This is not my cafe latte.
+This is not mine.
+
+
+
+
+🟡 User: Cafe latte is not really my thing.
+(카페라떼는 자기 스타일이 아님) 유사 답변
+
+It is not really my thing.
+It is not my thing.
+Cafe latte is not my thing.
+I’m not a fan.
+It’s not my style.
+Cafe latte is not my style.
+It’s not really for me.
+Cafe latte is not really for me.
+I’m not a fan of it.
+I’m not a fan of cafe latte.
+두 번째 턴 유사 답변
+ans2-1
+
+
+
+
+🟡 User: I ordered a {cafe drink}.
+(주문한 음료 언급) 유사 답변
+
+My order was a {cafe drink}.
+I chose a {cafe drink}.
+I picked a {cafe drink}.
+I want a {cafe drink}.
+I bought a {cafe drink}.
+My choice was a {cafe drink}.
+I want to have a {cafe drink}.
+My drink is a {cafe drink}.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+🟡 User: It is not that {flavor adjective}.
+(음료의 맛에 대한 언급) 유사 답변
+
+My drink is not that {flavor adjective}.
+My coffee is not that {flavor adjective}.
+My beverage is not that {flavor adjective}.
+Mine is not that {flavor adjective}.
+This is not that {flavor adjective}.
+
+
+
+
+🟡 User: It is not that cheap. (그렇게 싸지 않음) 유사 답변
+
+My drink is not that cheap.
+My coffee is not that cheap.
+My beverage is not that cheap.
+Mine is not that cheap.
+This is not that cheap.

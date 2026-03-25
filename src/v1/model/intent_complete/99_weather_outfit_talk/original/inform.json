@@ -1,0 +1,168 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "지난주까지는 날씨가 좋았는데, 이번 주부터 갑자기 추워졌어요. 나보다 먼저 외출한 친구와 대화하며 오늘의 옷차림에 대해 고민해 보세요.",
+            "title": "몇 살일 것 같으세요?"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Wow, it's so cold today!",
+            "mission": "미션 1\n오늘 뭘 입으면 좋을지 친구에게 질문해 보세요.\n• 필수 사용 문법\n  - 의문사 What + do you think + 주어 + should + 동사 ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 나 오늘 뭐 입어야 될 거 같아?\n키워드: What / should wear / today"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "You should wear thick clothes or wear several layers.",
+            "mission": "미션 2\n고민하고 있는 두 개의 옷 중에 뭐가 나을지 친구에게 질문해 보세요.\n• 필수 사용 문법\n  - 주격의문사 Which + do you think + 동사 ~?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 후드티랑 카디건 중에 뭐가 더 나은 것 같아?\n키워드: Which / better / a hoodie / a cardigan\n\n2. 트렌치코트랑 울 재킷 중에 뭐가 더 나은 것 같아?\n키워드: Which / better / a trench coat / a wool jacket"
+        },
+        "2": {
+            "is_mission": false,
+            "question": "I think a hoodie is better.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Thanks for helping me choose.\n고르는 거 도와줘서 고마워."
+        },
+        "3": {
+            "is_mission": false,
+            "question": "I think a trench coat is better.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Thanks for helping me choose.\n고르는 거 도와줘서 고마워."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Yeah, it's really cold outside, so be prepared!"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Wow, it's so cold today!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Wow, it's so cold today!",
+            "question_index": "0",
+            "next_question": {
+                "1": "You should wear thick clothes or wear several layers."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "What do you think I should wear today?",
+                "What do you think I should wear?",
+                "What do you think is good to wear today?",
+                "What do you think is the best to wear today?",
+                "What do you think I need to wear today?",
+                "What do you think I should put on today?",
+                "What do you think is good to put on today?",
+                "What do you think is the best to put on today?",
+                "What do you think I need to put on today?"
+            ]
+        },
+        "1": {
+            "question": "You should wear thick clothes or wear several layers.",
+            "question_index": "1",
+            "next_question": {
+                "2": "I think a hoodie is better."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Which do you think is better, a hoodie or a cardigan?",
+                "Which one do you think is better, a hoodie or a cardigan?",
+                "Which do you think I should wear, a hoodie or a cardigan?",
+                "Which one do you think I should wear, a hoodie or a cardigan?",
+                "Which do you think I should wear today, a hoodie or a cardigan?",
+                "Which one do you think I should wear today, a hoodie or a cardigan?",
+                "Which do you think is nicer, a hoodie or a cardigan?",
+                "Which one do you think is nicer, a hoodie or a cardigan?"
+            ]
+        },
+        "2": {
+            "question": "You should wear thick clothes or wear several layers.",
+            "question_index": "1",
+            "next_question": {
+                "3": "I think a trench coat is better."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Which do you think is better, a trench coat or a wool jacket?",
+                "Which one do you think is better, a trench coat or a wool jacket?",
+                "Which do you think I should wear, a trench coat or a wool jacket?",
+                "Which one do you think I should wear, a trench coat or a wool jacket?",
+                "Which do you think I should wear today, a trench coat or a wool jacket?",
+                "Which one do you think I should wear today, a trench coat or a wool jacket?",
+                "Which do you think is nicer, a trench coat or a wool jacket?",
+                "Which one do you think is nicer, a trench coat or a wool jacket?"
+            ]
+        },
+        "3": {
+            "question": "I think a hoodie is better.",
+            "question_index": "2",
+            "next_question": {
+                "4": "Yeah, it's really cold outside, so be prepared!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Thanks for helping me choose.",
+                "Thanks for helping me pick.",
+                "Thanks for helping me decide.",
+                "Thank you for helping me choose.",
+                "Thank you for helping me pick.",
+                "Thank you for helping me decide."
+            ]
+        },
+        "4": {
+            "question": "I think a trench coat is better.",
+            "question_index": "3",
+            "next_question": {
+                "4": "Yeah, it's really cold outside, so be prepared!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Thanks for helping me choose.",
+                "Thanks for helping me pick.",
+                "Thanks for helping me decide.",
+                "Thank you for helping me choose.",
+                "Thank you for helping me pick.",
+                "Thank you for helping me decide."
+            ]
+        },
+        "5": {
+            "question": "Yeah, it's really cold outside, so be prepared!",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        }
+    }
+}

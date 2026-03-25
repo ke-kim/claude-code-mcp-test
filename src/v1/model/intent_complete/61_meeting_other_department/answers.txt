@@ -1,0 +1,104 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+
+
+
+
+
+
+
+🟡 User: Who is the woman standing on the left?
+(왼쪽에 서 있는 여자는 누구인가요?) 유사 답변
+
+Who is the woman standing?
+Who is the lady standing?
+Who is the lady standing on the left?
+
+
+
+
+
+
+
+🟡 User: Who is the man pointing at the screen?
+(화면을 가리키고 있는 남자는 누구인가요?) 유사 답변
+
+Who is the man pointing at the laptop?
+Who is the man pointing at the laptop screen?
+Who is the man pointing at the display?
+Who is the man pointing at the monitor?
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+ans2-4
+
+
+
+
+
+
+
+🟡 User: Is the man pointing at the screen the team leader?
+(화면 가리키고 있는 남자가 팀장이에요?) 유사 답변
+
+Is the man pointing at the laptop the team leader?
+Is the man pointing at the laptop screen the team leader?
+Is the man pointing at the display the team leader?
+Is the man pointing at the monitor the team leader?
+
+
+
+
+
+
+
+🟡 User: Is the woman sitting in front the team leader?
+(앞에 앉아 있는 여자가 팀장이에요?) 유사 답변
+
+Is the lady sitting in front the team leader?
+Is the woman sitting across from her the team leader?
+Is the lady sitting across from her the team leader?
+
+
+
+
+
+
+
+🟡 User: Is the woman standing in front the team leader?
+(앞에 서있는 여자가 팀장이에요?) 유사 답변
+
+Is the lady standing in front the team leader?
+Is the woman standing across from him the team leader?
+Is the lady standing across from him the team leader?
+
+
+
+
+
+
+
+🟡 User: Is the woman sitting next to him the team leader?
+(그의 옆에 앉아 있는 여자가 팀장이에요?) 유사 답변
+
+Is the lady sitting next to him the team leader?
+Is the woman sitting beside him the team leader?
+Is the lady sitting beside him the team leader?
+세 번째 턴 유사 답변
+ans3-1
+
+
+
+
+
+
+
+🟡 User: Oh, it looks like they have good teamwork.
+(그렇군요. 팀워크가 좋아보여요.) 유사 답변
+
+It looks like they have good teamwork.
+They have good teamwork.
+Oh, it looks like they have great teamwork.
+Oh, it looks like they have nice teamwork.

@@ -1,0 +1,275 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "6명의 일행이 해외여행 중 야시장에 방문했어요. 모두 함께 식사할 수 있는 식당을 찾기 어려운 상황이에요. 거리에서 식당을 홍보하는 점원에게 질문하며 식사할 장소를 찾아보세요.",
+            "title": "이걸 배경으로 찍어주실 수 있을까요?"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Come and try our food!",
+            "mission": "미션 1\n메뉴를 보거나 신용카드를 사용할 수 있는지 질문해 보세요.\n• 필수 사용 문법\n  - Can I/you ~?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 메뉴 좀 볼 수 있을까요?\n키워드: see / menu\n\n2. 신용카드로 결제해도 될까요?\n키워드: pay / credit card"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Here you are. The fried chicken is really good!",
+            "mission": "미션 2\n6명이 같이 앉을 자리가 있는지 물어보세요.\n• 필수 사용 문법\n  - Can I/you ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 6명 자리 있나요?\n키워드: get a table"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Sure, no problem.",
+            "mission": "미션 2\n6명이 같이 앉을 자리가 있는지 물어보세요.\n• 필수 사용 문법\n  - Can I/you ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 6명 자리 있나요?\n키워드: get a table"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Sure, it'll be ready in a minute.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Then, we’ll eat here.\n그럼 여기서 먹을게요.\n\n2. Sorry, I’d like to look around more.\n죄송해요, 좀 더 둘러보고 싶어요."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Great! Please wait here for a moment."
+        },
+        "5": {
+            "is_mission": false,
+            "question": "No problem, take your time!"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Come and try our food!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Come and try our food!",
+            "question_index": "0",
+            "next_question": {
+                "1": "Here you are. The fried chicken is really good!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Can I see the menu?",
+                "Can I see a menu?",
+                "Can I see the menu, please?",
+                "Can I have a look at the menu?",
+                "Can I check the menu?",
+                "Can I check out the menu?",
+                "Can I take a look at the menu?",
+                "Can I get the menu?",
+                "Can I have the menu?",
+                "Can I see what’s on the menu?",
+                "Can I check what’s on the menu?",
+                "Can I see what’s available on the menu?",
+                "Can you show me the menu?",
+                "Can you give me the menu?",
+                "Can you give me a look at the menu?",
+                "Can you show me what’s on the menu?",
+                "Can you show me what’s available on the menu?"
+            ]
+        },
+        "1": {
+            "question": "Come and try our food!",
+            "question_index": "0",
+            "next_question": {
+                "2": "Sure, no problem."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Can I pay by credit card?",
+                "Can I pay with a credit card?",
+                "Can I pay with my credit card?",
+                "Can I use a credit card here?",
+                "Can I use my credit card here?",
+                "Can I pay by card?",
+                "Can I use a card here?",
+                "Can I pay by Visa?",
+                "Can I pay with Visa?",
+                "Can I pay with my Visa?",
+                "Can I use Visa here?",
+                "Can I use my Visa here?",
+                "Can I pay by Mastercard?",
+                "Can I pay with Mastercard?",
+                "Can I pay with my Mastercard?",
+                "Can I use Mastercard here?",
+                "Can I use my Mastercard here?",
+                "Can you accept credit cards here?",
+                "Can you take credit cards here?",
+                "Can you accept Visa here?",
+                "Can you take Visa here?",
+                "Can you accept Mastercard here?",
+                "Can you take Mastercard here?"
+            ]
+        },
+        "2": {
+            "question": "Here you are. The fried chicken is really good!",
+            "question_index": "1",
+            "next_question": {
+                "3": "Sure, it'll be ready in a minute."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Can I get a table for six?",
+                "Can I have a table for six?",
+                "Can I get a table for six people?",
+                "Can I have a table for six people?",
+                "Can I sit at a table for six?",
+                "Can I sit at a table for six people?",
+                "Can I get seats for six?",
+                "Can I get seats for six people?",
+                "Can I get six seats together?",
+                "Can I get six seats?",
+                "Can I sit with a group of six?",
+                "Can I get six chairs at a table?",
+                "Can I get a table for six people together?",
+                "Can I have a table for six people together?",
+                "Can I have a table where six can sit?",
+                "Can I get a table where six can sit?",
+                "Can you give me a table for six?",
+                "Can you give me a table for six people?",
+                "Can you give us a table for six people?",
+                "Can you give us a table for six?",
+                "Can you set up a table for six?",
+                "Can you set up a table for six people?",
+                "Can you find a table for six?",
+                "Can you find a table for six people?",
+                "Can you give me six seats?",
+                "Can you give us six seats?",
+                "Can you give me six seats together?",
+                "Can you give us six seats together?",
+                "Can you set six seats for us?",
+                "Can you set six seats?",
+                "Can you set seats for six?",
+                "Can you set seats for six people?"
+            ]
+        },
+        "3": {
+            "question": "Sure, no problem.",
+            "question_index": "2",
+            "next_question": {
+                "3": "Sure, it'll be ready in a minute."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Can I get a table for six?",
+                "Can I have a table for six?",
+                "Can I get a table for six people?",
+                "Can I have a table for six people?",
+                "Can I sit at a table for six?",
+                "Can I sit at a table for six people?",
+                "Can I get seats for six?",
+                "Can I get seats for six people?",
+                "Can I get six seats together?",
+                "Can I get six seats?",
+                "Can I sit with a group of six?",
+                "Can I get six chairs at a table?",
+                "Can I get a table for six people together?",
+                "Can I have a table for six people together?",
+                "Can I have a table where six can sit?",
+                "Can I get a table where six can sit?",
+                "Can you give me a table for six?",
+                "Can you give me a table for six people?",
+                "Can you give us a table for six people?",
+                "Can you give us a table for six?",
+                "Can you set up a table for six?",
+                "Can you set up a table for six people?",
+                "Can you find a table for six?",
+                "Can you find a table for six people?",
+                "Can you give me six seats?",
+                "Can you give us six seats?",
+                "Can you give me six seats together?",
+                "Can you give us six seats together?",
+                "Can you set six seats for us?",
+                "Can you set six seats?",
+                "Can you set seats for six?",
+                "Can you set seats for six people?"
+            ]
+        },
+        "4": {
+            "question": "Sure, it'll be ready in a minute.",
+            "question_index": "3",
+            "next_question": {
+                "4": "Great! Please wait here for a moment."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Then, we’ll eat here.",
+                "Then, we’d like to eat here.",
+                "Then, we’ll have our meal here.",
+                "Then, we want to eat here.",
+                "Then, we’ll eat in."
+            ]
+        },
+        "5": {
+            "question": "Sure, it'll be ready in a minute.",
+            "question_index": "3",
+            "next_question": {
+                "5": "No problem, take your time!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Sorry, I’d like to look around more.",
+                "Sorry, I’ll come back later.",
+                "Sorry, I’d like to look around more.",
+                "Sorry, I’ll check other stalls first.",
+                "Sorry, I’d like to browse more.",
+                "Sorry, I need some time to look around.",
+                "Sorry, I need some time to browse.",
+                "Sorry, I want to see other things first."
+            ]
+        },
+        "6": {
+            "question": "Great! Please wait here for a moment.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        },
+        "7": {
+            "question": "No problem, take your time!",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        }
+    }
+}

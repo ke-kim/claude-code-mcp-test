@@ -1,0 +1,116 @@
+첫 번째 턴 유사 답변
+ans1-1
+
+
+
+
+🟡 User: Where are you?
+(친구 위치 묻기) 유사 답변
+
+Where are you now?
+Where are you waiting for me?
+Where are you waiting?
+Where are you waiting now?
+Where are you waiting for me now?
+Where are you now?
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+🟡 User: I’m in front of your house.
+(집 앞) 유사 답변
+
+I am right in front of your house.
+I am in front of your house.
+I am standing in front of your house.
+I am just in front of your house.
+I am at the entrance of your house.
+I am waiting in front of your house.
+
+
+
+
+🟡 User: I’m in the parking lot.
+(주차장) 유사 답변
+
+I am at the parking lot.
+I am near the parking lot.
+I am standing in the parking lot.
+I am waiting in the parking lot.
+I am in the garage.
+I am standing at the parking lot.
+I am waiting at the parking lot.
+I am near the garage.
+I am in front of the parking lot.
+I am close to the parking lot.
+I am standing near the parking lot.
+
+
+
+
+🟡 User: I’m on the first floor.
+(1층) 유사 답변
+
+I am on the first floor.
+I am standing on the first floor.
+I am waiting on the first floor.
+I am near the first floor.
+I am close to the first floor.
+I am at the first floor entrance.
+I am on the first floor now.
+I am just on the first floor.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+🟡 User: What color is your car?
+(차 색깔 묻기) 유사 답변
+
+What color is the car?
+
+
+
+
+🟡 User: What is your car model?
+(차종 묻기) 유사 답변
+
+What is the car model?
+What is your car type?
+What is the car type?
+
+
+
+
+🟡 User: What is your car number?
+(차량 번호 묻기) 유사 답변
+
+What is your plate number?
+What is your license plate number?
+What is the car number?
+What is the plate number?
+What is the license plate number?
+
+네 번째 턴 유사 답변
+ans4-1
+
+
+
+
+🟡 User: I found your car. I’m coming.
+(차를 찾았고 그쪽으로 가겠다는 의사 전달) 유사 답변
+
+I found your car. I am on my way there.
+I found your car. I am coming to your car.
+I found your car. I am heading there.
+I found your car. I am near your car now.
+I found your car. I am almost there.
+I found your car.
+I’m coming.

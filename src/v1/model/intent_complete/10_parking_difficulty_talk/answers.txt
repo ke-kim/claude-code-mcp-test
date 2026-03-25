@@ -1,0 +1,180 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+
+
+
+
+🟡 User: I’m in the parking lot near the station.
+(저는 역 근처 주차장에 있어요. 라는 의미의 유사표현)
+
+I am in the parking lot near the station now.
+I am in a parking lot near the station.
+I am at the parking lot near the station.
+I am at a parking lot near the station.
+I am in the parking lot close to the station.
+I am in a parking lot close to the station.
+I am at the parking lot close to the station.
+I am at a parking lot close to the station.
+I am in a parking area near the station.
+I am at the parking area near the station.
+I am at a parking area near the station.
+I am in the parking area close to the station.
+I am in a parking area close to the station.
+I am at the parking area close to the station.
+I am at a parking area close to the station.
+I am in a parking lot near the station now.
+I am at the parking lot near the station now.
+I am at a parking lot near the station now.
+I am in the parking lot close to the station now.
+I am in a parking lot close to the station now.
+I am at the parking lot close to the station now.
+I am at a parking lot close to the station now.
+I am in a parking area near the station now.
+I am at the parking area near the station now.
+I am at a parking area near the station now.
+I am in the parking area close to the station now.
+I am in a parking area close to the station now.
+I am at the parking area close to the station now.
+I am at a parking area close to the station now.
+
+
+
+
+
+🟡 User: I’m at the mall parking lot now.
+(저는 지금 쇼핑몰 주차장에 있어요. 라는 의미의 유사표현)
+
+I am at the mall parking lot.
+I am in the mall parking lot.
+I am at the parking lot of the mall.
+I am in the parking lot of the mall.
+I am at the mall’s parking lot.
+I am in the mall’s parking lot.
+I am at a mall parking lot.
+I am in a mall parking lot.
+I am at the mall parking area.
+I am in the mall parking area.
+I am at the parking area of the mall.
+I am in the parking area of the mall.
+I am in the mall parking lot now.
+I am at the parking lot of the mall now.
+I am in the parking lot of the mall now.
+I am at the mall’s parking lot now.
+I am in the mall’s parking lot now.
+I am at a mall parking lot now.
+I am in a mall parking lot now.
+I am at the mall parking area now.
+I am in the mall parking area now.
+I am at the parking area of the mall now.
+I am in the parking area of the mall now.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+ans2-4
+
+
+
+
+🟡 User: Yes, it was hard. I had to wait 30 minutes.
+(네, 어려웠어요. 30분을 기다렸어요. 라는 의미의 유사표현)
+
+Yes, it was hard.
+Yes, it was hard. I waited for 30 minutes.
+Yes, it was tough. I waited for 30 minutes.
+Yes, it was difficult. I waited for 30 minutes.
+Yes, it was full. I waited for 30 minutes.
+Yes, it was tough. I had to wait 30 minutes.
+Yes, it was difficult. I had to wait 30 minutes.
+Yes, it was full. I had to wait 30 minutes.
+Yes, it was hard. I had to wait for 30 minutes.
+Yes, it was tough. I had to wait for 30 minutes.
+Yes, it was difficult. I had to wait for 30 minutes.
+Yes, it was full. I had to wait for 30 minutes.
+
+
+
+
+🟡 User: No, it was easy. I found a spot right away.
+(아니요, 쉬었어요. 자리를 바로 찾았어요. 라는 의미의 유사표현)
+
+No, it was easy.
+No, it wasn’t. I found a spot right away.
+No, it was not hard. I found a spot right away.
+No, it was okay. I found a spot right away.
+No, it wasn’t. I found a parking spot right away.
+No, it was easy. I found a parking spot right away.
+No, it was not hard. I found a parking spot right away.
+No, it was okay. I found a parking spot right away.
+
+
+
+
+🟡 User: Yes, it was. I think it was the only parking lot nearby. (네, 비쌌어요. 근처에 주차장이 그 곳뿐이었던 것 같아요. 라는 의미의 유사표현)
+
+Yes, it was.
+Yes, it was expensive. I think it was the only parking lot nearby.
+Yes, it was not cheap. I think it was the only parking lot nearby.
+Yes, it was a high price. I think it was the only parking lot nearby.
+Yes, it was. I think there was only one parking lot nearby.
+Yes, it was expensive. I think there was only one parking lot nearby.
+Yes, it was not cheap. I think there was only one parking lot nearby.
+Yes, it was a high price. I think there was only one parking lot nearby.
+Yes, it was. I think it was the only parking place nearby.
+Yes, it was expensive. I think it was the only parking place nearby.
+Yes, it was not cheap. I think it was the only parking place nearby.
+Yes, it was a high price. I think it was the only parking place nearby.
+
+
+
+
+🟡 User: No, it was cheap. It’s free for the first hour.
+(아니요, 쌌어요. 최초 1시간은 무료예요. 라는 의미의 유사표현)
+
+No, it was cheap.
+No, it was not expensive.
+No, it was fine.
+No, it was cheap. It was free for an hour.
+No, it was not expensive. It was free for an hour.
+No, it was fine. It was free for an hour.
+No, it was not expensive. It was free for the first hour.
+No, it was cheap. It was free for the first hour.
+No, it was fine. It was free for the first hour.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+🟡 User: Yes, that’s better.
+(네, 그게 더 나아요. 라는 의미의 유사표현)
+
+Yes, it is better.
+Yes, it is much better.
+Yes, that is great.
+Yes, it is nicer.
+Yes, it is better for us.
+
+
+
+
+🟡 User: You’re right. I was lucky.
+(맞아요. 운이 좋았죠. 라는 의미의 유사표현)
+
+I was lucky.
+You’re right. It was luck.
+You’re right. I was just lucky.
+You’re right. I was a lucky person.
+You’re right. I was so lucky.
+
+
+
+
+🟡 User: Yes, we should.
+(네, 그래야죠. 라는 의미의 유사표현)
+
+Yes, we should park here again.
+Yes, I think we should.

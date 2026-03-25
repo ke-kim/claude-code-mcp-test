@@ -1,0 +1,122 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+
+
+
+
+🟡 User: Can I see the menu?
+(메뉴 확인) 유사 답변
+
+Can I see a menu?
+Can I see the menu, please?
+Can I have a look at the menu?
+Can I check the menu?
+Can I check out the menu?
+Can I take a look at the menu?
+Can I get the menu?
+Can I have the menu?
+Can I see what’s on the menu?
+Can I check what’s on the menu?
+Can I see what’s available on the menu?
+Can you show me the menu?
+Can you give me the menu?
+Can you give me a look at the menu?
+Can you show me what’s on the menu?
+Can you show me what’s available on the menu?
+
+
+
+
+🟡 User: Can I pay by credit card? (신용 카드 사용 가능 여부 확인) 유사 답변
+
+Can I pay with a credit card?
+Can I pay with my credit card?
+Can I use a credit card here?
+Can I use my credit card here?
+Can I pay by card?
+Can I use a card here?
+Can I pay by Visa?
+Can I pay with Visa?
+Can I pay with my Visa?
+Can I use Visa here?
+Can I use my Visa here?
+Can I pay by Mastercard?
+Can I pay with Mastercard?
+Can I pay with my Mastercard?
+Can I use Mastercard here?
+Can I use my Mastercard here?
+Can you accept credit cards here?
+Can you take credit cards here?
+Can you accept Visa here?
+Can you take Visa here?
+Can you accept Mastercard here?
+Can you take Mastercard here?
+두 번째 턴 유사 답변
+ans2-1
+
+
+
+
+🟡 User: Can I get a table for six?
+(6명 앉을 테이블 요청) 유사 답변
+
+Can I have a table for six?
+Can I get a table for six people?
+Can I have a table for six people?
+Can I sit at a table for six?
+Can I sit at a table for six people?
+Can I get seats for six?
+Can I get seats for six people?
+Can I get six seats together?
+Can I get six seats?
+Can I sit with a group of six?
+Can I get six chairs at a table?
+Can I get a table for six people together?
+Can I have a table for six people together?
+Can I have a table where six can sit?
+Can I get a table where six can sit?
+Can you give me a table for six?
+Can you give me a table for six people?
+Can you give us a table for six people?
+Can you give us a table for six?
+Can you set up a table for six?
+Can you set up a table for six people?
+Can you find a table for six?
+Can you find a table for six people?
+Can you give me six seats?
+Can you give us six seats?
+Can you give me six seats together?
+Can you give us six seats together?
+Can you set six seats for us?
+Can you set six seats?
+Can you set seats for six?
+Can you set seats for six people?
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+🟡 User: Then, we’ll eat here.
+(여기서 먹고 갈게요) 유사 답변
+
+Then, we’d like to eat here.
+Then, we’ll have our meal here.
+Then, we want to eat here.
+Then, we’ll eat in.
+
+
+
+
+🟡 User: Sorry, I’d like to look around more.
+(더 둘러보고 싶어요. 거절의 의미) 유사 답변
+
+Sorry, I’ll come back later. 
+Sorry, I’d like to look around more.
+Sorry, I’ll check other stalls first.
+Sorry, I’d like to browse more.
+Sorry, I need some time to look around.
+Sorry, I need some time to browse.
+Sorry, I want to see other things first.

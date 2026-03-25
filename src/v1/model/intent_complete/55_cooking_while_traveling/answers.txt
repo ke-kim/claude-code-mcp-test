@@ -1,0 +1,117 @@
+ans1-1
+ans1-2
+
+
+
+
+
+
+
+🟡 User: It’s been four days since we ate out.
+(외식한 지 4일 됐어.) 유사 답변
+
+It’s been four days since we had dinner out.
+It’s been four days since we had lunch out.
+It’s been four days since we ate dinner out.
+It’s been four days since we ate lunch out.
+It’s been four days since we went out to eat.
+It’s been four days since we had a meal outside.
+It’s been four days since we went out for lunch.
+It’s been four days since we went out for dinner.
+It’s been four days since we ate out together.
+It’s been four days since we went to eat out.
+It’s been four days since we ate at a restaurant.
+It’s been four days since we went to a restaurant.
+
+
+
+
+
+
+
+🟡 User: It’s been a long time since we ate out.
+(외식한 지 오래 됐어.) 유사 답변
+
+It’s been a long time since we had dinner out.
+It’s been a long time since we had lunch out.
+It’s been a long time since we ate dinner out.
+It’s been a long time since we ate lunch out.
+It’s been a long time since we went out to eat.
+It’s been a long time since we had a meal outside.
+It’s been a long time since we went out for lunch.
+It’s been a long time since we went out for dinner.
+It’s been a long time since we ate out together.
+It’s been a long time since we went to eat out.
+It’s been a long time since we ate at a restaurant.
+It’s been a long time since we went to a restaurant.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+
+
+
+🟡 User: How long has it been since we ate Chinese food?
+(중식 먹은 지 얼마나 됐지?) 유사 답변
+
+How long has it been since we had Chinese food?
+How long has it been since we went out for Chinese food?
+How long has it been since we went to eat Chinese food?
+How long has it been since we had some Chinese food?
+How long has it been since we ate some Chinese food?
+How long has it been since we went to a Chinese restaurant?
+
+
+
+
+
+
+
+🟡 User: How long has it been since we ate hamburgers?
+(햄버거 먹은 지 얼마나 됐지?) 유사 답변
+
+How long has it been since we had hamburgers?
+How long has it been since we went out for hamburgers?
+How long has it been since we went to eat hamburgers?
+How long has it been since we had some hamburgers?
+How long has it been since we ate some hamburgers?
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+
+
+
+🟡 User: Yeah, I feel like having it.
+(먹고 싶음) 유사 답변
+
+I feel like having it.
+Yeah, I want to eat it.
+Yeah, I want it.
+Yeah, I’d like to eat it.
+Yeah, I’d like it.
+Yeah, I really want it.
+Yeah, I really want to eat it.
+Yeah, I’d love to eat it.
+Yeah, I’d love it.
+Yeah, I feel like eating it.
+Yeah, I really feel like eating it.
+
+
+
+
+
+
+
+🟡 User: No, I just asked because I suddenly thought of it.
+(갑자기 생각나서 물어본 거임) 유사 답변
+
+No, I just asked.
+No, I just asked because it came to mind.
+No, I just asked because it suddenly came to mind.

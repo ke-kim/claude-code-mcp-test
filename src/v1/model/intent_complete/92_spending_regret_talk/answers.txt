@@ -1,0 +1,101 @@
+첫 번째 턴 유사 답변
+ans1
+
+
+
+
+
+
+
+🟡 User: Honestly, I’m not in the mood to treat myself.  → (솔직히, 나를 챙길 기분은 아니야. 라는 의미의 유사표현)
+
+Honestly, I don’t feel like treating myself.
+Honestly, I’m not really feeling like treating myself.
+Honestly, I’m not feeling like treating myself.
+To be honest, I’m not in the mood to treat myself.
+To be honest, I don’t feel like treating myself.
+To be honest, I’m not really feeling like treating myself.
+To be honest, I’m not feeling like treating myself.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+ans2-4
+
+
+
+
+
+
+
+🟡 User: I’m almost out of money. I shouldn’t have bought so many things online.  → (돈이 거의 다 떨어졌어요. 온라인으로 너무 많은 것을 사지 말았어야 했는데. 라는 의미의 유사표현)
+
+I’m almost out of money. I shouldn’t have bought so much online.
+I’m almost out of money. I shouldn’t have shopped so much online.
+I’m almost out of money. I shouldn’t have bought too much online.
+I’m almost out of money. I shouldn’t have shopped too much online.
+I’m almost out of money. I shouldn’t have ordered so many things online.   
+I’m almost out of money. I shouldn’t have spent so much online.
+I’m almost out of money. I shouldn’t have spent too much online.
+🟡User:  I’m almost out of money. I shouldn’t have spent so much on makeup.  → (돈이 거의 다 떨어졌어요. 화장품에 돈을 너무 많이 쓰지 말았어야 했는데. 라는 의미의 유사표현)
+
+I’m almost out of money. I shouldn’t have spent too much on makeup.
+I’m almost out of money. I shouldn’t have wasted money on makeup.
+I’m almost out of money. I shouldn’t have spent so much on cosmetics.
+I’m almost out of money. I shouldn’t have bought a lot of makeup.
+🟡User:  I’m almost out of money. I shouldn’t have wasted money on game items.  → (돈이 거의 다 떨어졌어요. 게임 아이템에 돈을 낭비하지 말았어야 했어. 라는 의미의 유사표현)
+
+I’m almost out of money. I shouldn’t have wasted money on game.
+I’m almost out of money. I shouldn’t have spent so much money on game items.
+I’m almost out of money. I shouldn’t have bought so many game items.
+I’m almost out of money. I shouldn’t have bought too many game items.
+I’m almost out of money. I shouldn’t have spent so much on game coins.
+I’m almost out of money. I shouldn’t have wasted money on game coins.
+🟡User:  I’m almost out of money. I shouldn’t have used my credit card too much.  → (돈이 거의 다 떨어졌어요. 신용카드 너무 많이 쓰지 말았어야 했는데. 라는 의미의 유사표현)
+
+I’m almost out of money. I shouldn’t have used my card too much.
+I’m almost out of money. I shouldn’t have used my credit card carelessly.
+I’m almost out of money. I shouldn’t have used my credit card so much without thinking.
+I’m almost out of money. I shouldn’t have used my credit card so much.
+I’m almost out of money. I shouldn’t have used my card so much.
+I’m almost out of money. I shouldn’t have used my credit card without thinking.
+세 번째 턴 유사 답변
+ans3
+
+
+
+
+
+
+
+🟡 User: You’re right. I shouldn’t have spent without thinking.  →(맞아. 생각 없이 돈을 쓰지 말았어야 했어. 라는 의미의 유사표현)
+
+You’re right. I shouldn’t have spent so much money.
+You’re right. I shouldn’t have spent too much money.
+You’re right. I shouldn’t have spent all my money.
+You’re right. I shouldn’t have spent a lot of money.
+You’re right. I shouldn’t have wasted money like that.
+You’re right. I shouldn’t have spent money carelessly.
+You’re right. I shouldn’t have used money without thinking.
+You’re right. I shouldn’t have wasted money without thinking.
+네 번째 턴 유사 답변
+ans4
+
+
+
+
+
+
+
+🟡 User: True. I’ll be more careful with my spending from now on.  →( 맞아. 앞으로는 지출에 좀 더 신중할 거에요. 라는 의미의 유사표현)
+
+I’ll be more careful with my spending from now on.
+True. I’ll be more careful with my spending.
+True. I will be careful with my spending from now on.
+True. I will spend money more carefully from now on.
+True. I will not spend money carelessly from now on.
+True. I will be careful with money from now on.
+True. I will not waste money from now on.
+True. I will spend money wisely from now on.
+True. I will spend more carefully from now on.
+True. I will spend carefully from now on.

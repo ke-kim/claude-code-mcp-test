@@ -1,0 +1,122 @@
+첫 번째 턴 유사 답변
+ans1
+
+
+
+
+🟡 User: It’s really hard. (정말 어려워요. 라는 의미의 유사표현)
+
+It’s really tough.
+It’s really difficult.
+It’s so hard.
+It’s so tough.
+It’s so difficult.
+It’s hard.
+It’s tough.
+It’s difficult.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+🟡 User:   I study English to travel abroad. ( 나는 해외여행을 하기 위해 영어를 공부해요. 라는 의미의 유사표현)
+
+I study English to go abroad.
+I study English to visit other countries.
+I study English to explore other countries.
+I study English to travel abroad easily.
+I learn English to travel abroad.
+I learn English to go abroad.
+I learn English to visit other countries.
+I learn English to explore other countries.
+I learn English to travel abroad easily.
+
+
+
+
+🟡 User:   I study English to get a better job. ( 나는 더 나은 직업을 얻기 위해 영어를 공부해요. 라는 의미의 유사표현)
+
+I study English to find a better job.
+I study English to have a better job.
+I learn English to get a better job.
+I learn English to find a better job.
+I learn English to have a better job.
+
+
+
+
+🟡 User:   I study English to communicate with international friends. ( 나는 외국 친구들과 소통하기 위해 영어를 공부해요. 라는 의미의 유사표현)
+
+I study English to communicate with foreign friends.
+I study English to communicate with friends from other countries.
+I study English to talk with international friends.
+I study English to talk with foreign friends.
+I study English to talk with friends from other countries.
+I learn English to communicate with international friends.
+I learn English to communicate with foreign friends.
+I learn English to communicate with friends from other countries.
+I learn English to talk with international friends.
+I learn English to talk with foreign friends.
+I learn English to talk with friends from other countries.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+🟡 User: I read books to improve my reading skills. ( 나는 독서 실력을 향상시키기 위해 책을 읽어요. 라는 의미의 유사표현)
+
+I read books to develop my reading skills.
+I read books to build my reading skills.
+I read books to get better at reading.
+I read books to practice reading.
+I usually read books to improve my reading skills.
+I usually read books to develop my reading skills.
+I usually read books to build my reading skills.
+I usually read books to get better at reading.
+I usually read books to practice reading.
+I read books to improve my English reading skills.
+I read books to develop my English reading skills.
+I read books to build my English reading skills.
+I read books to get better at English reading.
+I read books to practice English reading.
+I usually read books to improve my English reading skills.
+I usually read books to develop my English reading skills.
+I usually read books to build my English reading skills.
+I usually read books to get better at English reading.
+I usually read books to practice English reading.
+
+
+
+
+🟡 User:  I watch movies without subtitles to understand real conversations. ( 나는 실제 대화를 이해하기 위해 자막 없이 영화를 봐요. 라는 의미의 유사표현)
+
+I watch movies without subtitles to understand natural conversations.
+I watch movies without subtitles to understand English conversations.
+I watch movies without subtitles to understand spoken English.
+I usually watch movies without subtitles to understand real conversations.
+I usually watch movies without subtitles to understand natural conversations.
+I usually watch movies without subtitles to understand English conversations.
+I usually watch movies without subtitles to understand spoken English.
+
+
+
+
+🟡 User: I usually use ChatGPT to get quick feedback. ( 나는 빠른 피드백을 얻기 위해 보통 ChatGPT를 이용해요. 라는 의미의 유사표현)
+
+I usually use ChatGPT to get feedback.
+I usually use ChatGPT to get instant feedback.
+I usually use ChatGPT to get feedback quickly.
+I usually use ChatGPT to get feedback right away.
+I usually use ChatGPT to get feedback in real time.
+I use ChatGPT to get feedback.
+I use ChatGPT to get quick feedback.
+I use ChatGPT to get instant feedback.
+I use ChatGPT to get feedback quickly.
+I use ChatGPT to get feedback right away.
+I use ChatGPT to get feedback in real time.

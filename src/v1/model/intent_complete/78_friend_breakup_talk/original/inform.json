@@ -1,0 +1,196 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "친구가 남자 친구와 헤어졌다는 말을 전해 들었어요. 친구의 이별에 대한 안타까움을 나눠 보세요.",
+            "title": "난 네가 매운 음식을 안 좋아한다고 생각했어."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Did you know that Yunseo broke up with her boyfriend last month?",
+            "mission": "미션 1\n그들에게 문제가 있었다는 것을 몰랐다고 말해 보세요.\n• 필수 사용 문법\n  - didn’t know + 명사 덩어리 (that + 주어 + 동사)",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. What? 그들이 문제가 있었다는 걸 난 몰랐어.\n키워드: didn’t know / were having / problems"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Yeah, it surprised everyone.",
+            "mission": "미션 2\n그들이 완벽한 커플이었다고 생각했다고 말해 보세요.\n• 필수 사용 문법\n  - thought + 명사 덩어리 (that + 주어 + 동사)",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 난 그들이 완벽한 커플이라고 생각했어.\n키워드: thought / were / perfect couple"
+        },
+        "2": {
+            "is_mission": false,
+            "question": "Sometimes things look different from the outside.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. They always looked so happy on social media.\n그들은 소셜 미디어에서 항상 정말 행복해 보였거든.\n\n2. True. Does Yunseo seem okay these days?\n맞아. 윤서는 요즘 잘 지내는 것 같아?"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Social media doesn't tell the whole story.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. That’s true. Anyway, I hope she’s doing okay now.\n맞아. 하여간 그녀가 지금은 잘 지내길 바라."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "She's already seeing someone else.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Wow, that was quick. I guess we don’t need to worry about her.\n와, 빠르네. 내 생각에는 그녀를 걱정할 필요가 없겠어."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Did you know that Yunseo broke up with her boyfriend last month?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Did you know that Yunseo broke up with her boyfriend last month?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Yeah, it surprised everyone."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "What? I didn’t know that they were having problems.",
+                "I didn’t know that they were having problems.",
+                "What? I didn’t know that they had problems.",
+                "What? I didn’t know that they had any issues.",
+                "What? I didn’t know that they were having issues.",
+                "What? I didn’t know that they were going through a hard time.",
+                "What? I didn’t know that their relationship was in trouble.",
+                "What? I didn’t know that they were having a hard time.",
+                "What? I didn’t know they were having problems.",
+                "What? I didn’t know they had problems.",
+                "What? I didn’t know they had any issues.",
+                "What? I didn’t know they were having issues.",
+                "What? I didn’t know they were going through a hard time.",
+                "What? I didn’t know their relationship was in trouble.",
+                "What? I didn’t know they were having a hard time."
+            ]
+        },
+        "1": {
+            "question": "Yeah, it surprised everyone.",
+            "question_index": "1",
+            "next_question": {
+                "2": "Sometimes things look different from the outside."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I thought that they were a perfect couple.",
+                "I thought they were a perfect couple.",
+                "I thought they were a great couple.",
+                "I thought they looked perfect together.",
+                "I thought they were a lovely couple.",
+                "I thought they were the best couple",
+                "I thought that they were a great couple.",
+                "I thought that they looked perfect together.",
+                "I thought that they were a lovely couple.",
+                "I thought that they were the best couple."
+            ]
+        },
+        "2": {
+            "question": "Sometimes things look different from the outside.",
+            "question_index": "2",
+            "next_question": {
+                "3": "Social media doesn't tell the whole story."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "They always looked so happy on social media.",
+                "They always looked so happy together on social media.",
+                "They always looked so good on social media.",
+                "They always looked perfect on social media.",
+                "They always looked so great on social media.",
+                "They looked so happy on social media.",
+                "They looked happy on social media.",
+                "They always looked happy on social media."
+            ]
+        },
+        "3": {
+            "question": "Sometimes things look different from the outside.",
+            "question_index": "2",
+            "next_question": {
+                "4": "She's already seeing someone else."
+            },
+            "essential_word": [
+                "Yunseo"
+            ],
+            "answers": [
+                "True. Does Yunseo seem okay these days?",
+                "True. Is Yunseo doing okay these days?",
+                "True. Is Yunseo doing well these days?",
+                "True. How is Yunseo these days?",
+                "True. How’s Yunseo doing these days?",
+                "True. Is Yunseo okay these days?",
+                "True. Is Yunseo feeling okay these days?",
+                "Does Yunseo seem okay these days?"
+            ]
+        },
+        "4": {
+            "question": "Social media doesn't tell the whole story.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That’s true. Anyway, I hope she’s doing okay now.",
+                "That’s true. I hope she’s doing okay now.",
+                "Anyway, I hope she’s doing okay now.",
+                "That’s true. Anyway, I hope she’s doing well.",
+                "That’s true. Anyway, I hope she’s feeling better.",
+                "That’s true. Anyway, I hope she’s doing okay these days.",
+                "That’s true. Anyway, I hope she’s doing well these days.",
+                "That’s true. Anyway, I hope she’s feeling okay now.",
+                "That’s true. Anyway, I hope that she’s doing okay now.",
+                "That’s true. Anyway, I hope that she’s doing well.",
+                "That’s true. Anyway, I hope that she’s feeling better.",
+                "That’s true. Anyway, I hope that she’s doing okay these days.",
+                "That’s true. Anyway, I hope that she’s doing well these days.",
+                "That’s true. Anyway, I hope that she’s feeling okay now."
+            ]
+        },
+        "5": {
+            "question": "She's already seeing someone else.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Wow, that was quick. I guess we don’t need to worry about her.",
+                "I guess we don’t need to worry about her.",
+                "Wow, I guess we don’t need to worry about her.",
+                "That was quick. I guess we don’t need to worry about her.",
+                "Wow, that was quick. I guess we don’t have to worry about her.",
+                "Wow, that was quick. I guess we don’t need to worry about her.",
+                "Wow, that was quick. I guess there’s nothing to worry about.",
+                "That was quick. I guess that we don’t need to worry about her.",
+                "Wow, that was quick. I guess that we don’t need to worry about her.",
+                "Wow, that was quick. I guess that we don’t have to worry about her.",
+                "Wow, that was quick. I guess that there’s nothing to worry about."
+            ]
+        }
+    }
+}

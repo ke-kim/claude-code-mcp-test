@@ -1,0 +1,187 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "식당에서 음식을 주문하면서 감자튀김이나 샐러드가 같이 나오는 것을 기대했으나 다른 음식이 같이 나왔어요. 직원에게 어떻게 된 것인지 확인해 보세요.",
+            "title": "너 원래 지금 회사에 있어야 되는 거 아냐?"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "How can I help you?",
+            "mission": "미션 1\n감자튀김 또는 샐러드가 원래 같이 나오는 것이 아닌지 질문해 보세요.\n• 필수 사용 문법\n  - be 동사 + 주어 + supposed to ~?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 이거 감자튀김이랑 같이 나오는 거 아니에요?\n키워드: Isn’t it / come with / French fries\n\n2. 이거 샐러드랑 같이 나오는 거 아니에요?\n키워드: Isn’t it / come with"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "No, it comes with mashed potatoes.",
+            "mission": "미션 2\n원래 직원이 말한 음식만 같이 나오는 것인지 질문해 보세요.\n• 필수 사용 문법\n  - be 동사 + 주어 + supposed to ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 이거 원래 매쉬드 포테이토만 포함되는 거였나요?\n키워드: Was it / include / only"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "No, it comes with onion soup.",
+            "mission": "미션 2\n원래 직원이 말한 음식만 같이 나오는 것인지 질문해 보세요.\n• 필수 사용 문법\n  - be 동사 + 주어 + supposed to ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 이거 원래 양파 수프만 포함되는 거였나요?\n키워드: Was it / include / only"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "It used to come with French fries, but it's changed since last month.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Oh, I understand.\n아, 알겠습니다."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "It used to come with salad, but it's changed since last month.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Oh, I understand.\n아, 알겠습니다."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "How can I help you?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "How can I help you?",
+            "question_index": "0",
+            "next_question": {
+                "1": "No, it comes with mashed potatoes."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Isn’t it supposed to come with French fries?",
+                "Isn’t this supposed to come with French fries?",
+                "Isn’t this meal supposed to come with French fries?",
+                "Isn’t this dish supposed to come with French fries?",
+                "Isn’t it supposed to include French fries?",
+                "Isn’t this supposed to include French fries?",
+                "Isn’t this meal supposed to include French fries?",
+                "Isn’t this dish supposed to include French fries?"
+            ]
+        },
+        "1": {
+            "question": "How can I help you?",
+            "question_index": "0",
+            "next_question": {
+                "2": "No, it comes with onion soup."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Isn’t it supposed to come with salad?",
+                "Isn’t this supposed to come with salad?",
+                "Isn’t this meal supposed to come with salad?",
+                "Isn’t this dish supposed to come with salad?",
+                "Isn’t it supposed to include salad?",
+                "Isn’t this supposed to include salad?",
+                "Isn’t this meal supposed to include salad?",
+                "Isn’t this dish supposed to include salad?"
+            ]
+        },
+        "2": {
+            "question": "No, it comes with mashed potatoes.",
+            "question_index": "1",
+            "next_question": {
+                "3": "It used to come with French fries, but it's changed since last month."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Was it supposed to include mashed potatoes only?",
+                "Was it supposed to come with mashed potatoes only?",
+                "Was this supposed to include mashed potatoes only?",
+                "Was this supposed to come with mashed potatoes only?",
+                "Was this meal supposed to include mashed potatoes only?",
+                "Was this meal supposed to come with mashed potatoes only?",
+                "Was this dish supposed to include mashed potatoes only?",
+                "Was this dish supposed to come with mashed potatoes only?"
+            ]
+        },
+        "3": {
+            "question": "No, it comes with onion soup.",
+            "question_index": "2",
+            "next_question": {
+                "4": "It used to come with salad, but it's changed since last month."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Was it supposed to include onion soup only?",
+                "Was it supposed to come with onion soup only?",
+                "Was this supposed to include onion soup only?",
+                "Was this supposed to come with onion soup only?",
+                "Was this meal supposed to include onion soup only?",
+                "Was this meal supposed to come with onion soup only?",
+                "Was this dish supposed to include onion soup only?",
+                "Was this dish supposed to come with onion soup only?"
+            ]
+        },
+        "4": {
+            "question": "It used to come with French fries, but it's changed since last month.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh, I understand.",
+                "I understand.",
+                "I see.",
+                "I got it.",
+                "Okay, I understand.",
+                "Okay, I see.",
+                "Okay, I got it.",
+                "Oh, I got it.",
+                "Thank you, I understand.",
+                "Thank you, I see.",
+                "Thank you. I got it."
+            ]
+        },
+        "5": {
+            "question": "It used to come with salad, but it's changed since last month.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh, I understand.",
+                "I understand.",
+                "I see.",
+                "I got it.",
+                "Okay, I understand.",
+                "Okay, I see.",
+                "Okay, I got it.",
+                "Oh, I got it.",
+                "Thank you, I understand.",
+                "Thank you, I see.",
+                "Thank you. I got it."
+            ]
+        }
+    }
+}

@@ -1,0 +1,97 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+🟡 User: No, I didn’t have enough money.
+(아니요, 돈이 충분하지 않아요 라는 의미의 유사표현)
+
+No, I didn’t have enough cash.
+No, I didn’t have the money for it.
+No, I didn’t have any extra money.
+No, I didn’t have money to spend.
+No, I didn’t have enough in my wallet.
+No, I didn’t have enough for that.
+🟡 User:  No, I didn’t have time to go.
+(아니요, 갈 시간이 없었어요 라는 의미의 유사표현)
+
+No, I didn’t have the chance to go.
+No, I didn’t have a free time.
+No, I didn’t have time for that.
+No, I didn’t have any spare time.
+No, I didn’t have enough time.
+No, I didn’t have time last weekend.
+No, I didn’t have time to get there.
+No, I didn’t have time to go shopping.
+No, I didn’t have time to go shopping last weekend.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+🟡 User:  No, I didn’t buy them. I’m waiting for a sale.
+(아니요, 안 샀어요. 세일을 기다리고 있어요.라는 의미의 유사답변)
+
+No, I didn’t buy them. I’m waiting for a discount.
+No, I didn’t buy them. I’ll buy them on sale.
+No, I didn’t buy them. I’ll buy when they’re on sale.
+🟡 User: No, I didn’t even look.
+(아니요, 심지어 쳐다보지도 않았어요. 라는 의미의 유사표현)
+
+No, I didn’t even check.
+No, I didn’t even try to find something.
+No, I didn’t even take a look.
+No, I didn’t even browse.
+No, I didn’t even look around.
+🟡 User: I just looked a little. But I didn’t find anything good.
+(그냥 조금 둘러봤어요. 하지만 좋은 건 찾지 못했어요. 라는 의미의 유사답변)
+
+I didn’t find anything good.
+I just browsed a little. But I didn’t find anything good.
+I just looked a little. But I didn’t find anything special.
+I just browsed a little. But I didn’t find anything special.
+I just looked a little. But I didn’t find anything nice.
+I just browsed a little. But I didn’t find anything nice.
+I just looked a little. But I didn’t find anything great.
+I just browsed a little. But I didn’t find anything great.
+I just looked a little. But I didn’t find anything appealing.
+I just browsed a little. But I didn’t find anything appealing.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+ans3-4
+🟡 User: Maybe I will buy them next month.
+(아마 다음달에 살거라는 의미의 유사답변)
+
+Probably I will buy them next month.
+I think I will buy them next month.
+I will buy them next month, maybe.
+I guess I will buy them next month.
+I might buy them next month.
+I’ll probably buy them next month.
+🟡 User: I’ll wait for the next sale.
+(다음 세일 때까지 기다릴거예요 라는 의미의 유사답변)
+
+I’ll wait until the next sale.
+I’ll wait until the next discount.
+I’ll wait for the next discount.
+I’ll wait until the price goes down.
+I’ll wait until they’re on sale.
+I’ll wait for a lower price.
+🟡 User:  No, I prefer to go to stores.
+(아니요, 나는 상점에 가는 걸 선호해요 라는 의미의 유사답변)
+
+No, I prefer to go to stores in person.
+No, I prefer to go to physical stores.
+No, I prefer to go to real stores.
+No, I prefer real stores.
+No, I prefer shopping in stores.
+No, I prefer shopping in person.
+No, I enjoy browsing in stores.
+No, I prefer buying in stores.
+No, I enjoy shopping at stores.
+🟡 User: Yeah, but I didn’t find anything good this time.
+(맞아요, 하지만 이번에는 어떤 좋은 것도 찾지 못했어요 라는 의미의 유사답변)
+
+Yeah, but I didn’t find anything special this time.
+Yeah, but I didn’t find anything nice this time.
+Yeah, but I didn’t find anything great this time.
+Yeah, but I didn’t find anything appealing this time.

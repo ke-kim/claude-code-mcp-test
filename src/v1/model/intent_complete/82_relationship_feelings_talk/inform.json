@@ -1,0 +1,399 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "남자(여자) 친구와 항상 좋은 일만 있는 것은 아니죠. 어떨 때 그(녀)가 가장 좋고, 어떨 때 짜증 나는지 대화를 나눠 보세요.",
+            "title": "난 그가 이렇게 우는 걸 본 적이 없어."
+        },
+        "0": {
+            "is_mission": false,
+            "question": "How's your relationship going these days?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. She’s sweet, but we sometimes argue.\n그녀는 사랑스럽지만 우리는 가끔 싸우기도 해.\n\n2. He’s sweet, but we sometimes argue.\n그는 사랑스럽지만 우리는 가끔 싸우기도 해."
+        },
+        "1": {
+            "is_mission": true,
+            "question": "When do you like her the most?",
+            "mission": "미션 1\n남자(여자) 친구의 어떤 모습을 볼 때 좋은지 말해 보세요.\n• 필수 사용 문법\n  - when + 주어 + see + 목적어 + 동사원형/동사ing",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I love it 그녀가 내 농담에 웃어주는 모습을 볼 때\n키워드: when / laughing at / my jokes\n\n2. I love it 그녀가 나를 위해 요리해 주는 모습을 볼 때\n키워드: when / cooking / for me"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "When do you like him the most?",
+            "mission": "미션 1\n남자(여자) 친구의 어떤 모습을 볼 때 좋은지 말해 보세요.\n• 필수 사용 문법\n  - when + 주어 + see + 목적어 + 동사원형/동사ing",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I love it 그가 일에 집중하고 있는 모습을 볼 때\n키워드: when / focusing on / his work\n\n2. I love it 그가 나에게 커피 만들어 주는 것을 볼 때\n키워드: when / making me / coffee"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "And when do you feel annoyed?",
+            "mission": "미션 2\n남자(여자) 친구가 어떤 얘길 할 때 싫은지 말해 보세요.\n• 필수 사용 문법\n  - when + 주어 + hear + 목적어 + 동사원형/동사ing",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I hate it 그녀가 전 남자친구에 대해 말하는 걸 들을 때\n키워드: when / talking about / ex\n\n2. I hate it 그녀가 전화로 소리치는 걸 들을 때\n키워드: when / yelling on / phone"
+        },
+        "4": {
+            "is_mission": true,
+            "question": "And when do you feel annoyed?",
+            "mission": "미션 2\n남자(여자) 친구가 어떤 얘길 할 때 싫은지 말해 보세요.\n• 필수 사용 문법\n  - when + 주어 + hear + 목적어 + 동사원형/동사ing",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I hate it 그가 내 말에 끼어드는 걸 들을 때\n키워드: when / talking over\n\n2. I hate it 그가 변명하는 걸 들을 때\n키워드: when / making excuses"
+        },
+        "5": {
+            "is_mission": false,
+            "question": "That must be stressful.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Yeah, but we’re managing.\n맞아, 하지만 우리는 잘 버티고 있어."
+        },
+        "6": {
+            "is_mission": false,
+            "question": "I see. I think communication is key.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. True. We’re working on that.\n맞아. 우리는 그 부분을 해결하려고 하고 있어."
+        },
+        "7": {
+            "is_mission": false,
+            "question": "Sounds like you're really tired of that.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Yeah, I just want him to be honest.\n맞아, 나는 그저 그가 정직하면 좋겠어."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "How's your relationship going these days?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "How's your relationship going these days?",
+            "question_index": "0",
+            "next_question": {
+                "1": "When do you like her the most?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "She’s sweet, but we sometimes argue.",
+                "She’s sweet, but we argue sometimes.",
+                "She’s sweet, but we sometimes disagree.﻿",
+                "She’s lovely, but we argue sometimes.",
+                "She’s lovely, but we sometimes argue.",
+                "She’s lovely, but we sometimes disagree.﻿"
+            ]
+        },
+        "1": {
+            "question": "How's your relationship going these days?",
+            "question_index": "0",
+            "next_question": {
+                "2": "When do you like him the most?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "He’s sweet, but we sometimes argue.",
+                "He’s sweet, but we argue sometimes.",
+                "He’s sweet, but we sometimes disagree.﻿",
+                "He’s lovely, but we argue sometimes.",
+                "He’s lovely, but we sometimes argue.",
+                "He’s lovely, but we sometimes disagree.﻿"
+            ]
+        },
+        "2": {
+            "question": "When do you like her the most?",
+            "question_index": "1",
+            "next_question": {
+                "3": "And when do you feel annoyed?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I love it when I see her laughing at my jokes.",
+                "I love it when I see her smiling at my jokes.",
+                "I love it when I see her giggling at my jokes.",
+                "I love it when I see her laughing after I tell a joke.",
+                "I love it when I see her smiling after I tell a joke.",
+                "I love it when I see her giggling after I tell a joke.",
+                "I like it when I see her laughing at my jokes.",
+                "I like it when I see her smiling at my jokes.",
+                "I like it when I see her giggling at my jokes.",
+                "I like it when I see her laughing after I tell a joke.",
+                "I like it when I see her smiling after I tell a joke.",
+                "I like it when I see her giggling after I tell a joke.",
+                "I love it when I see her laugh at my jokes.",
+                "I love it when I see her smile at my jokes.",
+                "I love it when I see her giggle at my jokes.",
+                "I love it when I see her laugh after I tell a joke.",
+                "I love it when I see her smile after I tell a joke.",
+                "I love it when I see her giggle after I tell a joke."
+            ]
+        },
+        "3": {
+            "question": "When do you like her the most?",
+            "question_index": "1",
+            "next_question": {
+                "3": "And when do you feel annoyed?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I love it when I see her cooking for me.",
+                "I love it when I see her cooking.",
+                "I love it when I see her cooking something.",
+                "I love it when I see her cooking something for me.",
+                "I love it when I see her making food for me.",
+                "I love it when I see her making food.",
+                "I like it when I see her cooking for me.",
+                "I like it when I see her cooking.",
+                "I like it when I see her cooking something.",
+                "I like it when I see her cooking something for me.",
+                "I like it when I see her making food for me.",
+                "I like it when I see her making food.",
+                "I love it when I see her cook for me.",
+                "I love it when I see her cook.",
+                "I love it when I see her cook something.",
+                "I love it when I see her cook something for me.",
+                "I love it when I see her make food for me.",
+                "I love it when I see her make food."
+            ]
+        },
+        "4": {
+            "question": "When do you like him the most?",
+            "question_index": "2",
+            "next_question": {
+                "4": "And when do you feel annoyed?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I love it when I see him focusing on his work.",
+                "I love it when I see him concentrating on his work.",
+                "I love it when I see him working so hard.﻿",
+                "I love it when I see him paying attention to his work.",
+                "I love it when I see him working hard.",
+                "I like it when I see him focusing on his work.",
+                "I like it when I see him concentrating on his work.",
+                "I like it when I see him working so hard.﻿",
+                "I like it when I see him paying attention to his work.",
+                "I like it when I see him working hard.",
+                "I love it when I see him focus on his work.",
+                "I love it when I see him concentrate on his work.",
+                "I love it when I see him work so hard.﻿",
+                "I love it when I see him pay attention to his work.",
+                "I love it when I see him work hard."
+            ]
+        },
+        "5": {
+            "question": "When do you like him the most?",
+            "question_index": "2",
+            "next_question": {
+                "4": "And when do you feel annoyed?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I love it when I see him making me coffee.",
+                "I love it when I see him making coffee for me.﻿",
+                "I love it when I see him preparing coffee for me.",
+                "I love it when I see him making a cup of coffee for me.",
+                "I love it when I see him making me a cup of coffee.",
+                "I love it when I see him preparing a cup of coffee for me.",
+                "I like it when I see him making me coffee.",
+                "I like it when I see him making coffee for me.﻿",
+                "I like it when I see him preparing coffee for me.",
+                "I like it when I see him making a cup of coffee for me.",
+                "I like it when I see him making me a cup of coffee.",
+                "I like it when I see him preparing a cup of coffee for me.",
+                "I love it when I see him make me coffee.",
+                "I love it when I see him make coffee for me.﻿",
+                "I love it when I see him prepare coffee for me.",
+                "I love it when I see him make a cup of coffee for me.",
+                "I love it when I see him make me a cup of coffee.",
+                "I love it when I see him prepare a cup of coffee for me."
+            ]
+        },
+        "6": {
+            "question": "And when do you feel annoyed?",
+            "question_index": "3",
+            "next_question": {
+                "5": "That must be stressful."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I hate it when I hear her talking about her ex.",
+                "I hate it when I hear her talking about her ex-boyfriend.",
+                "I hate it when I hear her talking about her old boyfriend.",
+                "I hate it when I hear her telling stories about her ex.",
+                "I hate it when I hear her telling stories about her ex-boyfriend.",
+                "I hate it when I hear her telling stories about her old boyfriend.",
+                "I don’t like it when I hear her talking about her ex.",
+                "I don’t like it when I hear her talking about her ex-boyfriend.",
+                "I don’t like it when I hear her talking about her old boyfriend.",
+                "I don’t like it when I hear her telling stories about her ex.",
+                "I don’t like it when I hear her telling stories about her ex-boyfriend.",
+                "I don’t like it when I hear her telling stories about her old boyfriend.",
+                "I hate it when I hear her talk about her ex.",
+                "I hate it when I hear her talk about her ex-boyfriend.",
+                "I hate it when I hear her talk about her old boyfriend.",
+                "I hate it when I hear her tell stories about her ex.",
+                "I hate it when I hear her tell stories about her ex-boyfriend.",
+                "I hate it when I hear her tell stories about her old boyfriend."
+            ]
+        },
+        "7": {
+            "question": "And when do you feel annoyed?",
+            "question_index": "3",
+            "next_question": {
+                "5": "That must be stressful."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I hate it when I hear her yelling on the phone.",
+                "I hate it when I hear her shouting on the phone.",
+                "I hate it when I hear her raising her voice on the phone.",
+                "I hate it when I hear her arguing loudly on the phone.",
+                "I hate it when I hear her talking so angrily on the phone.",
+                "I don’t like it when I hear her yelling on the phone.",
+                "I don’t like it when I hear her shouting on the phone.",
+                "I don’t like it when I hear her raising her voice on the phone.",
+                "I don’t like it when I hear her arguing loudly on the phone.",
+                "I don’t like it when I hear her talking so angrily on the phone.",
+                "I hate it when I hear her yell on the phone.",
+                "I hate it when I hear her shout on the phone.",
+                "I hate it when I hear her raise her voice on the phone.",
+                "I hate it when I hear her argue loudly on the phone.",
+                "I hate it when I hear her talk so angrily on the phone."
+            ]
+        },
+        "8": {
+            "question": "And when do you feel annoyed?",
+            "question_index": "4",
+            "next_question": {
+                "6": "I see. I think communication is key."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I hate it when I hear him talking over me.",
+                "I hate it when I hear him cutting me off.﻿",
+                "I hate it when I hear him speaking over me.",
+                "I hate it when I hear him talking instead of listening.﻿",
+                "I don’t like it when I hear him talking over me.",
+                "I don’t like it when I hear him cutting me off.﻿",
+                "I don’t like it when I hear him speaking over me.",
+                "I don’t like it when I hear him talking instead of listening.﻿",
+                "I hate it when I hear him talk over me.",
+                "I hate it when I hear him cut me off.﻿",
+                "I hate it when I hear him speak over me.",
+                "I hate it when I hear him talk instead of listening.﻿"
+            ]
+        },
+        "9": {
+            "question": "And when do you feel annoyed?",
+            "question_index": "4",
+            "next_question": {
+                "7": "Sounds like you're really tired of that."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I hate it when I hear him making excuses.",
+                "I hate it when I hear him giving excuses.",
+                "I hate it when I hear him making up excuses.",
+                "I hate it when I hear him coming up with excuses.",
+                "I don’t like it when I hear him making excuses.",
+                "I don’t like it when I hear him giving excuses.",
+                "I don’t like it when I hear him making up excuses.",
+                "I don’t like it when I hear him coming up with excuses.",
+                "I hate it when I hear him make excuses.",
+                "I hate it when I hear him give excuses.",
+                "I hate it when I hear him make up excuses.",
+                "I hate it when I hear him come up with excuses."
+            ]
+        },
+        "10": {
+            "question": "That must be stressful.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yeah, but we’re managing.",
+                "But we’re managing.",
+                "Yeah, but we’re getting through it.",
+                "Yeah, but we’re handling it.",
+                "Yeah, but we’re managing okay.",
+                "Yeah, but we’re dealing with it."
+            ]
+        },
+        "11": {
+            "question": "I see. I think communication is key.",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "True. We’re working on that.",
+                "We’re working on that.",
+                "True. We’re trying to handle that.",
+                "True. We’re dealing with that.",
+                "True. We’re trying to deal with that.",
+                "True. We’re taking care of that.",
+                "True. We’re trying to take care of that.",
+                "Right. We’re working on that.",
+                "Right. We’re trying to handle that.",
+                "Right. We’re dealing with that.",
+                "Right. We’re trying to deal with that.",
+                "Right. We’re taking care of that.",
+                "Right. We’re trying to take care of that."
+            ]
+        },
+        "12": {
+            "question": "Sounds like you're really tired of that.",
+            "question_index": "7",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yeah, I just want him to be honest.",
+                "I just want him to be honest.",
+                "Yeah, I want him to be honest.",
+                "Yeah, I just wish he would be honest.",
+                "Yeah, I just want him to tell the truth."
+            ]
+        }
+    }
+}

@@ -1,0 +1,211 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "이게 어떻게 된 일일까요? 냉장고에 있던 아이스크림이 사라졌어요. 아이스크림을 누가 먹었는지 찾고 있어요. 과연 누가 아이스크림 사건의 범인일까요?",
+            "title": "“밑져야 본전이야.” 밑져...? 본전...?"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "The ice cream is gone. Don't you have anything to tell me?",
+            "mission": "미션 1\n해줄 말이 없다고 말해 보세요.\n• 필수 사용 문법\n  - nothing to 동사원형",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 난 할 말 없어. I didn’t touch your ice cream.\n키워드: tell you"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Come on, you must have done something wrong.",
+            "mission": "미션 2\n화나게 할 만한 일은 안 했다고 말해 보세요.\n• 필수 사용 문법\n  - anything to 동사원형",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 아니야, 널 기분 상하게 하는 건 아무것도 안 했어.\n키워드: didn’t / upset you"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Look me in the eyes. Did you really not eat it?",
+            "mission": "미션 3\n먹은 게 없다고 다시 말하거나, 달콤한 게 먹고 싶었다고 말해 보세요.\n• 필수 사용 문법\n  - anything / something to 동사원형",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I told you. 어젯밤에 냉장고에서 먹을 게 아무것도 없었다고.\n키워드: nothing to eat / in the fridge\n\n2. Sorry, I ate it. 어젯밤엔 단 게 좀 필요했어.\n키워드: needed / sweet"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "Then who ate it?",
+            "mission": "미션 4\n아빠가 먹었을 거라고 추측하며 말해 보세요.\n\n4-1\n누가 먹었는지 말해 보세요.\n• 필수 사용 문법\n  - something to 동사원형\n\n4-2\n아이스크림 먹은 게 대수롭지 않다고 말해 보세요.\n• 필수 사용 문법\n  - nothing to 동사원형",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 아마 아빠가 단 게 드시고 싶었나 봐.\n키워드: wanted / sweet"
+        },
+        "4": {
+            "is_mission": true,
+            "question": "It was you! Go buy ice cream right now.",
+            "mission": "미션 4\n아빠가 먹었을 거라고 추측하며 말해 보세요.\n\n4-1\n누가 먹었는지 말해 보세요.\n• 필수 사용 문법\n  - something to 동사원형\n\n4-2\n아이스크림 먹은 게 대수롭지 않다고 말해 보세요.\n• 필수 사용 문법\n  - nothing to 동사원형",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 알았어, 논쟁할 것도 아닌 걸 가지고 크게 문제 삼고 있네.\n키워드: making a big deal / nothing to argue about"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "The ice cream is gone. Don't you have anything to tell me?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "The ice cream is gone. Don't you have anything to tell me?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Come on, you must have done something wrong."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I have nothing to tell you. I didn’t touch your ice cream.",
+                "I don’t have anything to tell you. I didn’t touch your ice cream.",
+                "I have nothing to say. I didn’t touch your ice cream.",
+                "I don’t have anything to say. I didn’t touch your ice cream.",
+                "I have nothing to tell you. I didn’t eat your ice cream.",
+                "I don’t have anything to tell you. I didn’t eat your ice cream.",
+                "I have nothing to say. I didn’t eat your ice cream.",
+                "I don’t have anything to say. I didn’t eat your ice cream.",
+                "I have nothing to tell you. I didn’t touch it.",
+                "I don’t have anything to tell you. I didn’t touch it.",
+                "I have nothing to say. I didn’t touch it.",
+                "I don’t have anything to say. I didn’t touch it.",
+                "I have nothing to tell you. I didn’t eat it.",
+                "I don’t have anything to tell you. I didn’t eat it.",
+                "I have nothing to say. I didn’t eat it.",
+                "I don’t have anything to say. I didn’t eat it."
+            ]
+        },
+        "1": {
+            "question": "Come on, you must have done something wrong.",
+            "question_index": "1",
+            "next_question": {
+                "2": "Look me in the eyes. Did you really not eat it?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, I didn’t do anything to upset you.",
+                "I didn’t do anything to upset you.",
+                "No, I did nothing to upset you.",
+                "No, I did nothing to disappoint you.",
+                "No, I did nothing to upset your feelings.",
+                "No, I did nothing to make you angry.",
+                "No, I didn’t do anything to disappoint you.",
+                "No, I didn’t do anything to upset your feelings.",
+                "No, I didn’t do anything to make you angry."
+            ]
+        },
+        "2": {
+            "question": "Look me in the eyes. Did you really not eat it?",
+            "question_index": "2",
+            "next_question": {
+                "3": "Then who ate it?"
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "4-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I told you. There was nothing to eat in the fridge last night.",
+                "There was nothing to eat in the fridge last night.",
+                "I told you. There was nothing to eat last night.",
+                "I told you. There was nothing to eat in the fridge.",
+                "I told you. There was nothing to eat.",
+                "There was not anything to eat in the fridge last night.",
+                "I told you. There was not anything to eat last night.",
+                "I told you. There was not anything to eat in the fridge.",
+                "I told you. There was not anything to eat.",
+                "I told you. There was not anything to eat in the fridge last night."
+            ]
+        },
+        "3": {
+            "question": "Look me in the eyes. Did you really not eat it?",
+            "question_index": "2",
+            "next_question": {
+                "4": "It was you! Go buy ice cream right now."
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "4-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Sorry, I ate it. I needed something sweet last night.",
+                "Sorry. I needed something sweet last night.",
+                "Sorry, I ate it. I needed something sweet.",
+                "Sorry, I ate it. I needed something sweet in the fridge last night.",
+                "Sorry, I ate it. I needed something sweet in the fridge.",
+                "Sorry, I ate it. I wanted something sweet last night.",
+                "Sorry. I wanted something sweet last night.",
+                "Sorry, I ate it. I wanted something sweet.",
+                "Sorry, I ate it. I wanted something sweet in the fridge last night.",
+                "Sorry, I ate it. I wanted something sweet in the fridge."
+            ]
+        },
+        "4": {
+            "question": "Then who ate it?",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "4-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Maybe Dad wanted something sweet.",
+                "Maybe Dad needed something sweet.",
+                "Maybe Dad needed something sugary.",
+                "Maybe Dad wanted something sugary.",
+                "Dad maybe needed something sweet.",
+                "Dad maybe wanted something sweet.",
+                "Dad maybe needed something sugary.",
+                "Dad maybe wanted something sugary."
+            ]
+        },
+        "5": {
+            "question": "It was you! Go buy ice cream right now.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "4-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Fine. You’re making a big deal over nothing to argue about.",
+                "You’re making a big deal over nothing to argue about.",
+                "Fine. You’re making a big deal over nothing to complain about.",
+                "Fine. You’re making a big deal over something not to argue about.",
+                "Fine. You’re making a big deal over something not to complain about.",
+                "Okay. You’re making a big deal over nothing to argue about.",
+                "Okay. You’re making a big deal over nothing to complain about.",
+                "Okay. You’re making a big deal over something not to argue about.",
+                "Okay. You’re making a big deal over something not to complain about."
+            ]
+        }
+    }
+}

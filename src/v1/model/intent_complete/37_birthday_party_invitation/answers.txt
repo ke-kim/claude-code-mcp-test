@@ -1,0 +1,117 @@
+첫 번째 턴 유사 답변
+ans1-1
+
+
+
+
+🟡 User: You don’t have to prepare a big present.
+(큰 선물을 사거나 준비할 필요는 없다) 유사 답변
+
+You don’t have to buy a big present.
+You don’t have to get a big present.
+You don’t have to bring a big present.
+You don’t have to buy something big.
+You don’t have to get something big.
+You don’t have to prepare something big.
+You don’t have to bring something big.
+You don’t have to buy something expensive.
+You don’t have to get something expensive.
+You don’t have to bring something expensive.
+You don’t have to prepare something expensive.
+You don’t have to buy a big present for her.
+You don’t have to get a big present for her.
+You don’t have to bring a big present for her.
+You don’t have to buy something big for her.
+You don’t have to get something big for her.
+You don’t have to prepare something big for her.
+You don’t have to bring something big for her.
+You don’t have to buy something expensive for her.
+You don’t have to get something expensive for her.
+You don’t have to bring something expensive for her.
+You don’t have to prepare something expensive for her.
+You don’t have to buy a big present for him.
+You don’t have to get a big present for him.
+You don’t have to bring a big present for him.
+You don’t have to buy something big for him.
+You don’t have to get something big for him.
+You don’t have to prepare something big for him.
+You don’t have to bring something big for him.
+You don’t have to buy something expensive for him.
+You don’t have to get something expensive for him.
+You don’t have to bring something expensive for him.
+You don’t have to prepare something expensive for him.
+You don’t have to prepare a big one.
+You don’t have to buy a big one.
+You don’t have to get a big one.
+You don’t have to bring a big one.
+You don’t have to buy a big one for her.
+You don’t have to get a big one for her.
+You don’t have to bring a big one for her.
+You don’t have to buy a big one for him.
+You don’t have to get a big one for him.
+You don’t have to bring a big one for him.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+🟡 User: You don’t have to give a present before the party.
+(파티 전에 선물을 줄 필요는 없다) 유사 답변
+
+You don’t have to give it before the party.
+You don’t have to give it to her before the party.
+You don’t have to give it to him before the party.
+You don’t have to give a present to her before the party.
+You don’t have to give a present to him before the party.
+You don’t have to give a present early.
+You don’t have to give a present to her early.
+You don’t have to give a present to him early.
+You don’t have to give it early.
+You don’t have to give it to her early.
+You don’t have to give it to him early.
+
+
+
+
+🟡 User: You don’t have to give a present at the party if it’s not ready.
+(선물 준비 안 됐으면 파티에서 줄 필요 없다) 유사 답변
+
+You don’t have to give a present at the party if it’s not prepared.
+You don’t have to give a present during the party if it’s not ready.
+You don’t have to give a present during the party if it’s not prepared.
+You don’t have to give a present to her at the party if it’s not ready.
+You don’t have to give a present to her at the party if it’s not prepared.
+You don’t have to give a present to her during the party if it’s not ready.
+You don’t have to give a present to her during the party if it’s not prepared.
+You don’t have to give a present to him at the party if it’s not ready.
+You don’t have to give a present to him at the party if it’s not prepared.
+You don’t have to give a present to him during the party if it’s not ready.
+You don’t have to give a present to him during the party if it’s not prepared.
+You don’t have to give a present at the party.
+You don’t have to give a present during the party.
+You don’t have to give a present to her at the party.
+You don’t have to give a present to her during the party.
+You don’t have to give a present to him at the party.
+You don’t have to give a present to him during the party.
+세 번째 턴 유사 답변
+ans3-1
+
+
+
+
+🟡 User: A card would be nice too.
+(카드도 있으면 좋음) 유사 답변
+
+A card would be good too.
+A card would be great too.
+It would be nice to have a card too.
+It would be good to have a card too.
+It would be great to have a card too.
+A card would also be nice.
+A card would also be good.
+A card would also be great.
+A card is also a nice idea.
+A card is also a good idea.
+A card is also a great idea.

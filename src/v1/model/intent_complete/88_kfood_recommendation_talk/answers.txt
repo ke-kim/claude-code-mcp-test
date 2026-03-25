@@ -1,0 +1,227 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+
+
+
+
+
+
+
+🟡 User: How about Samgyeopsal﻿? (삼겹살은 어때? 라는 의미의 유사표현)
+
+What about Samgyeopsal﻿?
+Would you like to try Samgyeopsal﻿?
+What about having Samgyeopsal﻿?
+What about trying Samgyeopsal﻿?
+How about having Samgyeopsal﻿?
+How about trying Samgyeopsal﻿?
+How would you like some Samgyeopsal﻿?
+
+
+
+
+
+
+
+🟡 User: How about Samgyetang﻿? (삼계탕은 어때? 라는 의미의 유사표현)
+
+What about Samgyetang﻿?
+Would you like to try Samgyetang﻿?
+What about having Samgyetang﻿?
+What about trying Samgyetang﻿?
+How about having Samgyetang﻿?
+How about trying Samgyetang﻿?
+How would you like some Samgyetang﻿?
+
+
+
+
+
+
+
+🟡 User: How about Tteokbokki﻿? (떡볶이는 어때? 라는 의미의 유사표현)
+
+What about Tteokbokki﻿?
+Would you like to try Tteokbokki﻿?
+What about having Tteokbokki﻿?
+What about trying Tteokbokki﻿?
+How about having Tteokbokki﻿?
+How about trying Tteokbokki﻿?
+How would you like some Tteokbokki﻿?
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+
+
+
+🟡 User: It’s Korean-style grilled pork belly.
+(그건 한국 스타일의 돼지고기구이야. 라는 의미의 유사표현)
+
+It is Korean grilled pork.
+It is Korean-style grilled pork.
+It is Korean grilled pork belly.
+It is Korean pork barbecue.
+It is Korean pork belly.
+It is a Korean pork dish.
+It is a Korean dish of pork belly.
+
+
+
+
+
+
+
+🟡 User: It’s a traditional Korean chicken soup.
+(그건 한국 전통 닭 수프야. 라는 의미의 유사표현)
+
+It is a Korean chicken soup.
+It is a Korean soup with chicken.
+It is Korean-style chicken soup.
+It is chicken soup in Korean style.
+
+
+
+
+
+
+
+🟡 User:  It’s a spicy Korean dish made with rice cakes.
+(떡으로 만든 매운 한국 음식이야. 라는 의미의 유사표현)
+
+It is a Korean spicy rice cake dish.
+It’s a spicy Korean dish with rice cakes.
+It is a Korean dish with rice cakes
+It is Korean-style spicy rice cakes.
+It is a spicy Korean dish made of rice cakes.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+🟡  User: Yes, it tastes amazing. It’s the most popular Korean dishes among foreigners.
+(그럼, 엄청 맛있지. 외국인들 사이에서 가장 인기있는 한국 음식이야. 라는 의미의 유사 표현)
+
+Yes, it tastes amazing. It’s the most popular Korean dishes.
+Yes, it tastes amazing. It’s the most famous Korean dishes among foreigners.
+Yes, it tastes amazing. It’s the most loved Korean dishes among foreigners.
+Yes, it tastes good. It’s the most popular Korean dishes among foreigners.
+Yes, it tastes good. It’s the most famous Korean dishes among foreigners.
+Yes, it tastes good. It’s the most loved Korean dishes among foreigners.
+It tastes amazing. It’s the most popular Korean dishes among foreigners.
+It tastes amazing. It’s the most famous Korean dishes among foreigners.
+It tastes amazing. It’s the most loved Korean dishes among foreigners.
+Yes, it tastes amazing. It’s the most popular Korean food among foreigners.
+Yes, it tastes amazing. It’s the most famous Korean food among foreigners.
+Yes, it tastes amazing. It’s the most loved Korean food among foreigners.
+🟡  User: Yes, it tastes amazing. It’s the most popular Korean dishes among foreigners.
+(그럼, 엄청 맛있지. 외국인들 사이에서 가장 인기있는 한국 음식이야. 라는 의미의 유사 표현)
+
+Yes, it tastes amazing. It’s the most popular Korean dishes.
+Yes, it tastes amazing. It’s the most famous Korean dishes among foreigners.
+Yes, it tastes amazing. It’s the most loved Korean dishes among foreigners.
+Yes, it tastes good. It’s the most popular Korean dishes among foreigners.
+Yes, it tastes good. It’s the most famous Korean dishes among foreigners.
+Yes, it tastes good. It’s the most loved Korean dishes among foreigners.
+It tastes amazing. It’s the most popular Korean dishes among foreigners.
+It tastes amazing. It’s the most famous Korean dishes among foreigners.
+It tastes amazing. It’s the most loved Korean dishes among foreigners.
+Yes, it tastes amazing. It’s the most popular Korean food among foreigners.
+Yes, it tastes amazing. It’s the most famous Korean food among foreigners.
+Yes, it tastes amazing. It’s the most loved Korean food among foreigners.
+🟡  User: Yes, it tastes amazing. It’s the most popular Korean dishes among foreigners.
+(그럼, 엄청 맛있지. 외국인들 사이에서 가장 인기있는 한국 음식이야. 라는 의미의 유사 표현)
+
+Yes, it tastes amazing. It’s the most popular Korean dishes.
+Yes, it tastes amazing. It’s the most famous Korean dishes among foreigners.
+Yes, it tastes amazing. It’s the most loved Korean dishes among foreigners.
+Yes, it tastes good. It’s the most popular Korean dishes among foreigners.
+Yes, it tastes good. It’s the most famous Korean dishes among foreigners.
+Yes, it tastes good. It’s the most loved Korean dishes among foreigners.
+It tastes amazing. It’s the most popular Korean dishes among foreigners.
+It tastes amazing. It’s the most famous Korean dishes among foreigners.
+It tastes amazing. It’s the most loved Korean dishes among foreigners.
+Yes, it tastes amazing. It’s the most popular Korean food among foreigners.
+Yes, it tastes amazing. It’s the most famous Korean food among foreigners.
+Yes, it tastes amazing. It’s the most loved Korean food among foreigners.
+네 번째 턴 유사 답변
+ans4-1
+ans4-2
+ans4-3
+
+
+
+
+
+
+
+🟡 User: I know one place. It was the best Samgyeopsal﻿ I’ve ever had.  (한 곳을 알고 있어요. 제가 먹어 본 것 중에 최고의 삼겹살이었어요. 라는 의미의 유사표현)
+
+I know one place. It served the best Samgyeopsal that I've ever had.
+I know one place. It had the best Samgyeopsal that I've ever had.
+I know one place. They served the best Samgyeopsal that I've ever had.
+I know a good place. It was the best Samgyeopsal﻿ I’ve ever had.
+I know a good place. It served the best Samgyeopsal that I've ever had.
+I know a good place. It had the best Samgyeopsal that I've ever had.
+I know a good place. They served the best Samgyeopsal that I've ever had.
+I know one place. It was the best Samgyeopsal﻿ I’ve ever eaten.
+I know one place. It served the best Samgyeopsal that I've ever eaten.
+I know one place. It had the best Samgyeopsal that I've ever eaten.
+I know one place. They served the best Samgyeopsal that I've ever eaten.
+I know a good place. It was the best Samgyeopsal﻿ I’ve ever eaten.
+I know a good place. It served the best Samgyeopsal that I've ever eaten.
+I know a good place. It had the best Samgyeopsal that I've ever eaten.
+I know a good place. They served the best Samgyeopsal that I've ever eaten.
+
+
+
+
+
+
+
+🟡 User: I know one place. It was the best Samgyetang﻿ I’ve ever had.  (한 곳을 알고 있어요. 제가 먹어 본 것 중에 최고의 삼계탕이었어요. 라는 의미의 유사표현)
+
+I know one place. It served the best Samgyetang that I've ever had.
+I know one place. It had the best Samgyetang that I've ever had.
+I know one place. They served the best Samgyetang that I've ever had.
+I know a good place. It was the best Samgyetang﻿ I’ve ever had.
+I know a good place. It served the best Samgyetang that I've ever had.
+I know a good place. It had the best Samgyetang that I've ever had.
+I know a good place. They served the best Samgyetang that I've ever had.
+I know one place. It was the best Samgyetang﻿ I’ve ever eaten.
+I know one place. It served the best Samgyetang that I've ever eaten.
+I know one place. It had the best Samgyetang that I've ever eaten.
+I know one place. They served the best Samgyetang that I've ever eaten.
+I know a good place. It was the best Samgyetang﻿ I’ve ever eaten.
+I know a good place. It served the best Samgyetang that I've ever eaten.
+I know a good place. It had the best Samgyetang that I've ever eaten.
+I know a good place. They served the best Samgyetang that I've ever eaten.
+
+
+
+
+
+
+
+🟡 User: I know one place. It was the best Tteokbokki﻿ I’ve ever had.  (한 곳을 알고 있어요. 제가 먹어 본 것 중에 최고의 떡볶이었어요. 라는 의미의 유사표현)
+
+I know one place. It served the best Tteokbokki that I've ever had.
+I know one place. It had the best Tteokbokki that I've ever had.
+I know one place. They served the best Tteokbokki that I've ever had.
+I know a good place. It was the best Tteokbokki﻿ I’ve ever had.
+I know a good place. It served the best Tteokbokki that I've ever had.
+I know a good place. It had the best Tteokbokki that I've ever had.
+I know a good place. They served the best Tteokbokki that I've ever had.
+I know one place. It was the best Tteokbokki﻿ I’ve ever eaten.
+I know one place. It served the best Tteokbokki that I've ever eaten.
+I know one place. It had the best Tteokbokki that I've ever eaten.
+I know one place. They served the best Tteokbokki that I've ever eaten.
+I know a good place. It was the best Tteokbokki﻿ I’ve ever eaten.
+I know a good place. It served the best Tteokbokki that I've ever eaten.
+I know a good place. It had the best Tteokbokki that I've ever eaten.
+I know a good place. They served the best Tteokbokki that I've ever eaten.

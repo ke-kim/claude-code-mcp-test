@@ -1,0 +1,140 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+
+
+
+
+🟡 User:  I’m having coffee.
+(커피를 마시고 있다는 의미의 유사표현)
+
+I’m having some coffee.
+I’m having my coffee.
+I’m drinking coffee.
+I’m drinking some coffee.
+I’m drinking my coffee.
+I’m enjoying coffee.
+I’m enjoying my coffee.
+I’m enjoying some coffee.
+
+
+
+
+🟡 User: I’m having a vanilla latte.
+(바닐라 라떼 마시고 있다는 의미의 유사표현)
+
+I’m having some vanilla latte.
+I’m having my vanilla latte.
+I’m drinking vanilla latte.
+I’m drinking some vanilla latte.
+I’m drinking my vanilla latte.
+I’m enjoying vanilla latte.
+I’m enjoying my vanilla latte.
+I’m enjoying some vanilla latte.
+
+
+
+
+🟡 User: I’m having a lemonade.
+(레몬에이드 마시고 있다는 의미의 유사표현)
+
+I’m having some lemonade.
+I’m having my lemonade.
+I’m drinking lemonade.
+I’m drinking some lemonade.
+I’m drinking my lemonade.
+I’m enjoying lemonade.
+I’m enjoying my lemonade.
+I’m enjoying some lemonade.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+🟡 User:  That’s right. I don’t usually drink coffee because of caffeine.
+(맞아. 카페인 때문에 나는 보통 커피를 안 마셔 라는 의미의 유사표현)
+
+That’s right. Usually I don’t drink coffee because of caffeine.
+That’s right. I usually don’t drink coffee because of caffeine.
+That’s right. I don’t usually drink coffee.
+That’s right. Usually I don’t drink coffee.
+That’s right. I usually don’t drink coffee.
+I don’t usually drink coffee because of caffeine.
+Usually I don’t drink coffee because of caffeine.
+I usually don’t drink coffee because of caffeine.
+I don’t usually drink coffee.
+Usually I don’t drink coffee.
+I usually don’t drink coffee.
+
+
+
+
+🟡 User:  That’s right. I don’t usually drink sweet drinks.
+(맞아. 나는 보통 때는 단 음료를 마시지 않아 라는 의미의 유사표현)
+
+That’s right. Usually I don’t drink sweet drinks.
+That’s right. I usually don’t drink sweet drinks.
+I don’t usually drink sweet drinks.
+Usually I don’t drink sweet drinks.
+I usually don’t drink sweet drinks.
+
+
+
+
+🟡 User:   That’s right. I don’t usually drink soda.
+(맞아. 나는 보통 때는 탄산음료 안 마셔 라는 의미의 유사표현)
+
+That’s right. Usually I don’t drink soda.
+That’s right. I usually don’t drink soda.
+I don’t usually drink soda.
+Usually I don’t drink soda.
+I usually don’t drink soda.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+🟡 User: I have lots of work tonight, so I need coffee to stay awake.
+(오늘밤 해야 할 일이 너무 많아서 깨어 있기 위해 커피가 필요해 라는 의미의 유사표현)
+
+I have lots of work tonight.
+I have lots of work tonight, so I need coffee to keep awake.
+I have a lot of work tonight, so I need coffee to stay awake.
+I have a lot of work tonight, so I need coffee to keep awake.
+I need coffee because I have lots of work tonight.
+I need coffee because I have a lot of work tonight.
+
+
+
+
+🟡 User:  I worked really hard today, so I want something sweet.
+(오늘 너무 열심히 일해서 지금 단 거를 먹고 싶어 라는 의미의 유사표현)
+
+I worked really hard today.
+I worked really hard today, so I’m craving something sweet.
+I worked really hard today, so I want some sweets.
+I worked so hard today, so I’m craving something sweet.
+I worked so hard today, so I want some sweets.
+I worked so hard today, so I want something sweet.
+I worked hard today, so I’m craving something sweet.
+I worked hard today, so I want some sweets.
+I worked hard today, so I want something sweet.
+
+
+
+
+🟡 User:  I ate something greasy.
+(느끼한 것을 먹었다라는 의미의 유사표현)
+
+I ate greasy food.
+I had greasy food.
+I had something greasy.
+I ate a greasy meal.
+I had a greasy meal.

@@ -1,0 +1,357 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "많은 사람이 음악 듣는 것을 좋아해요. 그만큼 저마다의 음악 취향이 있는데요. 어떤 장르의 음악을 좋아하는지 그리고 왜 좋아하는지 대화를 나눠보세요.",
+            "title": "음식이 너무 맛있어서 제가 알레르기가 있는 것도 까먹었어요... ^^"
+        },
+        "0": {
+            "is_mission": false,
+            "question": "Do you like listening to music?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Yes, music gives me energy.\n네, 음악은 에너지를 줘요."
+        },
+        "1": {
+            "is_mission": false,
+            "question": "What kind of music do you like?",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. These days, I’m really into K-pop Demon Hunters.\n요즘 K-pop Demon Hunters에 빠져 있어요.\n\n2.  I often listen to ballads.\n저는 발라드를 자주 들어요.\n\n3. I’m really into classical music.\n클래식 음악에 푹 빠졌어요."
+        },
+        "2": {
+            "is_mission": true,
+            "question": "What do you like about their music?",
+            "mission": "미션 1\n특정 장르의 음악이 좋은 이유를 말해 보세요.\n• 필수 사용 문법\n  - so ~ that 주어 + 동사",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 그들의 노래는 너무 중독적이라 많이 들었어요.\n키워드: catchy / have listened"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "Why do you like ballads?",
+            "mission": "미션 1\n특정 장르의 음악이 좋은 이유를 말해 보세요.\n• 필수 사용 문법\n  - so ~ that 주어 + 동사",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 멜로디가 너무 아름다워서 제 마음을 울려요.\n키워드: beautiful / they touch my heart"
+        },
+        "4": {
+            "is_mission": true,
+            "question": "What do you like about it?",
+            "mission": "미션 1\n특정 장르의 음악이 좋은 이유를 말해 보세요.\n• 필수 사용 문법\n  - so ~ that 주어 + 동사",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 멜로디가 너무 아름다워서 평온하게 해줘요.\n키워드: beautiful / they make me feel peaceful"
+        },
+        "5": {
+            "is_mission": true,
+            "question": "You must really love them.",
+            "mission": "미션 2\n특정 장르의 음악을 들으면 어떤 생각 혹은 행동을 하게 되는지 말해 보세요.\n\n2-1\n정말로 좋아해서 지루할 새가 없다고 말해 보세요.\n• 필수 사용 문법\n  - so ~ that 주어 + 동사\n\n2-2\n너무 감정이 풍부해서 발라드를 들으면 눈물이 난다고 말해 보세요.\n• 필수 사용 문법\n  - so ~ that 주어 + 동사\n\n2-3\n정말 듣기를 즐겨서 매일 듣는다고 말해 보세요.\n• 필수 사용 문법\n  - so ~ that 주어 + 동사",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 네, 너무 좋아해서 질린 적이 없어요.\n키워드: love them / never get bored"
+        },
+        "6": {
+            "is_mission": true,
+            "question": "You must be very emotional.",
+            "mission": "미션 2\n특정 장르의 음악을 들으면 어떤 생각 혹은 행동을 하게 되는지 말해 보세요.\n\n2-1\n정말로 좋아해서 지루할 새가 없다고 말해 보세요.\n• 필수 사용 문법\n  - so ~ that 주어 + 동사\n\n2-2\n너무 감정이 풍부해서 발라드를 들으면 눈물이 난다고 말해 보세요.\n• 필수 사용 문법\n  - so ~ that 주어 + 동사\n\n2-3\n정말 듣기를 즐겨서 매일 듣는다고 말해 보세요.\n• 필수 사용 문법\n  - so ~ that 주어 + 동사",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 네, 너무 감정적이라서 슬픈 발라드를 들으면 자주 울어요.\n키워드: emotional / often cry / at sad ballads"
+        },
+        "7": {
+            "is_mission": true,
+            "question": "You must really love it.",
+            "mission": "미션 2\n특정 장르의 음악을 들으면 어떤 생각 혹은 행동을 하게 되는지 말해 보세요.\n\n2-1\n정말로 좋아해서 지루할 새가 없다고 말해 보세요.\n• 필수 사용 문법\n  - so ~ that 주어 + 동사\n\n2-2\n너무 감정이 풍부해서 발라드를 들으면 눈물이 난다고 말해 보세요.\n• 필수 사용 문법\n  - so ~ that 주어 + 동사\n\n2-3\n정말 듣기를 즐겨서 매일 듣는다고 말해 보세요.\n• 필수 사용 문법\n  - so ~ that 주어 + 동사",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 네, 너무 좋아해서 매일 들어요.\n키워드: enjoy / listen to / every day"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Do you like listening to music?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Do you like listening to music?",
+            "question_index": "0",
+            "next_question": {
+                "1": "What kind of music do you like?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, music gives me energy.",
+                "Yes, music gives me a lot of energy.",
+                "Yes, music makes me feel energetic.",
+                "Yes, music gives me power.",
+                "Yes, music makes me feel alive.",
+                "Yes, music gets me excited.",
+                "Yes, music cheers me up."
+            ]
+        },
+        "1": {
+            "question": "What kind of music do you like?",
+            "question_index": "1",
+            "next_question": {
+                "2": "What do you like about their music?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "These days, I’m really into K-pop Demon Hunters.",
+                "These days, I’m into K-pop Demon Hunters.",
+                "These days, I’m really into K-pop Demon Hunters.",
+                "These days, I listen to K-pop Demon Hunters a lot.",
+                "These days, I always listen to K-pop Demon Hunters.",
+                "I’m really into K-pop Demon Hunters.",
+                "I’m into K-pop Demon Hunters.",
+                "I’m really into K-pop Demon Hunters.",
+                "I listen to K-pop Demon Hunters a lot.",
+                "I always listen to K-pop Demon Hunters.",
+                "I’m really into K-pop Demon Hunters these days.",
+                "I’m into K-pop Demon Hunters these days.",
+                "I’m really into K-pop Demon Hunters these days.",
+                "I listen to K-pop Demon Hunters a lot these days.",
+                "I always listen to K-pop Demon Hunters these days."
+            ]
+        },
+        "2": {
+            "question": "What kind of music do you like?",
+            "question_index": "1",
+            "next_question": {
+                "3": "Why do you like ballads?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I often listen to ballads.",
+                "I listen to ballads often.",
+                "I listen to ballads a lot.",
+                "I like listening to ballads.",
+                "I enjoy ballads.",
+                "I often enjoy ballads.",
+                "I enjoy ballads often.",
+                "I listen to ballad songs often.",
+                "I often listen to ballad songs.",
+                "I love listening to ballads.",
+                "I enjoy listening to ballads."
+            ]
+        },
+        "3": {
+            "question": "What kind of music do you like?",
+            "question_index": "1",
+            "next_question": {
+                "4": "What do you like about it?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m really into classical music.",
+                "I’m into classical music.",
+                "I love classical music.",
+                "I really like classical music.",
+                "I enjoy classical music a lot.",
+                "I’m a big fan of classical music.",
+                "I’m interested in classical music.",
+                "I like listening to classical music.",
+                "I really enjoy classical music.",
+                "Recently, I’m really into classical music."
+            ]
+        },
+        "4": {
+            "question": "What do you like about their music?",
+            "question_index": "2",
+            "next_question": {
+                "5": "You must really love them."
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Their songs are so catchy that I’ve listened to them a lot.",
+                "Their songs are so catchy that I keep listening.",
+                "Their songs are so catchy that I can't stop listening.",
+                "Their songs are so catchy that I repeat them all day.",
+                "Their songs are so catchy that I listen them every day.",
+                "Their songs are so catchy that I listen them many times.",
+                "Their songs are so catchy that I play them many times.",
+                "Their songs are so catchy that I keep playing them.",
+                "They are so catchy that I’ve listened to them a lot.",
+                "They are so catchy that I keep listening.",
+                "They are so catchy that I can't stop listening.",
+                "They are so catchy that I repeat them all day.",
+                "They are so catchy that I listen them every day.",
+                "They are so catchy that I listen them many times.",
+                "They are so catchy that I play them many times.",
+                "They are so catchy that I keep playing them."
+            ]
+        },
+        "5": {
+            "question": "Why do you like ballads?",
+            "question_index": "3",
+            "next_question": {
+                "6": "You must be very emotional."
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "The melodies are so beautiful that they touch me.",
+                "The melodies are so beautiful that they move me.",
+                "The melodies are so beautiful that they make me emotional.",
+                "The melodies are so beautiful that I feel moved.",
+                "The melodies are so beautiful that I get emotional.",
+                "It is so beautiful that it touches me.",
+                "It is so beautiful that it moves me.",
+                "It is so beautiful that it makes me emotional.",
+                "It is so beautiful that I feel moved.",
+                "It is so beautiful that I get emotional.",
+                "The melodies are so soft that they touch me.",
+                "The melodies are so soft that they move me.",
+                "The melodies are so soft that they make me emotional.",
+                "The melodies are so soft that I feel moved.",
+                "The melodies are so soft that I get emotional.",
+                "It is so soft that it touches me.",
+                "It is so soft that it moves me.",
+                "It is so soft that it makes me emotional.",
+                "It is so soft that I feel moved.",
+                "It is so soft that I get emotional."
+            ]
+        },
+        "6": {
+            "question": "What do you like about it?",
+            "question_index": "4",
+            "next_question": {
+                "7": "You must really love it."
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-3"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "The melodies are so beautiful that they make me feel peaceful.",
+                "The melodies are so beautiful that I feel peaceful.",
+                "The melodies are so beautiful that they calm me down.",
+                "The melodies are so beautiful that they make me relax.",
+                "The melodies are so beautiful that they help me feel calm.",
+                "The melodies are so beautiful that they help me stay calm.",
+                "It is so beautiful that it makes me feel peaceful.",
+                "It is so beautiful that I feel peaceful.",
+                "It is so beautiful that it calms me down.",
+                "It is so beautiful that it makes me relax.",
+                "It is so beautiful that it helps me feel calm.",
+                "It is so beautiful that it helps me stay calm.",
+                "The melodies are so relaxing that they make me feel peaceful.",
+                "The melodies are so relaxing that I feel peaceful.",
+                "The melodies are so relaxing that they calm me down.",
+                "The melodies are so relaxing that they make me relax.",
+                "The melodies are so relaxing that they help me feel calm.",
+                "The melodies are so relaxing that they help me stay calm.",
+                "It is so relaxing that it makes me feel peaceful.",
+                "It is so relaxing that I feel peaceful.",
+                "It is so relaxing that it calms me down.",
+                "It is so relaxing that it makes me relax.",
+                "It is so relaxing that it helps me feel calm.",
+                "It is so relaxing that it helps me stay calm."
+            ]
+        },
+        "7": {
+            "question": "You must really love them.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, I love them so much that I never get bored.",
+                "I love them so much that I never get bored.",
+                "Yes, I love them so much that I never get tired.",
+                "Yes, I love them so much that I never lose interest.",
+                "Yes, I like them so much that I never get bored.",
+                "Yes, I like them so much that I never get tired.",
+                "Yes, I like them so much that I never lose interest.",
+                "Yes, I love their songs so much that I never get bored.",
+                "Yes, I love their songs so much that I never get tired.",
+                "Yes, I love their songs so much that I never lose interest."
+            ]
+        },
+        "8": {
+            "question": "You must be very emotional.",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, I love them so much that I never get bored.",
+                "I love them so much that I never get bored.",
+                "Yes, I love them so much that I never get tired.",
+                "Yes, I love them so much that I never lose interest.",
+                "Yes, I like them so much that I never get bored.",
+                "Yes, I like them so much that I never get tired.",
+                "Yes, I like them so much that I never lose interest.",
+                "Yes, I love their songs so much that I never get bored.",
+                "Yes, I love their songs so much that I never get tired.",
+                "Yes, I love their songs so much that I never lose interest."
+            ]
+        },
+        "9": {
+            "question": "You must really love it.",
+            "question_index": "7",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-3"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, I enjoy it so much that I listen to it every day.",
+                "Yes, I enjoy it so much that I play it every day.",
+                "Yes, I enjoy it so much that I listen to classical music every day.",
+                "Yes, I enjoy it so much that I play classical music every day.",
+                "Yes, I like it so much that I listen to it every day.",
+                "Yes, I like it so much that I play it every day.",
+                "Yes, I like it so much that I listen to classical music every day.",
+                "Yes, I like it so much that I play classical music every day.",
+                "Yes, I love it so much that I listen to it every day.",
+                "Yes, I love it so much that I play it every day.",
+                "Yes, I love it so much that I listen to classical music every day.",
+                "Yes, I love it so much that I play classical music every day."
+            ]
+        }
+    }
+}

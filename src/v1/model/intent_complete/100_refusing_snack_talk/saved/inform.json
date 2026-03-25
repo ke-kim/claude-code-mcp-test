@@ -1,0 +1,259 @@
+{
+    "question_info": {
+        "0": {
+            "is_mission": false,
+            "question": "Ah, I feel like eating something now.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Seriously? It’s pretty late.\n정말로? 꽤 늦었는데."
+        },
+        "1": {
+            "is_mission": true,
+            "question": "I'm craving a can of beer. Want some?",
+            "mission": "미션 1\n정말 마시고 싶지만, 그럴 수 없다는 말을 이유와 함께 전해 보세요.\n• 필수 사용 문법\n  - 강조의 do + 동사원형",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. 나도 먹고 싶긴 하지 but I’m avoiding late-night food.\n키워드: want to / have some\n\n2. 나도 먹고 싶긴 하지 but I’m taking medicine these days.\n키워드: want to / have some"
+        },
+        "2": {
+            "is_mission": false,
+            "question": "Oh, come on. Just a little won't ruin your diet.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I know, but I’ve worked hard to lose a few kilos.\n알아, 하지만 몇 킬로 줄이려고 나 엄청 노력했어."
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Oh no, that means no alcohol?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Exactly. Even a sip could cause problems.\n맞아. 한 모금만 마셔도 문제가 생길 수 있어.",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Exactly. Even a sip could cause problems.",
+                "Even a sip could cause problems.",
+                "Exactly. Just one sip could lead to trouble.",
+                "Exactly. Even a small sip might cause problems.",
+                "Exactly. Just one drink could cause problems.",
+                "Exactly. One sip might cause problems.",
+                "Exactly. One small sip might cause problems."
+            ]
+        },
+        "4": {
+            "is_mission": true,
+            "question": "Okay then. Just don't complain when you see me drinking.",
+            "mission": "미션 2\n계속 설득하는 친구에게 정말 마시고 싶지만, 이번엔 안 되겠다고 말해 보세요.\n• 필수 사용 문법\n  - 강조의 do + 동사원형",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. 나도 너랑 같이 마시고 싶기는 하지 but I’ll pass this time.\n키워드: want to / drink with"
+        },
+        "5": {
+            "is_mission": true,
+            "question": "That's rough. You must miss drinking it.",
+            "mission": "미션 2\n계속 설득하는 친구에게 정말 마시고 싶지만, 이번엔 안 되겠다고 말해 보세요.\n• 필수 사용 문법\n  - 강조의 do + 동사원형",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. 나도 너랑 같이 마시고 싶기는 하지 but I’ll pass this time.\n키워드: want to / drink with"
+        },
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "친구가 밤늦게 맥주를 마시자고 하네요. 하지만 지금은 마실 수 없는 상황이에요. 친구가 기분 나쁘지 않게 거절하는 대화를 나눠 보세요.",
+            "title": "‘do 강조’가 쓰인 문장은 도대체 어떤 뉘앙스일까?"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "0": {
+            "question": "Ah, I feel like eating something now.",
+            "question_index": "0",
+            "next_question": {
+                "1": "I'm craving a can of beer. Want some?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Seriously? It’s pretty late.",
+                "It’s pretty late.",
+                "Seriously? It’s too late.",
+                "Seriously? It’s a bit late.",
+                "Seriously? It’s quite late.",
+                "Seriously? It’s already late.",
+                "Seriously? It’s very late.",
+                "Seriously? It’s really late.",
+                "Are you serious? It’s pretty late.﻿",
+                "Are you serious? It’s too late.",
+                "Are you serious? It’s a bit late.",
+                "Are you serious? It’s quite late.",
+                "Are you serious? It’s already late.",
+                "Are you serious? It’s very late.",
+                "Are you serious? It’s really late."
+            ]
+        },
+        "1": {
+            "question": "I'm craving a can of beer. Want some?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Oh, come on. Just a little won't ruin your diet."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I do want to have some, but I’m avoiding late-night food.",
+                "I do want to have some, but I’m trying to avoid late-night food.",
+                "I do want to have some, but I’m not eating late-night food.",
+                "I do want to have some, but I’m not eating snacks at night.",
+                "I do want to have some, but I’m trying not to eat at night.",
+                "I do want to have some, but I’m avoiding snacks at night.",
+                "I do want to, but I’m avoiding late-night food.",
+                "I do want to, but I’m trying to avoid late-night food.",
+                "I do want to, but I’m not eating late-night food.",
+                "I do want to, but I’m not eating snacks at night.",
+                "I do want to, but I’m trying not to eat at night.",
+                "I do want to, but I’m avoiding snacks at night.",
+                "I do want to have some beer, but I’m avoiding late-night food.",
+                "I do want to have some beer, but I’m trying to avoid late-night food.",
+                "I do want to have some beer, but I’m not eating late-night food.",
+                "I do want to have some beer, but I’m not eating snacks at night.",
+                "I do want to have some beer, but I’m trying not to eat at night.",
+                "I do want to have some beer, but I’m avoiding snacks at night."
+            ]
+        },
+        "2": {
+            "question": "I'm craving a can of beer. Want some?",
+            "question_index": "1",
+            "next_question": {
+                "3": "Oh no, that means no alcohol?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I do want to have some, but I’m taking medicine these days.",
+                "I do want to have some, but I’m on medicine these days.",
+                "I do want to have some, but I’m taking some medicine these days.",
+                "I do want to have some, but I’m on some medicine now.",
+                "I do want to have some, but I’m taking pills these days.",
+                "I do want to have some, but I’m on pills these days.",
+                "I do want to have some, but I’m taking some pills now.",
+                "I do want to, but I’m taking medicine these days.",
+                "I do want to, but I’m on medicine these days.",
+                "I do want to, but I’m taking some medicine these days.",
+                "I do want to, but I’m on some medicine now.",
+                "I do want to, but I’m taking pills these days.",
+                "I do want to, but I’m on pills these days.",
+                "I do want to, but I’m taking some pills now.",
+                "I do want to have some beer, but I’m taking medicine these days.",
+                "I do want to have some beer, but I’m on medicine these days.",
+                "I do want to have some beer, but I’m taking some medicine these days.",
+                "I do want to have some beer, but I’m on some medicine now.",
+                "I do want to have some beer, but I’m taking pills these days.",
+                "I do want to have some beer, but I’m on pills these days.",
+                "I do want to have some beer, but I’m taking some pills now."
+            ]
+        },
+        "3": {
+            "question": "Oh, come on. Just a little won't ruin your diet.",
+            "question_index": "2",
+            "next_question": {
+                "4": "Okay then. Just don't complain when you see me drinking."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I know, but I’ve worked hard to lose a few kilos.",
+                "I know, but I’m trying hard to lose a few kilos.",
+                "I know, but I’m working hard to lose a few kilos.",
+                "I know, but I’ve been trying to lose a few kilos.",
+                "I know, but I’ve worked hard to lose weight.",
+                "I know, but I’m trying hard to lose weight.",
+                "I know, but I’m working hard to lose weight.",
+                "I know, but I’ve been trying to lose weight.",
+                "I know, but I’ve worked hard to lose a few kilograms.",
+                "I know, but I’m trying hard to lose a few kilograms.",
+                "I know, but I’m working hard to lose a few kilograms.",
+                "I know, but I’ve been trying to lose a few kilograms."
+            ]
+        },
+        "4": {
+            "question": "Oh no, that means no alcohol?",
+            "question_index": "3",
+            "next_question": {
+                "5": "That's rough. You must miss drinking it."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Exactly. Even a sip could cause problems.",
+                "Even a sip could cause problems.",
+                "Exactly. Just one sip could lead to trouble.",
+                "Exactly. Even a small sip might cause problems.",
+                "Exactly. Just one drink could cause problems.",
+                "Exactly. One sip might cause problems.",
+                "Exactly. One small sip might cause problems."
+            ]
+        },
+        "5": {
+            "question": "Okay then. Just don't complain when you see me drinking.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I do want to drink with you, but I’ll pass this time.",
+                "I do want to drink with you, but I’ll skip this time.",
+                "I do want to drink with you, but I’ll pass now.",
+                "I do want to drink with you, but I’m going to skip it this time.",
+                "I do want to drink, but I’ll pass this time.",
+                "I do want to drink, but I’ll skip this time.",
+                "I do want to drink, but I’ll pass now.",
+                "I do want to drink, but I’m going to skip it this time.",
+                "I do want to, but I’ll pass this time.",
+                "I do want to, but I’ll skip this time.",
+                "I do want to, but I’ll pass now.",
+                "I do want to, but I’m going to skip it this time."
+            ]
+        },
+        "6": {
+            "question": "That's rough. You must miss drinking it.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I do want to drink with you, but I’ll pass this time.",
+                "I do want to drink with you, but I’ll skip this time.",
+                "I do want to drink with you, but I’ll pass now.",
+                "I do want to drink with you, but I’m going to skip it this time.",
+                "I do want to drink, but I’ll pass this time.",
+                "I do want to drink, but I’ll skip this time.",
+                "I do want to drink, but I’ll pass now.",
+                "I do want to drink, but I’m going to skip it this time.",
+                "I do want to, but I’ll pass this time.",
+                "I do want to, but I’ll skip this time.",
+                "I do want to, but I’ll pass now.",
+                "I do want to, but I’m going to skip it this time."
+            ]
+        },
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Ah, I feel like eating something now."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        }
+    }
+}

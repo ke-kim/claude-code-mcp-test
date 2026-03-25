@@ -1,0 +1,96 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ 
+
+
+
+
+
+
+🟡 User:  Isn’t it supposed to come with French fries?
+(이거 감자튀김이랑 같이 나오는 거 아니에요?) 유사 답변
+
+Isn’t this supposed to come with French fries?
+Isn’t this meal supposed to come with French fries?
+Isn’t this dish supposed to come with French fries?
+Isn’t it supposed to include French fries?
+Isn’t this supposed to include French fries?
+Isn’t this meal supposed to include French fries?
+Isn’t this dish supposed to include French fries?
+ 
+
+
+
+
+
+
+🟡 User: Isn’t it supposed to come with salad?
+(이거 샐러드랑 같이 나오는 거 아니에요?) 유사 답변
+
+Isn’t this supposed to come with salad?
+Isn’t this meal supposed to come with salad?
+Isn’t this dish supposed to come with salad?
+Isn’t it supposed to include salad?
+Isn’t this supposed to include salad?
+Isn’t this meal supposed to include salad?
+Isn’t this dish supposed to include salad?
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+
+
+
+🟡 User: Was it supposed to include mashed potatoes only?
+(이거 원래 매쉬드 포테이토만 포함되는 거였나요?) 유사 답변
+
+Was it supposed to come with mashed potatoes only?
+Was this supposed to include mashed potatoes only?
+Was this supposed to come with mashed potatoes only?
+Was this meal supposed to include mashed potatoes only?
+Was this meal supposed to come with mashed potatoes only?
+Was this dish supposed to include mashed potatoes only?
+Was this dish supposed to come with mashed potatoes only?
+
+
+
+
+
+
+
+🟡 User: Was it supposed to include onion soup only?
+(이거 원래 양파 수프만 포함되는 거였나요?) 유사 답변
+
+Was it supposed to come with onion soup only?
+Was this supposed to include onion soup only?
+Was this supposed to come with onion soup only?
+Was this meal supposed to include onion soup only?
+Was this meal supposed to come with onion soup only?
+Was this dish supposed to include onion soup only?
+Was this dish supposed to come with onion soup only?
+세 번째 턴 유사 답변
+ans3-1
+
+
+
+
+
+
+
+🟡 User: Oh, I understand.
+(아, 알겠습니다.) 유사 답변
+
+I understand.
+I see.
+I got it.
+Okay, I understand.
+Okay, I see.
+Okay, I got it.
+Oh, I got it.
+Thank you, I understand.
+Thank you, I see.
+Thank you. I got it.

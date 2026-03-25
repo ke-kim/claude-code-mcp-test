@@ -1,0 +1,188 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "여러 명과 카페에 방문한 상황이에요. 음료가 여러 잔이라 누가 무엇을 시켰는지 헷갈리고 있어요. 음료를 나눠 갖고 맛본 후, 음료에 대한 대화를 나눠 보세요.",
+            "title": "이거 그렇게 달진 않네."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Whose cafe latte is this?",
+            "mission": "미션 1\n상대방이 가리키는 음료는 자신의 것이 아님을 말해 보세요.\n• 필수 사용 문법\n  - be동사 + not",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 그거 제 거 아니에요.\n키워드: mine\n\n2. 카페라떼는 정말 제 취향 아니에요.\n키워드: really my thing"
+        },
+        "1": {
+            "is_mission": false,
+            "question": "Then, what did you order?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I ordered a {cafe drink except cafe latte}.\n나 {카페라떼를 제외한 음료} 주문했어."
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Oh, right. Here you go. How do you like it?",
+            "mission": "미션 2\n자신이 주문한 음료가 \"그렇게 ~하지 않다\"고 답변해 보세요.\n• 필수 사용 문법\n  - be동사 + not + that(그렇게)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 이거 그렇게 {맛 표현}하지는 않네요.\n키워드: sweet, bitter 등 음료의 맛 표현\n\n2. 이거 그렇게 싸지 않네요.\n키워드: cheap"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Oh, I'm curious about the taste, so I'll try it next time."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Oh, I see. That's kind of disappointing."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Whose cafe latte is this?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Whose cafe latte is this?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Then, what did you order?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That is not mine.",
+                "That is not my coffee.",
+                "That is not my drink.",
+                "That is not my latte.",
+                "That is not my beverage.",
+                "That is not my cafe latte.",
+                "This is not my coffee.",
+                "This is not my drink.",
+                "This is not my latte.",
+                "This is not my beverage.",
+                "This is not my cafe latte.",
+                "This is not mine."
+            ]
+        },
+        "1": {
+            "question": "Whose cafe latte is this?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Then, what did you order?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Cafe latte is not really my thing.",
+                "It is not really my thing.",
+                "It is not my thing.",
+                "Cafe latte is not my thing.",
+                "I’m not a fan.",
+                "It’s not my style.",
+                "Cafe latte is not my style.",
+                "It’s not really for me.",
+                "Cafe latte is not really for me.",
+                "I’m not a fan of it.",
+                "I’m not a fan of cafe latte."
+            ]
+        },
+        "2": {
+            "question": "Then, what did you order?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Oh, right. Here you go. How do you like it?"
+            },
+            "essential_word": [
+                "[cafe drink]"
+            ],
+            "answers": [
+                "I ordered a [cafe drink].",
+                "My order was a [cafe drink].",
+                "I chose a [cafe drink].",
+                "I picked a [cafe drink].",
+                "I want a [cafe drink].",
+                "I bought a [cafe drink].",
+                "My choice was a [cafe drink].",
+                "I want to have a [cafe drink].",
+                "My drink is a [cafe drink]."
+            ]
+        },
+        "3": {
+            "question": "Oh, right. Here you go. How do you like it?",
+            "question_index": "2",
+            "next_question": {
+                "3": "Oh, I'm curious about the taste, so I'll try it next time."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                "[flavor adjective]"
+            ],
+            "answers": [
+                "It is not that [flavor adjective].",
+                "My drink is not that [flavor adjective].",
+                "My coffee is not that [flavor adjective].",
+                "My beverage is not that [flavor adjective].",
+                "Mine is not that [flavor adjective].",
+                "This is not that [flavor adjective]."
+            ]
+        },
+        "4": {
+            "question": "Oh, right. Here you go. How do you like it?",
+            "question_index": "2",
+            "next_question": {
+                "4": "Oh, I see. That's kind of disappointing."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It is not that cheap.",
+                "My drink is not that cheap.",
+                "My coffee is not that cheap.",
+                "My beverage is not that cheap.",
+                "Mine is not that cheap.",
+                "This is not that cheap."
+            ]
+        },
+        "5": {
+            "question": "Oh, I'm curious about the taste, so I'll try it next time.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        },
+        "6": {
+            "question": "Oh, I see. That's kind of disappointing.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        }
+    }
+}

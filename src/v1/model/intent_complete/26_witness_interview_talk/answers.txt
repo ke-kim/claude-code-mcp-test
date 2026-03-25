@@ -1,0 +1,143 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+
+
+
+
+🟡 User:  I was reading a book when I heard screaming.
+(누군가의 비명 소리를 들었을 때 책을 읽고 있었다. 라는 의미의 유사표현)
+
+I was reading a book.
+I was reading a book last night.
+I was reading a book when I heard a scream.
+I was reading a book when I heard someone scream.
+I was reading a book when I heard screaming outside.
+I was reading a book at around 9 p.m. last night.
+
+
+
+
+🟡 User:  I was working at the office.
+(사무실에서 일하고 있었다는 의미의 유사표현)
+
+I was working.
+I was working at my office.
+I was working late at the office.
+I was working late at my office.
+I was doing some work at the office.
+I was doing some work at my office.
+
+
+
+
+🟡 User: I was cooking dinner when I heard screaming.
+(비명 소리를 들었을 때 요리하고 있었다는 의미의 유사표현)
+
+I was cooking dinner.
+I was cooking dinner when I heard a scream.
+I was cooking dinner when I heard someone scream.
+I was cooking dinner when I heard screaming outside.
+I was cooking when I heard screaming.
+I was cooking when I heard a scream.
+I was cooking when I heard someone scream.
+I was cooking when I heard screaming outside.
+I was cooking dinner in the kitchen when I heard screaming.
+I was cooking dinner in the kitchen when I heard a scream.
+I was cooking dinner in the kitchen when I heard someone scream.
+I was cooking dinner in the kitchen when I heard screaming outside.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+🟡 User:  I wasn't looking outside because I was so scared.
+(너무 무서워서 밖을 보지 않고 있었다는 의미의 유사표현)
+
+I wasn’t looking outside.
+I wasn’t looking outside the window because I was so scared.
+I wasn’t checking outside because I was so scared.
+I wasn’t looking outside then because I was so scared.
+I wasn't looking outside because I was scared.
+I wasn’t looking outside the window because I was scared.
+I wasn’t checking outside because I was scared.
+I wasn’t looking outside then because I was scared.
+
+
+
+
+🟡 User:  I was driving home around 10 p.m.
+ (10시쯤엔 집으로 운전하고 있었다는 의미의 유사표현)
+
+I was driving home.
+I was driving around 10 p.m.
+I was going home by car around 10 p.m.
+I was going home around 10 p.m.
+I was driving back home around 10 p.m.
+I was driving home from work around 10 p.m.
+I was going back home around 10 p.m.
+
+
+
+
+🟡 User:  I wasn’t looking out the window at that time.
+(그때는 창밖을 보고 있지 않았다는 의미의 유사표현)
+
+I wasn’t looking out the window.
+I wasn’t looking out at that time.
+I wasn’t checking outside at that time.
+I wasn’t checking outside the window at that time.
+I wasn’t looking out the window then.
+I wasn’t looking out then.
+I wasn’t checking outside then.
+I wasn’t checking outside the window then.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+🟡 User: No, it was quiet after that.
+(아니요. 그 뒤로는 조용했어요 라는 의미의 유사표현)
+
+It was quiet after that.
+No, it stayed quiet after that.
+No, it was very quiet after that.
+No, it became quiet after that.
+No, it was silent after that.
+No, it was really quiet after that.
+
+
+
+
+🟡 User:  No, everything seemed normal.
+(아니요. 모든 게 평소처럼 보였어요 라는 의미의 유사표현)
+
+Everything seemed normal.
+No, everything looked normal.
+No, everything was normal.
+No, everything seemed fine.
+No, everything looked fine.
+No, everything was fine.
+No, everything seemed okay.
+No, everything looked okay.
+No, everything was okay.
+
+
+
+
+🟡 User:  No, the door was locked.
+(아니요. 문이 잠겨있었어요 라는 의미의 유사표현)
+
+No, my door was locked.
+No, no one opened the door.
+No, the entrance was locked.
+No, the door stayed locked.
+No, the door was closed.
+No, the door stayed closed.

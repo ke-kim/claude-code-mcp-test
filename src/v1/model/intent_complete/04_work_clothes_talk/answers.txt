@@ -1,0 +1,159 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+ans1-4
+🟡 User: I usually wear casual clothes.
+(보통 편한 옷을 입는다는 의미의 유사 답변)
+
+I usually wear comfortable clothes.
+I usually wear jeans and a T-shirt.
+I usually wear casual shirts.
+I usually wear simple clothes.
+I usually wear a T-shirt and pants.
+I usually wear easy clothes.
+I usually wear light clothes.
+I usually wear casual outfits.
+🟡 User:  It depends on the day.
+(날마다 다르다는 의미의 유사 답변)
+
+It depends.
+It depends on the weather.
+It depends on my mood.
+It changes every day.
+It’s different every day.
+It depends on my schedule.
+It depends on what I’m doing.
+🟡 User:  I usually wear a suit and tie.
+(대부분 정장을 입는다는 의미의 유사 답변)
+
+I wear a suit and tie.
+I wear formal clothes.
+I usually wear formal clothes.
+I wear business clothes.
+I usually wear business clothes.
+I dress formally.
+I usually dress formally.
+I wear formal suits.
+I usually wear formal suits.
+🟡 User:  I usually wear my company uniform.
+(회사 유니폼을 입는다는 의미의 유사 답변)
+
+I wear the company uniform.
+I wear my company uniform.
+I wear my work uniform.
+I always wear the company uniform.
+I always wear my company uniform.
+I always wear my work uniform.
+I usually wear the company uniform.
+I usually wear my work uniform.
+I have a uniform, so I wear it.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+ans2-4
+ans2-5
+🟡 User:  I sometimes wear them, but usually don’t.
+(가끔은 그렇지만, 보통은 안 입는다는 내용의 유사 답변)
+
+I sometimes do, but I don’t usually wear them.
+I sometimes do, but usually I don’t wear them.
+I sometimes wear them, but I don’t usually wear them.
+I sometimes wear them, but usually I don’t wear them.
+I sometimes do, but I don’t wear them often.
+I sometimes do, but I don’t often wear them.
+🟡 User: We have an easy dress code, so I usually don’t wear formal clothes.
+(복장 규정이 느슨해서 정장은 안 입는다는 의미의 유사 답변)
+
+I usually don’t wear formal clothes.
+I don’t wear formal clothes much.
+We have an casual dress code, so I don’t wear formal clothes much.
+Our company has a casual dress code, so I usually don’t wear formal clothes.
+Our company has a casual dress code, so I don’t wear formal clothes much.
+Our dress code is casual, so I usually don’t wear formal clothes.
+Our dress code is casual, so I don’t wear formal clothes much.
+🟡 User: Usually I don’t, but sometimes I wear jeans on Fridays.
+(보통 아니지만 금요일마다 가끔 청바지 입는다는 의미의 유사 표현)
+
+Usually I don’t wear jeans.
+Usually I don’t wear them.
+Usually I don’t, but I sometimes wear jeans.
+Usually I don’t, but I sometimes wear casual clothes like jeans on Fridays.
+Usually I don’t, but I sometimes wear them on Fridays.
+Usually I don’t, but sometimes I wear jeans.
+Usually I don’t, but sometimes I wear casual clothes like jeans on Fridays.
+Usually I don’t, but sometimes I wear them on Fridays.
+Usually I don’t wear jeans, but I sometimes wear them.
+Usually I don’t wear jeans, but I sometimes wear casual clothes like them on Fridays.
+Usually I don’t wear jeans, but I sometimes wear them on Fridays.
+Usually I don’t wear jeans, but sometimes I wear them.
+Usually I don’t wear jeans, but sometimes I wear casual clothes like them on Fridays.
+Usually I don’t wear jeans, but sometimes I wear them on Fridays.
+🟡 User: We don’t have a casual dress code, so I have to wear a suit.
+(편한 복장 규정이 없어서 정장을 입어야 한다는 의미의 유사 표현)
+
+We don’t have a casual dress code.
+Our company doesn’t have a casual dress code, so I have to wear a suit.
+We don’t have a casual dress code, so I have to wear formal clothes.
+Our company doesn’t have a casual dress code, so I have to wear formal clothes.
+We don’t have a casual dress code, so I must wear a suit.
+Our company doesn’t have a casual dress code, so I must wear a suit.
+🟡 User: No, I don’t have to worry about it.
+(어떤 옷을 입을지 걱정 안 해도 된다는 의미의 유사 표현)
+
+No, I don’t have to worry about clothes.
+No, I don’t have to worry about what to wear.
+No, I don’t need to worry about it.
+No, I don’t need to worry about clothes.
+No, I don’t need to worry about what to wear.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+ans3-4
+🟡 User: Thank you for saying that.
+(그리 말해줘서 고맙다는 의미의 유사 표현)
+
+Thanks for saying that.
+I appreciate that.
+Thank you so much.
+Thanks, I appreciate it.
+Thank you, I’m happy to hear that.
+🟡 User: Thanks, but work is tough.
+(고맙지만, 일이 힘들어. 라는 의미의 유사 표현)
+
+Work is tough.
+Thanks, but work is hard.
+Thanks, but work is really hard.
+Thanks, but work is not easy.
+Thanks, but work is difficult.
+Thanks, but work is very hard.
+Thanks, but work is too hard.
+Thanks, but work is stressful.
+Thanks, but work is really tough.
+🟡 User: I want to wear casual clothes on Fridays.
+(금요일마다 편한 옷 입고 싶다는 의미의 유사 표현)
+
+I want to dress casually on Fridays.
+I want to wear comfortable clothes on Fridays.
+I want to wear something casual on Fridays.
+I’d like to dress casually on Fridays.
+I’d like to wear comfortable clothes on Fridays.
+I’d like to wear something casual on Fridays.
+I want casual clothes on Fridays.
+🟡 User: I look good in suits, so it’s fine.
+(정장을 입으면 잘 어울리기 때문에 괜찮다는 의미의 유사 표현)
+
+It’s fine.
+I look nice in suits, so it’s fine.
+I look good in a suit, so it’s fine.
+I look good in a suit, so it’s fine.
+I look nice in suits, so I don’t mind.
+I look good in a suit, so I don’t mind.
+I look good in suits, so I don’t mind.
+I look good in a suit, so I don’t mind.
+I look nice in suits, so that’s okay.
+I look good in a suit, so that’s okay.
+I look good in suits, so that’s okay.
+I look good in a suit, so that’s okay.

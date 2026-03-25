@@ -1,0 +1,334 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "타지로 출장 간 직원에게 전화한 상황이에요. 지금 돌아갈 수 있는 상황인지 묻고, 회의와 관련한 질문을 해보세요.",
+            "title": "do, be동사 의문문 짬뽕 파티"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Good afternoon, this is Logan.",
+            "mission": "미션 1\n지금 전화할 수 있는지 물어 보세요.\n• 필수 사용 문법\n  - Are you ~?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 지금 바쁘세요?\n키워드: busy / now\n\n2. 지금 이야기할 시간 있으세요?\n키워드: free to talk / now"
+        },
+        "1": {
+            "is_mission": false,
+            "question": "No, why? What's going on?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. How was the meeting?\n회의는 어땠어요?"
+        },
+        "2": {
+            "is_mission": false,
+            "question": "Yes, why? What's going on?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. How was the meeting?\n회의는 어땠어요?"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "The meeting went well. We talked about the new project.",
+            "mission": "미션 2\n발표를 잘했는지, 다음 단계에 대한 논의가 있었는지, 또는 다른 문제는 없었는지 질문해 보세요. \n• 필수 사용 문법\n  - Did you ~?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 발표 잘 끝냈나요?\n키워드: finish / presentation\n\n2. 다음 단계에 대해 논의했나요?\n키워드: discuss / next steps\n\n3. 회의 중에 문제는 없었나요?\n키워드: any problems / during the meeting"
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Yes, it was okay. I explained everything clearly.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. That’s good to hear. Let’s talk later in person.\n다행이네요. 나중에 직접 만나서 이야기해요."
+        },
+        "5": {
+            "is_mission": false,
+            "question": "Yes, we discussed them and made a plan.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. That’s good to hear. Let’s talk later in person.\n다행이네요. 나중에 직접 만나서 이야기해요."
+        },
+        "6": {
+            "is_mission": false,
+            "question": "No, everything went fine.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. That’s good to hear. Let’s talk later in person.\n다행이네요. 나중에 직접 만나서 이야기해요."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Good afternoon, this is Logan."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Good afternoon, this is Logan.",
+            "question_index": "0",
+            "next_question": {
+                "1": "No, why? What's going on?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Are you busy now?",
+                "Are you doing something now?",
+                "Are you working now?",
+                "Are you busy with work now?",
+                "Are you busy with your work now?",
+                "Are you working on something important now?",
+                "Are you busy?"
+            ]
+        },
+        "1": {
+            "question": "Good afternoon, this is Logan.",
+            "question_index": "0",
+            "next_question": {
+                "2": "Yes, why? What's going on?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Are you free to talk now?",
+                "Are you available to talk now?",
+                "Are you okay to talk now?",
+                "Are you able to talk now?",
+                "Are you free for a call now?",
+                "Are you free now?",
+                "Are you available for a call now?",
+                "Are you okay for a call now?",
+                "Are you free for a moment?",
+                "Are you available for a moment?",
+                "Are you okay for a moment?",
+                "Are you free for a quick talk?",
+                "Are you available for a quick talk?",
+                "Are you okay for a quick talk?",
+                "Are you free to answer the phone now?",
+                "Are you free to answer now?",
+                "Are you available to answer now?",
+                "Are you okay to answer now?",
+                "Are you able to answer now?",
+                "Is it okay to talk now?",
+                "Is it a good time to call now?",
+                "Is it alright to talk now?",
+                "Is it okay to ask something now?",
+                "Is it a good time now to ask something?",
+                "Is it okay to have a quick talk now?",
+                "Is it okay to ask a question now?",
+                "Is now a good time for a call?",
+                "Is now a good time for a quick talk?",
+                "Is now a good time to talk?",
+                "Is now a good time to ask something?"
+            ]
+        },
+        "2": {
+            "question": "No, why? What's going on?",
+            "question_index": "1",
+            "next_question": {
+                "3": "The meeting went well. We talked about the new project."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How was the meeting?",
+                "How did the meeting go?",
+                "How was your meeting?",
+                "How did your meeting go?",
+                "How was the project meeting?",
+                "How did the project meeting go?",
+                "How was the team meeting?",
+                "How did the team meeting go?",
+                "How was everything in the meeting?",
+                "How did everything go in the meeting?"
+            ]
+        },
+        "3": {
+            "question": "Yes, why? What's going on?",
+            "question_index": "2",
+            "next_question": {
+                "3": "The meeting went well. We talked about the new project."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How was the meeting?",
+                "How did the meeting go?",
+                "How was your meeting?",
+                "How did your meeting go?",
+                "How was the project meeting?",
+                "How did the project meeting go?",
+                "How was the team meeting?",
+                "How did the team meeting go?",
+                "How was everything in the meeting?",
+                "How did everything go in the meeting?"
+            ]
+        },
+        "4": {
+            "question": "The meeting went well. We talked about the new project.",
+            "question_index": "3",
+            "next_question": {
+                "4": "Yes, it was okay. I explained everything clearly."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Did you finish the presentation well?",
+                "Did your presentation go well?",
+                "Did the presentation go well?",
+                "Did you finish your presentation well?",
+                "Did the presentation go okay?",
+                "Did your presentation go okay?",
+                "Did you explain the project clearly in the presentation?",
+                "Did the presentation go smoothly?",
+                "Did your presentation go smoothly?",
+                "Did the presentation go without problems?",
+                "Did your presentation go without problems?"
+            ]
+        },
+        "5": {
+            "question": "The meeting went well. We talked about the new project.",
+            "question_index": "3",
+            "next_question": {
+                "5": "Yes, we discussed them and made a plan."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Did you discuss the next steps?",
+                "Did you talk about the next steps?",
+                "Did you plan the next steps?",
+                "Did you make a plan for the next steps?",
+                "Did you talk about what to do next?",
+                "Did you plan what to do next?",
+                "Did you discuss the next part of the project?",
+                "Did you talk about the next part of the project?",
+                "Did you discuss the next steps with the team?",
+                "Did you talk about the next steps with the team?",
+                "Did you talk about the next decisions?",
+                "Did you plan the next decisions?"
+            ]
+        },
+        "6": {
+            "question": "The meeting went well. We talked about the new project.",
+            "question_index": "3",
+            "next_question": {
+                "6": "No, everything went fine."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Did you have any problems during the meeting?",
+                "Did you have any issues during the meeting?",
+                "Did anything go wrong during the meeting?",
+                "Did you have any trouble during the meeting?",
+                "Did you have any challenges during the meeting?",
+                "Did you have any confusing points during the meeting?",
+                "Did the meeting have any problems?",
+                "Did the meeting have any issues?",
+                "Did you face any obstacles during the meeting?"
+            ]
+        },
+        "7": {
+            "question": "Yes, it was okay. I explained everything clearly.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That’s good to hear.",
+                "Let’s talk later in person.",
+                "That’s good to hear. Let’s talk when we meet.",
+                "That’s good to hear. Let’s meet and talk.",
+                "That’s good to hear. Let’s talk in person.",
+                "That’s good to hear. Let’s meet later and talk.",
+                "That’s good to hear. Let’s talk face to face.",
+                "That’s good to hear. Let’s meet and discuss.",
+                "That’s good to hear. Let’s talk more when we meet.",
+                "That’s good to hear. Let’s talk when you come back.",
+                "That’s good to hear. Let’s meet and talk more.",
+                "That’s good to hear. Let’s talk together when we meet.",
+                "That’s good to hear. Let’s meet and talk about it.",
+                "That’s good to hear. Let’s meet and share more.",
+                "That’s good to hear. Let’s talk more when you return.",
+                "That’s good to hear. Let’s meet and talk later.",
+                "That’s good to hear.",
+                "Let’s talk later in person."
+            ]
+        },
+        "8": {
+            "question": "Yes, we discussed them and made a plan.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That’s good to hear.",
+                "Let’s talk later in person.",
+                "That’s good to hear. Let’s talk when we meet.",
+                "That’s good to hear. Let’s meet and talk.",
+                "That’s good to hear. Let’s talk in person.",
+                "That’s good to hear. Let’s meet later and talk.",
+                "That’s good to hear. Let’s talk face to face.",
+                "That’s good to hear. Let’s meet and discuss.",
+                "That’s good to hear. Let’s talk more when we meet.",
+                "That’s good to hear. Let’s talk when you come back.",
+                "That’s good to hear. Let’s meet and talk more.",
+                "That’s good to hear. Let’s talk together when we meet.",
+                "That’s good to hear. Let’s meet and talk about it.",
+                "That’s good to hear. Let’s meet and share more.",
+                "That’s good to hear. Let’s talk more when you return.",
+                "That’s good to hear. Let’s meet and talk later.",
+                "That’s good to hear.",
+                "Let’s talk later in person."
+            ]
+        },
+        "9": {
+            "question": "No, everything went fine.",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That’s good to hear.",
+                "Let’s talk later in person.",
+                "That’s good to hear. Let’s talk when we meet.",
+                "That’s good to hear. Let’s meet and talk.",
+                "That’s good to hear. Let’s talk in person.",
+                "That’s good to hear. Let’s meet later and talk.",
+                "That’s good to hear. Let’s talk face to face.",
+                "That’s good to hear. Let’s meet and discuss.",
+                "That’s good to hear. Let’s talk more when we meet.",
+                "That’s good to hear. Let’s talk when you come back.",
+                "That’s good to hear. Let’s meet and talk more.",
+                "That’s good to hear. Let’s talk together when we meet.",
+                "That’s good to hear. Let’s meet and talk about it.",
+                "That’s good to hear. Let’s meet and share more.",
+                "That’s good to hear. Let’s talk more when you return.",
+                "That’s good to hear. Let’s meet and talk later.",
+                "That’s good to hear.",
+                "Let’s talk later in person."
+            ]
+        }
+    }
+}

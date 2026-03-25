@@ -1,0 +1,377 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "소개팅 상대와의 세 번째 만남인 날이에요! 그동안 이야기 나눴던 걸 바탕으로 서로에 대해 잘 알고 있는지 확인해 보는 대화를 나눠보세요.",
+            "title": "명사 덩어리 짬뽕 파티"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Have you thought about what you'd like for dinner?",
+            "mission": "미션 1\n특정 음식을 좋아하는지 궁금했다고 말해 보세요.\n• 필수 사용 문법\n  - 명사덩어리(주어 + be wondering) + if + 주어 + 동사",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 파스타를 좋아하실지 궁금했어요.\n키워드: was wondering / like \n\n2. 일식을 좋아하실지 궁금했어요.\n키워드: was wondering / like / Japanese food"
+        },
+        "1": {
+            "is_mission": false,
+            "question": "I told you I like pasta!!",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Oh, sorry. You remember all about me?\n아, 미안해요. 저에 대해선 다 기억하세요?"
+        },
+        "2": {
+            "is_mission": false,
+            "question": "I told you I like Japanese food!!",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Oh, sorry. You remember all about me?\n아, 미안해요. 저에 대해선 다 기억하세요?"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "Of course! I remember everything.",
+            "mission": "미션 2\n상대방이 나에 대해 얼마나 기억하고 있는지 질문해 보세요.\n• 필수 사용 문법\n  - 명사덩어리(Do you remember ~) + 의문사 + 주어 + 동사",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 제 생일이 언제인지 기억하세요?\n키워드: remember / birthday\n\n2. 제 고향이 어디인지 기억하세요?\n키워드: remember / hometown\n\n3. 제가 가장 좋아하는 음식이 무엇인지 기억하세요?\n키워드: remember / favorite food"
+        },
+        "4": {
+            "is_mission": false,
+            "question": "It's in October!",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Yes! You actually remember!\n맞아요! 진짜 기억하시네요!\n\n2. Nope! That’s not right!\n땡! 틀렸어요!"
+        },
+        "5": {
+            "is_mission": false,
+            "question": "It's Seoul!",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Yes! You actually remember!\n맞아요! 진짜 기억하시네요!\n\n2. Nope! That’s not right!\n땡! 틀렸어요!"
+        },
+        "6": {
+            "is_mission": false,
+            "question": "It's pizza!",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Yes! You actually remember!\n맞아요! 진짜 기억하시네요!\n\n2. Nope! That’s not right!\n땡! 틀렸어요!"
+        },
+        "7": {
+            "is_mission": false,
+            "question": "Definitely!"
+        },
+        "8": {
+            "is_mission": false,
+            "question": "Oh... Let's get to know each other better."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Have you thought about what you'd like for dinner?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Have you thought about what you'd like for dinner?",
+            "question_index": "0",
+            "next_question": {
+                "1": "I told you I like pasta!!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I was wondering if you like pasta.",
+                "I wonder if you like pasta.",
+                "I’m curious if you like pasta.",
+                "I’m just wondering if you like pasta.",
+                "I was just wondering if you like pasta.",
+                "I was wondering if you enjoy pasta.",
+                "I wonder if you enjoy pasta.",
+                "I’m curious if you enjoy pasta.",
+                "I’m just wondering if you enjoy pasta.",
+                "I was just wondering if you enjoy pasta."
+            ]
+        },
+        "1": {
+            "question": "Have you thought about what you'd like for dinner?",
+            "question_index": "0",
+            "next_question": {
+                "2": "I told you I like Japanese food!!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I was wondering if you like Japanese food.",
+                "I wonder if you like Japanese food.",
+                "I’m curious if you like Japanese food.",
+                "I’m just wondering if you like Japanese food.",
+                "I was just wondering if you like Japanese food.",
+                "I was wondering if you enjoy Japanese food.",
+                "I wonder if you enjoy Japanese food.",
+                "I’m curious if you enjoy Japanese food.",
+                "I’m just wondering if you enjoy Japanese food.",
+                "I was just wondering if you enjoy Japanese food."
+            ]
+        },
+        "2": {
+            "question": "I told you I like pasta!!",
+            "question_index": "1",
+            "next_question": {
+                "3": "Of course! I remember everything."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh, sorry. You remember all about me?",
+                "You remember all about me?",
+                "Oh, sorry. Do you remember everything about me?",
+                "Oh, sorry. Do you remember all about me?",
+                "Oh, sorry. Do you remember things about me?",
+                "Oh, sorry. Do you remember me clearly?",
+                "Oh, sorry. Do you remember what I like?",
+                "Oh, sorry. You remember everything about me?",
+                "Oh, sorry. You remember things about me?",
+                "Oh, sorry. You remember me clearly?",
+                "Oh, sorry. You remember what I like?"
+            ]
+        },
+        "3": {
+            "question": "I told you I like Japanese food!!",
+            "question_index": "2",
+            "next_question": {
+                "3": "Of course! I remember everything."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh, sorry. You remember all about me?",
+                "You remember all about me?",
+                "Oh, sorry. Do you remember everything about me?",
+                "Oh, sorry. Do you remember all about me?",
+                "Oh, sorry. Do you remember things about me?",
+                "Oh, sorry. Do you remember me clearly?",
+                "Oh, sorry. Do you remember what I like?",
+                "Oh, sorry. You remember everything about me?",
+                "Oh, sorry. You remember things about me?",
+                "Oh, sorry. You remember me clearly?",
+                "Oh, sorry. You remember what I like?"
+            ]
+        },
+        "4": {
+            "question": "Of course! I remember everything.",
+            "question_index": "3",
+            "next_question": {
+                "4": "It's in October!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Do you remember when my birthday is?",
+                "Can you remember when my birthday is?",
+                "Do you still remember when my birthday is?",
+                "Do you know when my birthday is?",
+                "Do you remember when I was born?",
+                "Can you remember when I was born?",
+                "Do you still remember when I was born?",
+                "Do you know when I was born?"
+            ]
+        },
+        "5": {
+            "question": "Of course! I remember everything.",
+            "question_index": "3",
+            "next_question": {
+                "5": "It's Seoul!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Do you remember where my hometown is?",
+                "Can you remember where my hometown is?",
+                "Do you still remember where my hometown is?",
+                "Do you know where my hometown is?",
+                "Do you remember where I was born?",
+                "Can you remember where I was born?",
+                "Do you still remember where I was born?",
+                "Do you know where I was born?",
+                "Do you remember where I’m from?",
+                "Can you remember where I’m from?",
+                "Do you still remember where I’m from?",
+                "Do you know where I’m from?"
+            ]
+        },
+        "6": {
+            "question": "Of course! I remember everything.",
+            "question_index": "3",
+            "next_question": {
+                "6": "It's pizza!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Do you remember what my favorite food is?",
+                "Can you remember what my favorite food is?",
+                "Do you still remember what my favorite food is?",
+                "Do you know what my favorite food is?"
+            ]
+        },
+        "7": {
+            "question": "It's in October!",
+            "question_index": "4",
+            "next_question": {
+                "7": "Definitely!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes! You actually remember!",
+                "Yes! You remember!",
+                "Yes! You really remember!",
+                "Yes! I can’t believe you remember!",
+                "Yes! You remember that!",
+                "Yes! You do remember!",
+                "You actually remember!",
+                "You remember!",
+                "You really remember!",
+                "I can’t believe you remember!",
+                "You remember that!",
+                "You do remember!"
+            ]
+        },
+        "8": {
+            "question": "It's Seoul!",
+            "question_index": "5",
+            "next_question": {
+                "7": "Definitely!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes! You actually remember!",
+                "Yes! You remember!",
+                "Yes! You really remember!",
+                "Yes! I can’t believe you remember!",
+                "Yes! You remember that!",
+                "Yes! You do remember!",
+                "You actually remember!",
+                "You remember!",
+                "You really remember!",
+                "I can’t believe you remember!",
+                "You remember that!",
+                "You do remember!"
+            ]
+        },
+        "9": {
+            "question": "It's pizza!",
+            "question_index": "6",
+            "next_question": {
+                "7": "Definitely!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes! You actually remember!",
+                "Yes! You remember!",
+                "Yes! You really remember!",
+                "Yes! I can’t believe you remember!",
+                "Yes! You remember that!",
+                "Yes! You do remember!",
+                "You actually remember!",
+                "You remember!",
+                "You really remember!",
+                "I can’t believe you remember!",
+                "You remember that!",
+                "You do remember!"
+            ]
+        },
+        "10": {
+            "question": "It's in October!",
+            "question_index": "4",
+            "next_question": {
+                "8": "Oh... Let's get to know each other better."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Nope! That’s not right!",
+                "Nope! You’re wrong!",
+                "Nope! That’s wrong!",
+                "That’s not right!",
+                "You’re wrong!",
+                "That’s wrong!"
+            ]
+        },
+        "11": {
+            "question": "It's Seoul!",
+            "question_index": "5",
+            "next_question": {
+                "8": "Oh... Let's get to know each other better."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Nope! That’s not right!",
+                "Nope! You’re wrong!",
+                "Nope! That’s wrong!",
+                "That’s not right!",
+                "You’re wrong!",
+                "That’s wrong!"
+            ]
+        },
+        "12": {
+            "question": "It's pizza!",
+            "question_index": "6",
+            "next_question": {
+                "8": "Oh... Let's get to know each other better."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Nope! That’s not right!",
+                "Nope! You’re wrong!",
+                "Nope! That’s wrong!",
+                "That’s not right!",
+                "You’re wrong!",
+                "That’s wrong!"
+            ]
+        },
+        "13": {
+            "question": "Definitely!",
+            "question_index": "7",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        },
+        "14": {
+            "question": "Oh... Let's get to know each other better.",
+            "question_index": "8",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        }
+    }
+}

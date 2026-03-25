@@ -1,0 +1,93 @@
+첫 번째 턴 유사 답변
+ans1-1
+
+
+
+
+
+
+
+🟡 User: Stop thinking about it.
+(그것에 대해서 그만 생각해.) 유사 답변
+
+Stop worrying about it.
+Stop focusing on it so much.
+Stop focusing on it too much.
+Stop thinking about it so much.
+Stop thinking about it too much.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+
+
+
+🟡 User: You should keep focusing on your strengths.
+(강점에 계속 집중해야 해.) 유사 답변
+
+You should keep thinking about your strengths.
+You should keep remembering your strengths.
+You should keep thinking about your strong points.
+You should keep focusing on your strong points.
+You should keep remembering your strong points.
+Keep focusing on your strengths.
+Keep thinking about your strengths.
+Keep remembering your strengths.
+Keep thinking about your strong points.
+Keep focusing on your strong points.
+Keep remembering your strong points.
+
+
+
+
+
+
+
+🟡 User: You should avoid comparing yourself to others.
+(다른 사람이랑 비교하지 않으려고 해야 해.) 유사 답변
+
+You should avoid comparing.
+You should avoid thinking others are better.
+You should avoid thinking about others too much.
+Avoid comparing yourself to others.
+Avoid thinking others are better.
+Avoid thinking about others too much.
+
+
+
+
+
+
+
+🟡 User: You should keep learning from your mistakes.
+(실수로부터 계속 배워야 해.) 유사 답변
+
+You should keep learning from mistakes.
+You should keep learning from your failures.
+You should keep learning from failures.
+You should keep learning from problems.
+Keep learning from your mistakes.
+Keep learning from mistakes.
+Keep learning from your failures.
+Keep learning from failures.
+Keep learning from problems.
+세 번째 턴 유사 답변
+ans3-1
+
+
+
+
+
+
+
+🟡 User: I hope you feel better soon.
+(곧 나아지길 바랄게.) 유사 답변
+
+I hope you get well soon.
+I hope you feel better.
+I hope you feel happy soon.
+I hope you feel alright soon.

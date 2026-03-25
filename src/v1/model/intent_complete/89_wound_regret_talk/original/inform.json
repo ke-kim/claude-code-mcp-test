@@ -1,0 +1,171 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "상처를 제대로 관리하지 않으면 평생 남는 흉터가 생길 수도 있어요. 나의 상처와 친구의 흉터를 보고 드는 후회 및 아쉬움의 감정을 표현해 보세요.",
+            "title": "너 그가 춤추는 걸 봤었어야 되는데… ㅋㅋㅋ"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Is your finger okay?",
+            "mission": "미션 1\n다친 손가락이 여전히 아프다고 말하고, 다쳤던 상황에 대한 후회를 표현해 보세요.\n• 필수 사용 문법\n  - should’ve p.p.(과거분사)",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. It still hurts a little. 더 조심 좀 할 걸 그랬어.\n키워드: more careful\n\n2. It still hurts a little. 병원 좀 일찍 갈 걸 그랬어.\n키워드: seen a doctor / earlier"
+        },
+        "1": {
+            "is_mission": false,
+            "question": "What if it leaves a mark?",
+            "guide": "아래 문장을 말해 보세요.\n\nDo you think so?\n그럴 것 같아?"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "I got hurt when I was a kid, and it's still here.",
+            "mission": "미션 2\n친구의 흉터를 보고 어땠으면 좋았겠는지 아쉬움을 표현해 보세요.\n• 필수 사용 문법\n  - should’ve p.p.(과거분사)",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. 더 잘 관리하지 그랬어.\n키워드: taken good care of\n\n2. 조심 좀 하지 그랬어.\n키워드: been careful"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "That's right. You should take good care of your finger!"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Is your finger okay?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Is your finger okay?",
+            "question_index": "0",
+            "next_question": {
+                "1": "What if it leaves a mark?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It still hurts a little. I should’ve been more careful.",
+                "I should’ve been more careful.",
+                "It still hurts a little. I should’ve been more careful with my hand.",
+                "It still hurts a little. I should’ve been careful with my hand.",
+                "It still hurts a little. I should’ve been careful.",
+                "It still hurts a little. I should’ve used my hand more carefully.",
+                "It still hurts a little. I should’ve used my hand carefully.",
+                "It still hurts. I should’ve been more careful.",
+                "It still hurts. I should’ve been more careful with my hand.",
+                "It still hurts.I should’ve been careful with my hand.",
+                "It still hurts.I should’ve been careful.",
+                "It still hurts.I should’ve used my hand more carefully.",
+                "It still hurts.I should’ve used my hand carefully."
+            ]
+        },
+        "1": {
+            "question": "Is your finger okay?",
+            "question_index": "0",
+            "next_question": {
+                "1": "What if it leaves a mark?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It still hurts a little. I should’ve seen a doctor earlier.",
+                "I should’ve seen a doctor earlier.",
+                "It still hurts a little. I should’ve gone to the doctor earlier.",
+                "It still hurts a little. I should’ve seen a doctor sooner.",
+                "It still hurts a little. I should’ve seen a doctor right away.",
+                "It still hurts. I should’ve seen a doctor earlier.",
+                "It still hurts. I should’ve gone to the doctor earlier.",
+                "It still hurts. I should’ve seen a doctor sooner.",
+                "It still hurts. I should’ve seen a doctor right away."
+            ]
+        },
+        "2": {
+            "question": "What if it leaves a mark?",
+            "question_index": "1",
+            "next_question": {
+                "2": "I got hurt when I was a kid, and it's still here."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Do you think so?",
+                "Do you really think so?",
+                "Is it true?",
+                "You think so?",
+                "You really think so?"
+            ]
+        },
+        "3": {
+            "question": "I got hurt when I was a kid, and it's still here.",
+            "question_index": "2",
+            "next_question": {
+                "3": "That's right. You should take good care of your finger!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "You should’ve taken good care of it.",
+                "You should’ve taken better care of it.",
+                "You should’ve taken more care of it.",
+                "You should’ve taken care of it properly.",
+                "You should’ve taken good care of the scar.",
+                "You should’ve taken better care of the scar.",
+                "You should’ve taken more care of the scar.",
+                "You should’ve taken care of the scar properly.",
+                "You should’ve taken good care of the wound.",
+                "You should’ve taken better care of the wound.",
+                "You should’ve taken more care of the wound.",
+                "You should’ve taken care of the wound properly."
+            ]
+        },
+        "4": {
+            "question": "I got hurt when I was a kid, and it's still here.",
+            "question_index": "2",
+            "next_question": {
+                "3": "That's right. You should take good care of your finger!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "You should’ve been careful.",
+                "You should’ve been more careful.",
+                "You should’ve watched out.",
+                "You should’ve been more careful about it.",
+                "You should’ve been careful not to hurt yourself."
+            ]
+        },
+        "5": {
+            "question": "That's right. You should take good care of your finger!",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        }
+    }
+}

@@ -1,0 +1,146 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "요즘 OTT로 영화를 많이 봐요. 하지만 어떤 영화를 볼지 고르는 것은 쉬운 일이 아니에요. OTT에서 어떤 영화를 볼지 대화를 나눠 보세요.",
+            "title": "이 두 휴대폰 사이에 차이가 좀 있나요?"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Yay, it's Friday! Let's watch a movie with some beer tonight.",
+            "mission": "미션 1\nNetflix같은 OTT에 좋은 영화가 있는지 물어 보세요.\n• 필수 사용 문법\n  - Are there ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. {OTT 이름}에 좋은 영화 있어요?\n키워드: good movies / on"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Yeah, there's a new action movie.",
+            "mission": "미션 2\n볼만한 다른 장르의 영화가 있는지 물어보세요.\n• 필수 사용 문법\n  - Are there ~?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 볼 만한 다른 장르가 더 있나요?\n키워드: any other genres"
+        },
+        "2": {
+            "is_mission": false,
+            "question": "There are a comedy and a new crime thriller. What do you want to watch?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Hmm… I want to watch the action movie.\n저는 액션 영화를 보고싶어요.\n\n2. The crime thriller sounds more interesting.\n범죄 스릴러가 흥미롭게 들리네요.\n\n3. Let’s watch the comedy movie.\n코미디 영화를 봐요."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Yay, it's Friday! Let's watch a movie with some beer tonight."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Yay, it's Friday! Let's watch a movie with some beer tonight.",
+            "question_index": "0",
+            "next_question": {
+                "1": "Yeah, there's a new action movie."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                "[name of OTT]"
+            ],
+            "answers": [
+                "Are there good movies on [name of OTT]?",
+                "Are there interesting movies on [name of OTT]?",
+                "Are there popular movies on [name of OTT]?",
+                "Are there exciting movies on [name of OTT]?",
+                "Are there fun movies on [name of OTT]?",
+                "Are there nice movies on [name of OTT]?"
+            ]
+        },
+        "1": {
+            "question": "Yeah, there's a new action movie.",
+            "question_index": "1",
+            "next_question": {
+                "2": "There are a comedy and a new crime thriller. What do you want to watch?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Are there any other genres?",
+                "Are there any other good genres?",
+                "Are there any other genres we can watch?",
+                "Are there any other genres worth watching?"
+            ]
+        },
+        "2": {
+            "question": "There are a comedy and a new crime thriller. What do you want to watch?",
+            "question_index": "2",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I want to watch the action movie.",
+                "I want to see the action movie.",
+                "I would like to watch the action movie.",
+                "I would like to see the action movie.",
+                "I want the action movie."
+            ]
+        },
+        "3": {
+            "question": "There are a comedy and a new crime thriller. What do you want to watch?",
+            "question_index": "2",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "The crime thriller sounds more interesting.",
+                "The crime thriller looks more interesting.",
+                "The crime thriller seems more interesting.",
+                "The crime thriller looks fun.",
+                "The crime thriller seems fun.",
+                "The crime thriller sounds fun.",
+                "The crime thriller looks exciting.",
+                "The crime thriller seems exciting.",
+                "The crime thriller sounds exciting.",
+                "The crime thriller looks better.",
+                "The crime thriller seems better.",
+                "The crime thriller sounds better.",
+                "The crime thriller looks cool.",
+                "The crime thriller seems cool.",
+                "The crime thriller sounds cool."
+            ]
+        },
+        "4": {
+            "question": "There are a comedy and a new crime thriller. What do you want to watch?",
+            "question_index": "2",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Let’s watch the comedy movie.",
+                "Let’s see the comedy movie.",
+                "Let’s watch that comedy movie.",
+                "Let’s see that comedy movie.",
+                "Let’s watch the comedy.",
+                "Let’s see the comedy.",
+                "Let’s watch that comedy.",
+                "Let’s see that comedy."
+            ]
+        }
+    }
+}

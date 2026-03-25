@@ -1,0 +1,137 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "주말에 친구 결혼식에 다녀온 상황이에요. 결혼을 앞둔 직장 동료에게 친구의 청첩장을 어떻게 받았는지 공유해 보세요.",
+            "title": "내 차 어제 견인됐었어."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "What did you do last weekend?",
+            "mission": "미션 1\n주말에 친구 결혼식에 초대되어 다녀왔다고 말해 보세요.\n• 필수 사용 문법\n  - 수동태 (be 동사 + p.p.)",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 친구 결혼식에 초대받아서 거기 다녀왔어요.\n키워드: invited / to my friend’s wedding / went"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "How did you get a wedding invitation?",
+            "mission": "미션 2\n친구의 청첩장을 어떻게 받았는지 말해 보세요.\n• 필수 사용 문법\n  - 수동태 (be 동사 + p.p.)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 모바일 청첩장 받았어요.\n키워드: given / mobile wedding invitation\n\n2. 친구들을 만났을 때 청첩장 받았어요.\n키워드: given / wedding invitation / met\n\n3. 집으로 배송됐어요.\n키워드: delivered / to my home"
+        },
+        "2": {
+            "is_mission": false,
+            "question": "Oh, I see. Actually I'm also preparing for my wedding.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Don’t forget to send me your wedding invitation.\n청첩장 저한테 보내는 거 잊지 마세요."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "What did you do last weekend?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "What did you do last weekend?",
+            "question_index": "0",
+            "next_question": {
+                "1": "How did you get a wedding invitation?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I was invited to my friend’s wedding and went there.",
+                "I was invited to my friend’s wedding and attended it.",
+                "I was invited to my friend’s wedding and I attended it.",
+                "I was invited to my friend’s wedding and I went there.",
+                "I was invited to a friend’s wedding and went there.",
+                "I was invited to a friend’s wedding and attended it.",
+                "I was invited to a friend’s wedding and I attended it.",
+                "I was invited to a friend’s wedding and I went there."
+            ]
+        },
+        "1": {
+            "question": "How did you get a wedding invitation?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Oh, I see. Actually I'm also preparing for my wedding."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I was given a mobile wedding invitation.",
+                "A mobile wedding invitation was sent to me.",
+                "An online wedding invitation was sent to me.",
+                "A mobile wedding invitation was given to me.",
+                "An online wedding invitation was given to me.",
+                "I was given an online wedding invitation."
+            ]
+        },
+        "2": {
+            "question": "How did you get a wedding invitation?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Oh, I see. Actually I'm also preparing for my wedding."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I was given a wedding invitation when I met my friends.",
+                "I was given a wedding invitation in person.",
+                "I was given a wedding invitation when I was with my friends.",
+                "A wedding invitation was given to me when I met my friends.",
+                "A wedding invitation was given to me when I was with my friends."
+            ]
+        },
+        "3": {
+            "question": "How did you get a wedding invitation?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Oh, I see. Actually I'm also preparing for my wedding."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It was delivered to my home.",
+                "A wedding invitation was delivered to my home.",
+                "I was sent a wedding invitation."
+            ]
+        },
+        "4": {
+            "question": "Oh, I see. Actually I'm also preparing for my wedding.",
+            "question_index": "2",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Don’t forget to send me your wedding invitation.",
+                "Please send me your wedding invitation!",
+                "Don’t forget to invite me to your wedding.",
+                "I want to get your wedding invitation.",
+                "Don’t forget to send your wedding invitation to me."
+            ]
+        }
+    }
+}

@@ -1,0 +1,80 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+
+
+
+
+🟡 User:  I think I’m a people person.  (저는 사람을 좋아하는 성격인 것 같아요. 라는 의미의 유사표현)
+
+I’m a people person.
+I guess I’m a people person.
+I’m more of a people person.
+I think I’m more of a people person.
+
+
+
+
+🟡 User: I think I’m more of a loner.  (저는 혼자 있기를 더 좋아하는 편이에요. 라는 의미의 유사표현)
+
+I’m a loner.
+I guess I’m a loner.
+I’m more of a loner.
+I think I’m a loner.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+🟡 User:  You're right. I love meeting new people.  (맞아요. 저는 새로운 사람 만나는 것을 좋아해요.라는 의미의 유사표현)
+
+I love meeting new people.
+You’re right. I really enjoy meeting new people.
+You’re right. I enjoy meeting new people.
+You’re right. I like meeting new people.
+
+
+
+
+🟡 User: You’re right. I prefer doing things by myself.  (맞아요. 저는 혼자서 무언가를 하는 걸 더 선호해요.라는 의미의 유사표현)
+
+I prefer doing things by myself.
+You’re right. I prefer doing things alone.
+You’re right. I prefer doing things on my own.
+You’re right. I like doing things by myself.
+You’re right. I like doing things alone.
+You’re right. I like doing things on my own.
+You’re right. I enjoy doing things by myself.
+You’re right. I enjoy doing things alone.
+You’re right. I enjoy doing things on my own.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+🟡 User: I’m a morning person. I like waking up early.  (저는 아침형 인간이에요. 일찍 일어나는 걸 좋아해요. 라는 의미의 유사표현)
+
+I’m a morning person.
+I’m a morning person. I enjoy waking up early.
+I’m a morning person. I enjoy getting up early.
+I’m a morning person. I like getting up early.
+I’m a morning person. I prefer waking up early.
+I’m a morning person. I prefer getting up early.
+
+
+
+
+🟡 User: I’m a night owl. I’m more active late at night.  (저는 저녁형 인간이에요. 늦은 밤에 더 활동적이에요. 라는 의미의 유사표현)
+
+I’m a night owl.
+I’m a night owl. I am more active at night.
+I’m a night owl. I am more awake late at night.
+I’m a night owl. I am more awake at night.
+I’m a night owl. I feel more active at night.
+I’m a night owl. I feel more active late at night.
+I’m a night owl. I do more things at night.
+I’m a night owl. I do more things late at night.

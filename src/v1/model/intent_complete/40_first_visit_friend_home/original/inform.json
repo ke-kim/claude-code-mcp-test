@@ -1,0 +1,199 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "친구 집에 처음 방문했습니다. 주어진 사진을 보며 친구 집 서재의 가구와 창문에 대해 대화해 보세요.",
+            "title": "이 탁자는 모서리가 날카롭네."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "This is my study.",
+            "mission": "미션 1\n서재에 어떤 가구가 있는지 말해 보세요.\n• 필수 사용 문법\n  - 주어 + has/have + 형용사 + 명사",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 이 방은 책꽂이가 크네.\n키워드: large / bookshelves\n\n2. 이 방은 가구가 나무로 되어 있네.\n키워드: wooden / furniture"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Yeah, I have quite a lot of books.",
+            "mission": "미션 2\n서재에 있는 창문에 대해 말해 보세요.\n• 필수 사용 문법\n  - 주어 + has/have + 형용사 + 명사",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 창문도 크네.\n키워드: It also / big\n\n2. 창문으로 해도 잘 드네.\n키워드: It also / sunny"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Yeah, I put wooden furnture here.",
+            "mission": "미션 2\n서재에 있는 창문에 대해 말해 보세요.\n• 필수 사용 문법\n  - 주어 + has/have + 형용사 + 명사",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 창문도 크네.\n키워드: It also / big\n\n2. 창문으로 해도 잘 드네.\n키워드: It also / sunny"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "These windows make the room look bigger, don't they?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Yeah, this room is really nice.\n맞아, 이 방 정말 좋다."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Thanks! Let's see the other rooms too."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "This is my study."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "This is my study.",
+            "question_index": "0",
+            "next_question": {
+                "1": "Yeah, I have quite a lot of books."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "This room has large bookshelves.",
+                "This room has big bookshelves.",
+                "This room has huge bookshelves.",
+                "This room has wide bookshelves.",
+                "It has large bookshelves.",
+                "It has big bookshelves.",
+                "It has huge bookshelves.",
+                "It has wide bookshelves."
+            ]
+        },
+        "1": {
+            "question": "This is my study.",
+            "question_index": "0",
+            "next_question": {
+                "2": "Yeah, I put wooden furniture here."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "This room has wooden furniture.",
+                "This room has dark wooden furniture.",
+                "This room has classic wooden furniture.",
+                "This room has solid wood furniture.",
+                "It has wooden furniture.",
+                "It has dark wooden furniture.",
+                "It has classic wooden furniture.",
+                "It has solid wood furniture."
+            ]
+        },
+        "2": {
+            "question": "Yeah, I have quite a lot of books.",
+            "question_index": "1",
+            "next_question": {
+                "3": "These windows make the room look bigger, don't they?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It also has big windows.",
+                "It also has large windows.",
+                "It also has huge windows.",
+                "This room also has big windows.",
+                "This room also has large windows.",
+                "This room also has huge windows.",
+                "This room has big windows.",
+                "This room has large windows.",
+                "This room has huge windows."
+            ]
+        },
+        "3": {
+            "question": "Yeah, I put wooden furnture here.",
+            "question_index": "2",
+            "next_question": {
+                "3": "These windows make the room look bigger, don't they?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It has a big bright window.",
+                "It has a big and bright window.",
+                "It also has a big bright window.",
+                "This room also has a big bright window.",
+                "This room has a big bright window.",
+                "It has big bright windows.",
+                "It has big and bright windows.",
+                "It also has big bright windows.",
+                "This room also has big bright windows.",
+                "This room has big bright windows."
+            ]
+        },
+        "4": {
+            "question": "Yeah, I put wooden furniture here.",
+            "question_index": "1",
+            "next_question": {
+                "3": "These windows make the room look bigger, don't they?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It also has big windows.",
+                "It also has large windows.",
+                "It also has huge windows.",
+                "This room also has big windows.",
+                "This room also has large windows.",
+                "This room also has huge windows.",
+                "This room has big windows.",
+                "This room has large windows.",
+                "This room has huge windows."
+            ]
+        },
+        "5": {
+            "question": "These windows make the room look bigger, don't they?",
+            "question_index": "3",
+            "next_question": {
+                "4": "Thanks! Let's see the other rooms too."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yeah, this room is really nice.",
+                "This room is really nice.",
+                "Yeah, this room is nice.",
+                "Yeah, this room is great.",
+                "Yeah, this room is really great.",
+                "Yeah, this room is so great.",
+                "Yeah, this room is really cool.",
+                "Yeah, this room is so cool.",
+                "Yeah, this room is so nice.",
+                "Yeah, this room is really impressive.",
+                "Yeah, this room is so impressive."
+            ]
+        },
+        "6": {
+            "question": "Thanks! Let's see the other rooms too.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        }
+    }
+}

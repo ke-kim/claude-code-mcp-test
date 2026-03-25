@@ -1,0 +1,450 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "호텔 예약한 것을 취소하거나 예약 날짜 혹은 방을 변경하는 것에 대해 대화를 나눠보세요. 취소 시에 수수료를 내야 하는지도 확인해보세요.",
+            "title": "그 영화가 넷플릭스에 있나 모르겠네."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Hello, this is Blue Ocean Hotel. How can I help you?",
+            "mission": "미션 1\n예약을 취소하거나 방 또는 요일을 변경할 수 있을지 알아 보세요.\n• 필수 사용 문법\n  - 명사덩어리(주어 + be wondering) + if + 주어 + 동사",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Hi, I was wondering 숙박 날짜를 바꿀 수 있는지.\n키워드: change / the date / my stay\n\n2. Hi, I was wondering 방 종류를 바꿀 수 있는지.\n키워드: change / my room type\n\n3. Hi, I was wondering 이번 주말 예약을 취소할 수 있는지.\n키워드: cancel / my reservation / for this weekend\n\n4. Hi, I was wondering 내일 숙박을 취소할 수 있는지.\n키워드: cancel / my stay / tomorrow"
+        },
+        "1": {
+            "is_mission": false,
+            "question": "No problem. When would you like to move it to?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I’d like to switch my stay to next Friday.\n다음 주 금요일로 변경하고 싶어요."
+        },
+        "2": {
+            "is_mission": false,
+            "question": "Sure, what kind of change are you hoping for?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I’d like to change from a standard room to a deluxe one.\n스탠다드룸에서 디럭스룸으로 바꾸고 싶어요."
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Absolutely, I can help with that.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Do I have to pay any fee for canceling?\n취소 수수료를 내야 하나요?"
+        },
+        "4": {
+            "is_mission": false,
+            "question": "I can assist you with that.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Do I have to pay any fee for canceling?\n취소 수수료를 내야 하나요?"
+        },
+        "5": {
+            "is_mission": true,
+            "question": "I'll check our system right now. Anything else?",
+            "mission": "미션 2\n서비스 이용 혹은 예약 취소와 관련해 궁금한 점을 확인해 보세요.\n\n2-1\n주차가 무료인지 확인해 보세요.\n• 필수 사용 문법\n  - 명사덩어리(주어 + would like to know) + if + 주어 + 동사\n\n2-2\n예약이 취소된 건지 확인해 보세요.\n• 필수 사용 문법\n  - 명사덩어리(주어 + would like to know) + if + 주어 + 동사\n\n2-3\n취소 수수료가 카드로 청구되는지 확인해 보세요.\n• 필수 사용 문법\n  - 명사덩어리(주어 + would like to know) + if + 주어 + 동사",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I’d like to know 투숙객은 주차가 무료인지.\n키워드: parking / free / for guests"
+        },
+        "6": {
+            "is_mission": true,
+            "question": "I'll check if they are available. Anything else?",
+            "mission": "미션 2\n서비스 이용 혹은 예약 취소와 관련해 궁금한 점을 확인해 보세요.\n\n2-1\n주차가 무료인지 확인해 보세요.\n• 필수 사용 문법\n  - 명사덩어리(주어 + would like to know) + if + 주어 + 동사\n\n2-2\n예약이 취소된 건지 확인해 보세요.\n• 필수 사용 문법\n  - 명사덩어리(주어 + would like to know) + if + 주어 + 동사\n\n2-3\n취소 수수료가 카드로 청구되는지 확인해 보세요.\n• 필수 사용 문법\n  - 명사덩어리(주어 + would like to know) + if + 주어 + 동사",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I’d like to know 투숙객은 주차가 무료인지.\n키워드: parking / free / for guests"
+        },
+        "7": {
+            "is_mission": true,
+            "question": "Let me check... Since you're canceling more than 48 hours before, there's no fee.",
+            "mission": "미션 2\n서비스 이용 혹은 예약 취소와 관련해 궁금한 점을 확인해 보세요.\n\n2-1\n주차가 무료인지 확인해 보세요.\n• 필수 사용 문법\n  - 명사덩어리(주어 + would like to know) + if + 주어 + 동사\n\n2-2\n예약이 취소된 건지 확인해 보세요.\n• 필수 사용 문법\n  - 명사덩어리(주어 + would like to know) + if + 주어 + 동사\n\n2-3\n취소 수수료가 카드로 청구되는지 확인해 보세요.\n• 필수 사용 문법\n  - 명사덩어리(주어 + would like to know) + if + 주어 + 동사",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. That’s good to hear. I’d like to know 예약이 취소된 건지.\n키워드: reservation / is canceled"
+        },
+        "8": {
+            "is_mission": true,
+            "question": "Since you're canceling less than 24 hours before arrival, a fee will apply.",
+            "mission": "미션 2\n서비스 이용 혹은 예약 취소와 관련해 궁금한 점을 확인해 보세요.\n\n2-1\n주차가 무료인지 확인해 보세요.\n• 필수 사용 문법\n  - 명사덩어리(주어 + would like to know) + if + 주어 + 동사\n\n2-2\n예약이 취소된 건지 확인해 보세요.\n• 필수 사용 문법\n  - 명사덩어리(주어 + would like to know) + if + 주어 + 동사\n\n2-3\n취소 수수료가 카드로 청구되는지 확인해 보세요.\n• 필수 사용 문법\n  - 명사덩어리(주어 + would like to know) + if + 주어 + 동사",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I see. I’d like to know 수수료가 제 카드로 청구되는지.\n키워드: fee / will be charged / to"
+        },
+        "9": {
+            "is_mission": false,
+            "question": "Yes, parking is free, and your new reservation for next Friday is confirmed.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Thank you very much!\n정말 감사합니다!"
+        },
+        "10": {
+            "is_mission": false,
+            "question": "Parking is free, and a deluxe room is available for your dates.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. That sounds great! Please go ahead with the change.\n좋아요! 변경 진행해 주세요."
+        },
+        "11": {
+            "is_mission": false,
+            "question": "Yeah, your reservation has been canceled without any charge.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Thank you very much!\n정말 감사합니다!"
+        },
+        "12": {
+            "is_mission": false,
+            "question": "Yeah, the fee will be charged to your credit card.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Okay, I understand. Please go ahead and cancel the reservation.\n네, 알겠습니다. 예약을 취소해 주세요."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Hello, this is Blue Ocean Hotel. How can I help you?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Hello, this is Blue Ocean Hotel. How can I help you?",
+            "question_index": "0",
+            "next_question": {
+                "1": "No problem. When would you like to move it to?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Hi, I’d like to change the date of my stay.",
+                "Hi, I’d like to change my booking date.",
+                "Hi, I’d like to change my reservation date.",
+                "Hi, I’d like to change the check-in date.",
+                "Hi, I’d like to change the date I booked."
+            ]
+        },
+        "1": {
+            "question": "Hello, this is Blue Ocean Hotel. How can I help you?",
+            "question_index": "0",
+            "next_question": {
+                "2": "Sure, what kind of change are you hoping for?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Hi, I’d like to change my room type if possible.",
+                "Hi, I’d like to change my room.",
+                "Hi, I’d like to change the type of my room.",
+                "Hi, I’d like to change my room type.",
+                "Hi, I’d like to change to a different room.",
+                "Hi, I’d like to change to another room type.",
+                "Hi, I’d like to change my room if possible.",
+                "Hi, I’d like to change the type of my room if possible.",
+                "Hi, I’d like to change to a different room if possible.",
+                "Hi, I’d like to change to another room type if possible."
+            ]
+        },
+        "2": {
+            "question": "Hello, this is Blue Ocean Hotel. How can I help you?",
+            "question_index": "0",
+            "next_question": {
+                "3": "Absolutely, I can help with that."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Hi, I’d like to cancel my reservation for this weekend.",
+                "Hi, I’d like to cancel my booking for this weekend.",
+                "Hi, I’d like to cancel my stay for this weekend.",
+                "Hi, I’d like to cancel the booking for this weekend.",
+                "Hi, I’d like to cancel my weekend reservation.",
+                "Hi, I’d like to cancel this weekend reservation.",
+                "Hi, I’d like to cancel the reservation for this weekend."
+            ]
+        },
+        "3": {
+            "question": "Hello, this is Blue Ocean Hotel. How can I help you?",
+            "question_index": "0",
+            "next_question": {
+                "4": "I can assist you with that."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Hi, I’d like to cancel my stay for tomorrow.",
+                "Hi, I’d like to cancel my booking for tomorrow.",
+                "Hi, I’d like to cancel the booking for tomorrow.",
+                "Hi, I’d like to cancel my reservation for tomorrow.",
+                "Hi, I’d like to cancel the reservation for tomorrow."
+            ]
+        },
+        "4": {
+            "question": "No problem. When would you like to move it to?",
+            "question_index": "1",
+            "next_question": {
+                "5": "I'll check our system right now. Anything else?"
+            },
+            "next_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m wondering if I can switch my stay to next Friday.",
+                "I’m wondering if I can switch my reservation to next Friday.",
+                "I’m wondering if I can switch the reservation to next Friday.",
+                "I’m wondering if I can switch my booking to next Friday.",
+                "I’m wondering if I can switch the booking to next Friday.",
+                "I’m wondering if I can change my stay to next Friday.",
+                "I’m wondering if I can change my reservation to next Friday.",
+                "I’m wondering if I can change the reservation to next Friday.",
+                "I’m wondering if I can change my booking to next Friday.",
+                "I’m wondering if I can change the booking to next Friday."
+            ]
+        },
+        "5": {
+            "question": "Sure, what kind of change are you hoping for?",
+            "question_index": "2",
+            "next_question": {
+                "6": "I'll check if they are available. Anything else?"
+            },
+            "next_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m wondering if I can change from a standard room to a deluxe one.",
+                "I’m wondering if an upgrade to deluxe is possible.",
+                "I’m wondering if I could switch to a deluxe room.",
+                "I’m wondering if I could change to a deluxe room.",
+                "I’m wondering if I could switch from a standard room to a deluxe one.",
+                "I’m wondering if a deluxe room is available.",
+                "I’m wondering if a deluxe room upgrade is possible.",
+                "I’m wondering if I can change from a standard room to a deluxe room."
+            ]
+        },
+        "6": {
+            "question": "Absolutely, I can help with that.",
+            "question_index": "3",
+            "next_question": {
+                "7": "Let me check... Since you're canceling more than 48 hours before, there's no fee."
+            },
+            "next_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m wondering if I have to pay any fee for canceling.",
+                "I’m wondering if I need to pay any fee for canceling.",
+                "I’m wondering if I have to pay a fee to cancel.",
+                "I’m wondering if I need to pay a fee for canceling.",
+                "I’m wondering if there is a fee for canceling.",
+                "I’m wondering if I have to pay any charge for canceling.",
+                "I’m wondering if I need to pay any charge for canceling.",
+                "I’m wondering if there is a charge for canceling.",
+                "I’m wondering if I need to pay a charge to cancel.",
+                "I’m wondering if I have to pay a charge to cancel.",
+                "I’m wondering if I have to pay any money for canceling.",
+                "I’m wondering if I have to pay a cancellation fee.",
+                "I’m wondering if I need to pay a cancellation fee."
+            ]
+        },
+        "7": {
+            "question": "I can assist you with that.",
+            "question_index": "4",
+            "next_question": {
+                "8": "Since you're canceling less than 24 hours before arrival, a fee will apply."
+            },
+            "next_mission": [
+                "2-3"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m wondering if I have to pay any fee for canceling.",
+                "I’m wondering if I need to pay any fee for canceling.",
+                "I’m wondering if I have to pay a fee to cancel.",
+                "I’m wondering if I need to pay a fee for canceling.",
+                "I’m wondering if there is a fee for canceling.",
+                "I’m wondering if I have to pay any charge for canceling.",
+                "I’m wondering if I need to pay any charge for canceling.",
+                "I’m wondering if there is a charge for canceling.",
+                "I’m wondering if I need to pay a charge to cancel.",
+                "I’m wondering if I have to pay a charge to cancel.",
+                "I’m wondering if I have to pay any money for canceling.",
+                "I’m wondering if I have to pay a cancellation fee.",
+                "I’m wondering if I need to pay a cancellation fee."
+            ]
+        },
+        "8": {
+            "question": "I'll check our system right now. Anything else?",
+            "question_index": "5",
+            "next_question": {
+                "9": "Yes, parking is free, and your new reservation for next Friday is confirmed."
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’d like to know if parking is free for guests.",
+                "I’d like to know if parking is free.",
+                "I’d like to know if guests can park for free.",
+                "I’d like to know if parking is free for hotel guests.",
+                "I’d like to know if guests can use the parking for free.",
+                "I’d like to know if guests can park without paying.",
+                "I’d like to know if there is no parking fee for guests."
+            ]
+        },
+        "9": {
+            "question": "I'll check if they are available. Anything else?",
+            "question_index": "6",
+            "next_question": {
+                "10": "Parking is free, and a deluxe room is available for your dates."
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’d like to know if parking is free for guests.",
+                "I’d like to know if parking is free.",
+                "I’d like to know if guests can park for free.",
+                "I’d like to know if parking is free for hotel guests.",
+                "I’d like to know if guests can use the parking for free.",
+                "I’d like to know if guests can park without paying.",
+                "I’d like to know if there is no parking fee for guests."
+            ]
+        },
+        "10": {
+            "question": "Let me check... Since you're canceling more than 48 hours before, there's no fee.",
+            "question_index": "7",
+            "next_question": {
+                "11": "Yeah, your reservation has been canceled without any charge."
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That’s good to hear. I’d like to know if my reservation is canceled.",
+                "I’d like to know if my reservation is canceled.",
+                "I’d like to know if the reservation is canceled.",
+                "That’s good to hear. I’d like to know if the reservation is canceled.",
+                "That’s good to hear. I’d like to know if my booking is canceled.",
+                "That’s good to hear. I’d like to know if my stay is canceled.",
+                "That’s good to hear. I’d like to know if my room is canceled."
+            ]
+        },
+        "11": {
+            "question": "Since you're canceling less than 24 hours before arrival, a fee will apply.",
+            "question_index": "8",
+            "next_question": {
+                "12": "Yeah, the fee will be charged to your credit card."
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-3"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I see. I’d like to know if the fee will be charged to my card.",
+                "I’d like to know if the fee will be charged to my card.",
+                "I see. I’d like to know if the fee will be charged to my credit card.",
+                "I see. I’d like to know if the fee will be taken from my card.",
+                "I see. I’d like to know if the fee will be added to my card.",
+                "I see. I’d like to know if the fee is on my card.",
+                "I see. I’d like to know if it will be charged to my card.",
+                "I see. I’d like to know if it will be taken from my card.",
+                "I see. I’d like to know if it will be added to my card.",
+                "I see. I’d like to know if it is on my card."
+            ]
+        },
+        "12": {
+            "question": "Yes, parking is free, and your new reservation for next Friday is confirmed.",
+            "question_index": "9",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Thank you very much!",
+                "Thank you so much!",
+                "Thanks a lot!",
+                "Thanks!",
+                "Thank you!",
+                "I appreciate it."
+            ]
+        },
+        "13": {
+            "question": "Parking is free, and a deluxe room is available for your dates.",
+            "question_index": "10",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That sounds great! Please go ahead with the change.",
+                "Please go ahead with the change.",
+                "That sounds great! Please make the change.",
+                "That sounds great! Please go ahead and change it.",
+                "That sounds great! Please do it for me.",
+                "That sounds great! Please change it.",
+                "That sounds great! Please change it for me."
+            ]
+        },
+        "14": {
+            "question": "Yeah, your reservation has been canceled without any charge.",
+            "question_index": "11",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Thank you very much!",
+                "Thank you so much!",
+                "Thanks a lot!",
+                "Thanks!",
+                "Thank you!",
+                "I appreciate it."
+            ]
+        },
+        "15": {
+            "question": "Yeah, the fee will be charged to your credit card.",
+            "question_index": "12",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Okay, I understand. Please go ahead and cancel the reservation.",
+                "Please go ahead and cancel the reservation.",
+                "Okay, I understand. Please cancel my reservation.",
+                "Okay, I understand. Please cancel the reservation.",
+                "Okay, I understand. Please go ahead and cancel my reservation.",
+                "Okay, I understand. Please go ahead and cancel it."
+            ]
+        }
+    }
+}

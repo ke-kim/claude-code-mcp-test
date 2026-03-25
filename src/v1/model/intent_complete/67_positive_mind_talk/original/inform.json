@@ -1,0 +1,150 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "자신의 무능력함 때문에 실수한 것 같다고 자책하는 친구에게 그만 생각하라고 말하며, 긍정적인 방향으로 생각할 수 있도록 조언해 주는 대화를 나눠 보세요.",
+            "title": "그것에 대해서 그만 생각해!"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "I feel like I'm failing at work.",
+            "mission": "미션 1\n낮에 있었던 상황을 그만 생각하라고 말해 보세요.\n• 필수 사용 문법\n  - stop + 동사ing",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 그것에 대해서 그만 생각해.\n키워드: thinking / about it"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "It's not easy to think positively. What should I do?",
+            "mission": "미션 2\n긍정적인 방향으로 생각할 수 있도록 조언을 전해 보세요.\n• 필수 사용 문법\n  - keep/avoid + 동사ing",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 너의 강점에 계속 집중해야 해.\n키워드: focusing on / strengths\n\n2. 너 자신을 다른 사람과 비교하지 말아야 해.\n키워드: comparing yourself / to others\n\n3. 실수로부터 계속 배워야 해.\n키워드: learning / from your mistakes"
+        },
+        "2": {
+            "is_mission": false,
+            "question": "Oh.. Thanks for the advice!",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I hope you feel better soon.\n곧 나아지길 바랄게."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "I feel like I'm failing at work."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "I feel like I'm failing at work.",
+            "question_index": "0",
+            "next_question": {
+                "1": "It's not easy to think positively. What should I do?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Stop thinking about it.",
+                "Stop worrying about it.",
+                "Stop focusing on it so much.",
+                "Stop focusing on it too much.",
+                "Stop thinking about it so much.",
+                "Stop thinking about it too much."
+            ]
+        },
+        "1": {
+            "question": "It's not easy to think positively. What should I do?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Oh.. Thanks for the advice!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "You should keep focusing on your strengths.",
+                "You should keep thinking about your strengths.",
+                "You should keep remembering your strengths.",
+                "You should keep thinking about your strong points.",
+                "You should keep focusing on your strong points.",
+                "You should keep remembering your strong points.",
+                "Keep focusing on your strengths.",
+                "Keep thinking about your strengths.",
+                "Keep remembering your strengths.",
+                "Keep thinking about your strong points.",
+                "Keep focusing on your strong points.",
+                "Keep remembering your strong points."
+            ]
+        },
+        "2": {
+            "question": "It's not easy to think positively. What should I do?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Oh.. Thanks for the advice!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "You should avoid comparing yourself to others.",
+                "You should avoid comparing.",
+                "You should avoid thinking others are better.",
+                "You should avoid thinking about others too much.",
+                "Avoid comparing yourself to others.",
+                "Avoid thinking others are better.",
+                "Avoid thinking about others too much."
+            ]
+        },
+        "3": {
+            "question": "It's not easy to think positively. What should I do?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Oh.. Thanks for the advice!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "You should keep learning from your mistakes.",
+                "You should keep learning from mistakes.",
+                "You should keep learning from your failures.",
+                "You should keep learning from failures.",
+                "You should keep learning from problems.",
+                "Keep learning from your mistakes.",
+                "Keep learning from mistakes.",
+                "Keep learning from your failures.",
+                "Keep learning from failures.",
+                "Keep learning from problems."
+            ]
+        },
+        "4": {
+            "question": "Oh.. Thanks for the advice!",
+            "question_index": "2",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I hope you feel better soon.",
+                "I hope you get well soon.",
+                "I hope you feel better.",
+                "I hope you feel happy soon.",
+                "I hope you feel alright soon."
+            ]
+        }
+    }
+}

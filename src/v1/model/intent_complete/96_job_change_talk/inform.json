@@ -1,0 +1,155 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "회사를 옮기면 여러 가지 변화에 익숙해지야 하죠. 새로운 회사에서 어떤 부분이 어려운지, 어떤 것에 새로 익숙해지고 있는지에 대한 대화를 나눠 보세요.",
+            "title": "추운 날씨에 적응이 되고 있어."
+        },
+        "0": {
+            "is_mission": false,
+            "question": "How's your new company?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. It’s pretty good. I’m learning a lot of new things.\n꽤 좋아. 새로운 것을 많이 배우고 있지."
+        },
+        "1": {
+            "is_mission": true,
+            "question": "What's the hardest one so far?",
+            "mission": "미션 1\n새로운 매니저와 일하는 것이나 길어진 통근이 어려운 상황이에요. 이런 것들에 익숙해지고 있다고 말해 보세요.\n• 필수 사용 문법\n  - get used to + 명사/동사ing",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. 새 매니저와 일하는 것에 익숙해지고 있어.\n키워드: working with / new manager\n\n2. The commute is longer than before, so 여전히 이것에 익숙해지고 있어.\n키워드: still / it"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "That can be tricky. Every manager has their own style.",
+            "mission": "미션 2\n구체적으로 어떤 것에 익숙해지고 있는지 말해 보세요.\n• 필수 사용 문법\n  - get used to + 명사/동사ing",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Exactly. But 그의 일하는 방식에 천천히 익숙해지고 있어.\n키워드: slowly / his way of working"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "That can be tough. It'll get easier soon.",
+            "mission": "미션 2\n구체적으로 어떤 것에 익숙해지고 있는지 말해 보세요.\n• 필수 사용 문법\n  - get used to + 명사/동사ing",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. True. 좀 더 일찍 일어나는 것에 익숙해지고 있어.\n키워드: waking up / earlier"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "How's your new company?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "How's your new company?",
+            "question_index": "0",
+            "next_question": {
+                "1": "What's the hardest one so far?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It’s pretty good. I’m learning a lot of new things.",
+                "It’s pretty good. I’m learning a lot of new skills.",
+                "It’s pretty good. I’m learning many new things.",
+                "It’s pretty good. I’m learning many new skills.",
+                "It’s pretty good. I’m gaining a lot of new skills.",
+                "It’s pretty good. I’m gaining many new skills."
+            ]
+        },
+        "1": {
+            "question": "What's the hardest one so far?",
+            "question_index": "1",
+            "next_question": {
+                "2": "That can be tricky. Every manager has their own style."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m getting used to working with a new manager.",
+                "I’m getting used to working with my new manager.",
+                "I’m getting used to working under a new manager.",
+                "I’m getting used to working under my new manager.",
+                "I’m getting used to a new manager’s work style.",
+                "I’m getting used to my new manager’s style.",
+                "I’m getting used to how my new manager works.",
+                "I’m getting used to the way my new manager works."
+            ]
+        },
+        "2": {
+            "question": "What's the hardest one so far?",
+            "question_index": "1",
+            "next_question": {
+                "3": "That can be tough. It'll get easier soon."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "The commute is longer than before, so I’m still getting used to it.",
+                "The commute is longer than before, so I’m getting used to it.",
+                "The commute is longer than before, so I’m still getting used to the longer commute.",
+                "The commute is longer than before, so I’m still getting used to that.",
+                "The commute takes more time now, so I’m still getting used to the longer commute.",
+                "The commute takes more time now, so I’m still getting used to it.",
+                "The commute takes more time now, so I’m still getting used to that."
+            ]
+        },
+        "3": {
+            "question": "That can be tricky. Every manager has their own style.",
+            "question_index": "2",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Exactly. But I’m slowly getting used to his way of working.",
+                "But I’m slowly getting used to his way of working.",
+                "Exactly. But I’m getting used to his way of working.",
+                "Exactly. But I’m getting used to his way of working slowly.",
+                "Exactly. But I’m slowly getting used to his working style.",
+                "Exactly. But I’m slowly getting used to his style of working.",
+                "Exactly. But I’m slowly getting used to his style of working on projects.",
+                "Exactly. But I’m slowly getting used to working with him.",
+                "Exactly. But I’m slowly getting used to how he works.",
+                "Exactly. But I’m slowly getting used to the way he works."
+            ]
+        },
+        "4": {
+            "question": "That can be tough. It'll get easier soon.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "True. I’m getting used to waking up earlier.",
+                "I’m getting used to waking up earlier.",
+                "True. I’m getting used to the earlier mornings.",
+                "True. I’m getting used to getting up earlier.",
+                "True. I’m getting used to starting my day earlier.",
+                "True. I’m getting used to waking up early.",
+                "True. I’m getting used to getting up early.",
+                "True. I’m getting used to starting my day early."
+            ]
+        }
+    }
+}

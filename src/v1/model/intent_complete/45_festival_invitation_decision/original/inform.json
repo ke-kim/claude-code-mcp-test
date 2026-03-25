@@ -1,0 +1,259 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "내일 열리는 페스티벌에 갈 수 있는 무료 표를 친구가 구해 왔어요. 페스티벌에 갈지 말지 고민하며 이유도 함께 말해 보세요.",
+            "title": "비슷하지만 다른 because VS. since"
+        },
+        "0": {
+            "is_mission": false,
+            "question": "I got free tickets for the festival tomorrow.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. That’s cool!\n좋다!"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "I'd like to go with you. How do you feel today?",
+            "mission": "미션 1\n오늘 어떤 이유로 몸이 피곤하거나 졸린지 말해 보세요.\n• 필수 사용 문법\n  - 접속사 because",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 오늘 운전을 3시간 했더니 너무 피곤하다.\n키워드: tired / drove for 3 hours\n\n2. 어젯밤에 잠을 잘 자지 못했더니 졸리다.\n키워드: sleepy / sleep well / last night"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "So, you will not go to the festival tomorrow?",
+            "mission": "미션 2\n내일 페스티벌에 갈지 말지 이유와 함께 답변해 보세요.\n• 필수 사용 문법\n  - 접속사 since",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. 페스티벌 진짜 좋아하니까, I’ll go.\n키워드: love / festivals\n\n2. 에너지가 많지 않으니까, I won’t go.\n키워드: have / much energy\n\n3. 결정을 잘 못하니까, I’ll think about it more.\n키워드: bad at deciding"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "That's a great choice!"
+        },
+        "4": {
+            "is_mission": false,
+            "question": "That's a shame. Then, we can go together next time!"
+        },
+        "5": {
+            "is_mission": false,
+            "question": "That's okay. Take your time and let me know."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "I got free tickets for the festival tomorrow."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "I got free tickets for the festival tomorrow.",
+            "question_index": "0",
+            "next_question": {
+                "1": "I'd like to go with you. How do you feel today?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That’s cool!",
+                "That’s nice!",
+                "That’s good!",
+                "That’s great!",
+                "That’s awesome!",
+                "That’s such good news!",
+                "That sounds amazing!",
+                "That sounds nice!",
+                "That sounds good!",
+                "That sounds great!",
+                "That sounds exciting!"
+            ]
+        },
+        "1": {
+            "question": "I'd like to go with you. How do you feel today?",
+            "question_index": "1",
+            "next_question": {
+                "2": "So, you will not go to the festival tomorrow?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m tired because I drove for 3 hours today.",
+                "I’m tired because I drove for 3 hours.",
+                "I’m tired because I spent three hours driving today.",
+                "I’m tired because I spent three hours driving.",
+                "I’m tired because I drove a lot today.",
+                "I’m tired because I drove a lot.",
+                "I’m so tired because I drove for 3 hours today.",
+                "I’m so tired because I drove for 3 hours.",
+                "I’m so tired because I spent three hours driving today.",
+                "I’m so tired because I spent three hours driving.",
+                "I’m so tired because I drove a lot today.",
+                "I’m so tired because I drove a lot.",
+                "I’m really tired because I drove for 3 hours today.",
+                "I’m really tired because I drove for 3 hours.",
+                "I’m really tired because I spent three hours driving today.",
+                "I’m really tired because I spent three hours driving.",
+                "I’m really tired because I drove a lot today.",
+                "I’m really tired because I drove a lot."
+            ]
+        },
+        "2": {
+            "question": "I'd like to go with you. How do you feel today?",
+            "question_index": "1",
+            "next_question": {
+                "2": "So, you will not go to the festival tomorrow?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m sleepy because I didn’t sleep well last night.",
+                "I’m sleepy because I didn’t get much sleep last night.",
+                "I’m sleepy because I stayed up too late last night.",
+                "I’m sleepy because I couldn’t sleep well last night.",
+                "I’m sleepy because I didn’t sleep well.",
+                "I’m sleepy because I didn’t get much sleep.",
+                "I’m sleepy because I stayed up too late.",
+                "I’m sleepy because I couldn’t sleep well.",
+                "I’m so sleepy because I didn’t get much sleep last night.",
+                "I’m so sleepy because I stayed up too late last night.",
+                "I’m so sleepy because I couldn’t sleep well last night.",
+                "I’m so sleepy because I didn’t sleep well.",
+                "I’m so sleepy because I didn’t get much sleep.",
+                "I’m so sleepy because I stayed up too late.",
+                "I’m so sleepy because I couldn’t sleep well.",
+                "I’m really sleepy because I didn’t get much sleep last night.",
+                "I’m really sleepy because I stayed up too late last night.",
+                "I’m really sleepy because I couldn’t sleep well last night.",
+                "I’m really sleepy because I didn’t sleep well.",
+                "I’m really sleepy because I didn’t get much sleep.",
+                "I’m really sleepy because I stayed up too late.",
+                "I’m really sleepy because I couldn’t sleep well."
+            ]
+        },
+        "3": {
+            "question": "So, you will not go to the festival tomorrow?",
+            "question_index": "2",
+            "next_question": {
+                "3": "That's a great choice!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Since I love festivals, I’ll go.",
+                "I’ll go since I love festivals.",
+                "Since I really like festivals, I’ll go.",
+                "Since I like festivals, I’ll go.",
+                "Since I like festivals so much, I’ll go.",
+                "Since I love festivals, I’ll go tomorrow.",
+                "Since I really like festivals, I’ll go tomorrow.",
+                "Since I like festivals, I’ll go tomorrow.",
+                "Since I like festivals so much, I’ll go tomorrow.",
+                "Since I love festivals, I’ll go to the festival tomorrow.",
+                "Since I really like festivals, I’ll go to the festival tomorrow.",
+                "Since I like festivals, I’ll go to the festival tomorrow.",
+                "Since I like festivals so much, I’ll go to the festival tomorrow.",
+                "Since I love festivals, I’ll go to the festival.",
+                "Since I really like festivals, I’ll go to the festival.",
+                "Since I like festivals, I’ll go to the festival.",
+                "Since I like festivals so much, I’ll go to the festival."
+            ]
+        },
+        "4": {
+            "question": "So, you will not go to the festival tomorrow?",
+            "question_index": "2",
+            "next_question": {
+                "4": "That's a shame. Then, we can go together next time!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Since I don’t have much energy, I won’t go.",
+                "I won’t go since I don’t have much energy.",
+                "Since I don’t have enough energy, I won’t go.",
+                "Since I don’t feel strong enough, I won’t go.",
+                "Since I don’t have much energy, I won’t go tomorrow.",
+                "Since I don’t have enough energy, I won’t go tomorrow.",
+                "Since I don’t feel strong enough, I won’t go tomorrow.",
+                "Since I don’t have much energy, I won’t go to the festival tomorrow.",
+                "Since I don’t have enough energy, I won’t go to the festival tomorrow.",
+                "Since I don’t feel strong enough, I won’t go to the festival tomorrow.",
+                "Since I don’t have much energy, I won’t go to the festival.",
+                "Since I don’t have enough energy, I won’t go to the festival.",
+                "Since I don’t feel strong enough, I won’t go to the festival."
+            ]
+        },
+        "5": {
+            "question": "So, you will not go to the festival tomorrow?",
+            "question_index": "2",
+            "next_question": {
+                "5": "That's okay. Take your time and let me know."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Since I’m bad at deciding, I’ll think about it more.",
+                "I’ll think about it more since I’m bad at deciding.",
+                "Since I’m not good at deciding, I’ll think about it more.",
+                "Since I can’t decide easily, I’ll think about it more.",
+                "Since I’m bad at deciding, I’ll think about it.",
+                "Since I’m not good at deciding, I’ll think about it.",
+                "Since I can’t decide easily, I’ll think about it.",
+                "Since I’m bad at deciding, I’ll take more time to think.",
+                "Since I’m not good at deciding, I’ll take more time to think.",
+                "Since I can’t decide easily, I’ll take more time to think."
+            ]
+        },
+        "6": {
+            "question": "That's a great choice!",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        },
+        "7": {
+            "question": "That's a shame. Then, we can go together next time!",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        },
+        "8": {
+            "question": "That's okay. Take your time and let me know.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        }
+    }
+}

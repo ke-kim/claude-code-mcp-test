@@ -1,0 +1,159 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+
+
+
+
+
+
+
+🟡 User: Do you remember when it was?
+(그게 언제였는지 기억나?) 유사 답변
+
+Do you know when it was?
+Can you tell me when it was?
+Are you sure when it was?
+Can you remember when it was?
+Do you still remember when it was?
+Do you remember when the hangout was?
+Do you know when the hangout was?
+Can you tell me when the hangout was?
+Are you sure when the hangout was?
+Can you remember when the hangout was?
+Do you still remember when the hangout was?
+
+
+
+
+
+
+
+🟡 User: I don’t remember where we went in Itaewon.
+(이태원에서 우리가 어디를 갔는지 기억이 잘 안 나.) 유사 답변
+
+I can’t remember where we went in Itaewon.
+I can’t remember where we went.
+I don’t remember where we went.
+I can’t even remember where we went.
+I’m not sure where we went.
+I have no idea where we went.
+I forget where we went.
+I don’t know where we went.
+I don’t remember exactly where we went.
+I still can’t remember where we went.
+I don’t remember where we went in Itaewon.
+I can’t even remember where we went in Itaewon.
+I’m not sure where we went in Itaewon.
+I have no idea where we went in Itaewon.
+I forget where we went in Itaewon.
+I don’t know where we went in Itaewon.
+I don’t remember exactly where we went in Itaewon.
+I still can’t remember where we went in Itaewon.
+I can’t remember where we visited in Itaewon.
+I don’t remember where we visited in Itaewon.
+I can’t even remember where we visited in Itaewon.
+I’m not sure where we visited in Itaewon.
+I have no idea where we visited in Itaewon.
+I forget where we visited in Itaewon.
+I don’t know where we visited in Itaewon.
+I don’t remember exactly where we visited in Itaewon.
+I still can’t remember where we visited in Itaewon.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+
+
+
+🟡 User: I don’t even remember what I ate yesterday.
+(내가 어제 뭘 먹었는지 기억조차 안 나.) 유사 답변
+
+I can’t even remember what I ate yesterday.
+I’m not even sure what I ate yesterday.
+I don’t even have any idea what I ate yesterday.
+I even forgot what I ate yesterday.
+I don’t even know what I ate yesterday.
+I don’t even remember what I had yesterday.
+I can’t even remember what I had yesterday.
+I’m not even sure what I had yesterday.
+I don’t even have any idea what I had yesterday.
+I even forgot what I had yesterday.
+I don’t even know what I had yesterday.
+
+
+
+
+
+
+
+🟡 User: I don’t even remember when we last met.
+(우리가 언제 마지막으로 만났는지 기억조차 안 나.) 유사 답변
+
+I can’t even remember when we last met.
+I’m not even sure when we last met.
+I don’t even have any idea when we last met.
+I even forgot when we last met.
+I don’t even know when we last met.
+I don’t even remember when I last saw you.
+I can’t even remember when I last saw you.
+I’m not even sure when I last saw you.
+I don’t even have any idea when I last saw you.
+I even forgot when I last saw you.
+I don’t even know when I last saw you.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+
+
+
+🟡 User: Let’s try to write a diary every day.
+(매일 일기를 쓰려고 해보자.) 유사 답변
+
+Let’s try to write a diary.
+Let’s write a diary every day.
+Let’s start writing a diary every day.
+Let’s try writing a diary every day.
+Let’s write what we did every day.
+Let’s make time to write a diary every day.
+Let’s write a short diary every day.
+
+
+
+
+
+
+
+🟡 User: Oh, right! Let’s try to write a diary every day.
+(오 맞다! 매일 일기를 쓰려고 해보자.) 유사 답변
+
+Oh, right! Let’s try to write a diary.
+Oh, right! Let’s write a diary every day.
+Oh, right! Let’s start writing a diary every day.
+Oh, right! Let’s try writing a diary every day.
+Oh, right! Let’s write what we did every day.
+Oh, right! Let’s make time to write a diary every day.
+Oh, right! Let’s write a short diary every day.
+Let’s try to write a diary every day.
+Let’s try to write a diary.
+Let’s write a diary every day.
+Let’s start writing a diary every day.
+Let’s try writing a diary every day.
+Let’s write what we did every day.
+Let’s make time to write a diary every day.
+Let’s write a short diary every day.
+Right! Let’s try to write a diary every day.
+Right! Let’s try to write a diary.
+Right! Let’s write a diary every day.
+Right! Let’s start writing a diary every day.
+Right! Let’s try writing a diary every day.
+Right! Let’s write what we did every day.
+Right! Let’s make time to write a diary every day.
+Right! Let’s write a short diary every day.

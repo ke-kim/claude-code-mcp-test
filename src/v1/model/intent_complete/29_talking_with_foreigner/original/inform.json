@@ -1,0 +1,271 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "한국에 여행 온 듯한 외국인이 지하철역에서 길을 잃은 것 같길래 방향을 알려준 직후에요. 스몰 톡을 나눠 보며 한국에서의 경험을 물어보세요.",
+            "title": "전에 여기 와보신 적 있으세요?"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "I'm traveling in Korea.",
+            "mission": "미션 1\n한국에 전에 와본 적이 있는지 또는 지하철을 타본 적이 있는지 질문해 보세요.\n• 필수 사용 문법\n  - Have you ever + p.p.(과거분사) ~?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 한국에 와본 적 있어요?\n키워드: been / to Korea\n\n2. 한국에서 지하철 타본 적 있어요?\n키워드: taken the subway"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "No, it's my first time.",
+            "mission": "미션 2\nK-Pop, 음식, 한복 등 한국 문화를 경험해 본 적이 있는지 질문해 보세요.\n• 필수 사용 문법\n  - Have you ever + p.p.(과거분사) ~?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 한국 음식 먹어본 적 있어요?\n키워드: tried / Korean food\n\n2. K-pop 들어본 적 있어요?\n키워드: listened to / K-pop\n\n3. 한복 입어본 적 있어요?\n키워드: tried on / a hanbok"
+        },
+        "2": {
+            "is_mission": false,
+            "question": "No, I've never tried Korean food!",
+            "guide": "아래 문장을 말해 보세요.\n\n1. You should try it. It’s so tasty!\n먹어봐야 해요. 정말 맛있어요!"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "No, I've never listened to K-pop!",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Give it a try. You might like it.\n한번 시도해 보세요. 좋아할지도 몰라요."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "No, I've never tried on a hanbok.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. You’ll feel like you’re in a K-drama.\n한국 드라마 속에 있는 기분이 들 거예요."
+        },
+        "5": {
+            "is_mission": false,
+            "question": "Thank you, I'll try it!"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "I'm traveling in Korea."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "I'm traveling in Korea.",
+            "question_index": "0",
+            "next_question": {
+                "1": "No, it's my first time."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Have you ever been to Korea?",
+                "Have you ever visited Korea?",
+                "Have you ever been in Korea?",
+                "Have you ever had a chance to come to Korea?",
+                "Have you ever come to Korea?",
+                "Have you ever experienced Korea?",
+                "Have you ever traveled to Korea?",
+                "Have you ever spent time in Korea?",
+                "Have you ever stayed in Korea?"
+            ]
+        },
+        "1": {
+            "question": "I'm traveling in Korea.",
+            "question_index": "0",
+            "next_question": {
+                "1": "No, it's my first time."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Have you ever taken the subway in Korea?",
+                "Have you ever ridden the Korean subway?",
+                "Have you ever experienced the Korean subway?",
+                "Have you ever used the Korean subway?",
+                "Have you ever taken the Korean subway?",
+                "Have you ever ridden the subway in Korea?",
+                "Have you ever used the subway in Korea?",
+                "Have you ever experienced the subway in Korea?"
+            ]
+        },
+        "2": {
+            "question": "No, it's my first time.",
+            "question_index": "1",
+            "next_question": {
+                "2": "No, I've never tried Korean food!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Have you ever tried Korean food?",
+                "Have you ever tried Korean dishes?",
+                "Have you ever eaten Korean dishes?",
+                "Have you ever eaten Korean food?",
+                "Have you ever experienced Korean dishes?",
+                "Have you ever experienced Korean food?",
+                "Have you ever tasted Korean dishes?",
+                "Have you ever tasted Korean food?",
+                "Have you ever enjoyed Korean dishes?",
+                "Have you ever enjoyed Korean food?",
+                "Have you ever had Korean dishes?",
+                "Have you ever had Korean food?",
+                "Have you ever had Korean dishes?",
+                "Have you ever had Korean food?"
+            ]
+        },
+        "3": {
+            "question": "No, it's my first time.",
+            "question_index": "1",
+            "next_question": {
+                "3": "No, I've never listened to K-pop!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Have you ever listened to K-pop?",
+                "Have you ever listened to K-pop songs?",
+                "Have you ever tried listening to K-pop?",
+                "Have you ever tried listening to K-pop songs?",
+                "Have you ever experienced K-pop?",
+                "Have you ever experienced K-pop songs?",
+                "Have you ever enjoyed K-pop?",
+                "Have you ever enjoyed K-pop songs?",
+                "Have you ever tried K-pop?",
+                "Have you ever tried K-pop songs?"
+            ]
+        },
+        "4": {
+            "question": "No, it's my first time.",
+            "question_index": "1",
+            "next_question": {
+                "4": "No, I've never tried on a hanbok."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Have you ever tried on a hanbok?",
+                "Have you ever worn a hanbok?",
+                "Have you ever tried wearing a hanbok?",
+                "Have you ever dressed in a hanbok?",
+                "Have you ever experienced wearing a hanbok?",
+                "Have you ever tried a hanbok?",
+                "Have you ever worn Korean traditional clothing?",
+                "Have you ever tried on Korean traditional clothing?",
+                "Have you ever had the chance to wear a hanbok?",
+                "Have you ever tried dressing in a hanbok?"
+            ]
+        },
+        "5": {
+            "question": "No, I've never tried Korean food!",
+            "question_index": "2",
+            "next_question": {
+                "5": "Thank you, I'll try it!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "You should try it. It’s so tasty!",
+                "You should try it. It’s really tasty!",
+                "You should try it. It’s delicious!",
+                "You should try it. It tastes nice!",
+                "You have to try it. It’s delicious!",
+                "You have to try it. It’s so tasty!",
+                "You have to try it. It’s really tasty!",
+                "You have to try it. It tastes nice!",
+                "Give it a try. It’s so tasty!",
+                "Give it a try. It’s really tasty!",
+                "Give it a try. It’s delicious!",
+                "Give it a try. It tastes nice!",
+                "Try some. It’s so tasty!",
+                "Try some. It’s really tasty!",
+                "Try some. It’s delicious!",
+                "Try some. It tastes nice!",
+                "You should try it.",
+                "It’s so tasty!"
+            ]
+        },
+        "6": {
+            "question": "No, I've never listened to K-pop!",
+            "question_index": "3",
+            "next_question": {
+                "5": "Thank you, I'll try it!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Give it a try. You might like it.",
+                "Give it a try. You might love it.",
+                "Give it a try. You might enjoy it.",
+                "You should listen to K-pop. You might like it.",
+                "You should listen to K-pop. You might love it.",
+                "You should listen to K-pop. You might enjoy it.",
+                "You should try K-pop. You might like it.",
+                "You should try K-pop. You might love it.",
+                "You should try K-pop. You might enjoy it.",
+                "Give it a listen. You might like it.",
+                "Give it a listen. You might love it.",
+                "Give it a listen. You might enjoy it.",
+                "Give it a try.",
+                "You might like it."
+            ]
+        },
+        "7": {
+            "question": "No, I've never tried on a hanbok.",
+            "question_index": "4",
+            "next_question": {
+                "5": "Thank you, I'll try it!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "You’ll feel like you’re in a K-drama.",
+                "You’ll feel like you’re in a Korean drama.",
+                "You’ll feel as if you are in a K-drama.",
+                "You’ll feel as if you are in a Korean drama.",
+                "You’ll feel like a character in a K-drama.",
+                "You’ll feel like a character in a Korean drama.",
+                "You’ll feel like you’re walking in a K-drama.",
+                "You’ll feel like you’re walking in a Korean drama.",
+                "You’ll feel like you just entered a K-drama scene.",
+                "You’ll feel like you just entered a Korean drama scene.",
+                "You’ll feel like you’re part of a K-drama.",
+                "You’ll feel like you’re part of a Korean drama.",
+                "You’ll feel like you’re in a scene from a K-drama.",
+                "You’ll feel like you’re in a scene from a Korean drama.",
+                "You’ll feel like a main character in a K-drama.",
+                "You’ll feel like a main character in a Korean drama."
+            ]
+        },
+        "8": {
+            "question": "Thank you, I'll try it!",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        }
+    }
+}

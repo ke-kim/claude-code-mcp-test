@@ -1,0 +1,109 @@
+첫 번째 턴 유사 답변
+ans1-1
+
+
+
+
+🟡 User: I’m good, thanks. How about you?
+(기분 답변 + 되묻기) 유사 답변
+
+I’m good. How about you?
+I’m doing well, thanks. How about you?
+I’m great, thanks. How about you?
+I’m fine, thanks. How about you?
+I’m okay, thanks. How about you?
+I’m good, thanks. And you?
+I’m doing well, thanks. And you?
+I’m great, thanks. And you?
+I’m fine, thanks. And you?
+I’m okay, thanks. And you?
+I’m good, thanks. How’s it going?
+I’m doing well, thanks. How’s it going?
+I’m great, thanks. How’s it going?
+I’m fine, thanks. How’s it going?
+I’m okay, thanks. How’s it going?
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+🟡 User: It’s been muggy since last week.
+(지난 주부터 후덥지근함) 유사 답변
+
+It’s been humid since last week.
+It’s been sticky since last week.
+It’s been quite muggy since last week.
+It’s been quite humid since last week.
+It’s been quite sticky since last week.
+It’s been really muggy since last week.
+It’s been really humid since last week.
+It’s been really sticky since last week.
+It’s been so muggy since last week.
+It’s been so humid since last week.
+It’s been so sticky since last week.
+
+
+
+
+🟡 User: It’s been freezing since last week.
+(지난 주부터 엄청 추움) 유사 답변
+
+It’s been cold since last week.
+It’s been quite freezing since last week.
+It’s been quite cold since last week.
+It’s been really freezing since last week.
+It’s been really cold since last week.
+It’s been so freezing since last week.
+It’s been so cold since last week.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+🟡 User: I’ve lived here since {year}.
+(~년도부터 여기서 살았음) 유사 답변
+
+I’ve been here since {year}.
+I’ve been in this area since {year}.
+I’ve been in this building since {year}.
+I’ve been in this town since {year}.
+I’ve lived in this area since {year}.
+I’ve lived in this building since {year}.
+I’ve lived in this town since {year}.
+
+
+
+
+🟡 User: I haven’t lived here for many years.
+(수년간 살지는 않음) 유사 답변
+
+I haven’t lived in this area for many years.
+I haven’t lived in this building for many years.
+I haven’t lived in this town for many years.
+I haven’t lived here for a long time.
+I haven’t lived in this area for a long time.
+I haven’t lived in this building for a long time.
+I haven’t lived in this town for a long time.
+I haven’t lived here for several years.
+I haven’t lived in this area for several years.
+I haven’t lived in this building for several years.
+I haven’t lived in this town for several years.
+네 번째 턴 유사 답변
+ans4-1
+
+
+
+
+🟡 User: Nice to meet you. I hope to see you again.
+(만나서 반가움 + 작별 인사) 유사 답변
+
+Nice to meet you. See you again.
+Nice to meet you. I hope to meet you again.
+Nice to meet you. Let’s meet again.
+Nice to meet you. See you next time.
+Nice to meet you.
+I hope to see you again.

@@ -1,0 +1,228 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "현대인들의 영원한 숙제인 영어 공부! 어려분은 영어 공부를 무슨 목적으로 그리고 어떻게 하고 있나요? 영어 공부에 관해 대화를 나눠보세요.",
+            "title": "나 살 빼려고 유산소 해."
+        },
+        "0": {
+            "is_mission": false,
+            "question": "Learning English isn't that easy, is it?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. It’s really hard.\n정말 어려워요."
+        },
+        "1": {
+            "is_mission": true,
+            "question": "What's your purpose for studying English?",
+            "mission": "미션 1\n영어 공부 목적이 무엇인지 말해 보세요.\n• 필수 사용 문법\n  - to부정사(to + 동사)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 나는 해외여행을 하기 위해 영어를 공부해요.\n키워드: abroad\n\n2. 나는 더 나은 직업을 얻기 위해 영어를 공부해요.\n키워드: a better job\n\n3. 나는 외국 친구들과 소통하기 위해 영어를 공부해요.\n키워드: communicate with / international friends"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "How do you usually study English?",
+            "mission": "미션 2\n보통 어떻게 영어 공부하는지 말해 보세요.\n• 필수 사용 문법\n  - to부정사(to + 동사)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 나는 독서 실력을 향상하기 위해 책을 읽어요.\n키워드: reading skills\n\n2. 나는 실제 대화를 이해하기 위해 자막 없이 영화를 봐요.\n키워드: without subtitles / real conversations\n\n3. 나는 빠른 피드백을 얻기 위해 보통 ChatGPT를 이용해요.\n키워드: quick feedback"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "I'm sure you'll do well if you keep practicing."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Learning English isn't that easy, is it?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Learning English isn't that easy, is it?",
+            "question_index": "0",
+            "next_question": {
+                "1": "What's your purpose for studying English?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It’s really hard.",
+                "It’s really tough.",
+                "It’s really difficult.",
+                "It’s so hard.",
+                "It’s so tough.",
+                "It’s so difficult.",
+                "It’s hard.",
+                "It’s tough.",
+                "It’s difficult."
+            ]
+        },
+        "1": {
+            "question": "What's your purpose for studying English?",
+            "question_index": "1",
+            "next_question": {
+                "2": "How do you usually study English?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I study English to travel abroad.",
+                "I study English to go abroad.",
+                "I study English to visit other countries.",
+                "I study English to explore other countries.",
+                "I study English to travel abroad easily.",
+                "I learn English to travel abroad.",
+                "I learn English to go abroad.",
+                "I learn English to visit other countries.",
+                "I learn English to explore other countries.",
+                "I learn English to travel abroad easily."
+            ]
+        },
+        "2": {
+            "question": "What's your purpose for studying English?",
+            "question_index": "1",
+            "next_question": {
+                "2": "How do you usually study English?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I study English to get a better job.",
+                "I study English to find a better job.",
+                "I study English to have a better job.",
+                "I learn English to get a better job.",
+                "I learn English to find a better job.",
+                "I learn English to have a better job."
+            ]
+        },
+        "3": {
+            "question": "What's your purpose for studying English?",
+            "question_index": "1",
+            "next_question": {
+                "2": "How do you usually study English?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I study English to communicate with international friends.",
+                "I study English to communicate with foreign friends.",
+                "I study English to communicate with friends from other countries.",
+                "I study English to talk with international friends.",
+                "I study English to talk with foreign friends.",
+                "I study English to talk with friends from other countries.",
+                "I learn English to communicate with international friends.",
+                "I learn English to communicate with foreign friends.",
+                "I learn English to communicate with friends from other countries.",
+                "I learn English to talk with international friends.",
+                "I learn English to talk with foreign friends.",
+                "I learn English to talk with friends from other countries."
+            ]
+        },
+        "4": {
+            "question": "How do you usually study English?",
+            "question_index": "2",
+            "next_question": {
+                "3": "I'm sure you'll do well if you keep practicing."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I read books to improve my reading skills.",
+                "I read books to develop my reading skills.",
+                "I read books to build my reading skills.",
+                "I read books to get better at reading.",
+                "I read books to practice reading.",
+                "I usually read books to improve my reading skills.",
+                "I usually read books to develop my reading skills.",
+                "I usually read books to build my reading skills.",
+                "I usually read books to get better at reading.",
+                "I usually read books to practice reading.",
+                "I read books to improve my English reading skills.",
+                "I read books to develop my English reading skills.",
+                "I read books to build my English reading skills.",
+                "I read books to get better at English reading.",
+                "I read books to practice English reading.",
+                "I usually read books to improve my English reading skills.",
+                "I usually read books to develop my English reading skills.",
+                "I usually read books to build my English reading skills.",
+                "I usually read books to get better at English reading.",
+                "I usually read books to practice English reading."
+            ]
+        },
+        "5": {
+            "question": "How do you usually study English?",
+            "question_index": "2",
+            "next_question": {
+                "3": "I'm sure you'll do well if you keep practicing."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I watch movies without subtitles to understand real conversations.",
+                "I watch movies without subtitles to understand natural conversations.",
+                "I watch movies without subtitles to understand English conversations.",
+                "I watch movies without subtitles to understand spoken English.",
+                "I usually watch movies without subtitles to understand real conversations.",
+                "I usually watch movies without subtitles to understand natural conversations.",
+                "I usually watch movies without subtitles to understand English conversations.",
+                "I usually watch movies without subtitles to understand spoken English."
+            ]
+        },
+        "6": {
+            "question": "How do you usually study English?",
+            "question_index": "2",
+            "next_question": {
+                "3": "I'm sure you'll do well if you keep practicing."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I usually use ChatGPT to get quick feedback.",
+                "I usually use ChatGPT to get feedback.",
+                "I usually use ChatGPT to get instant feedback.",
+                "I usually use ChatGPT to get feedback quickly.",
+                "I usually use ChatGPT to get feedback right away.",
+                "I usually use ChatGPT to get feedback in real time.",
+                "I use ChatGPT to get feedback.",
+                "I use ChatGPT to get quick feedback.",
+                "I use ChatGPT to get instant feedback.",
+                "I use ChatGPT to get feedback quickly.",
+                "I use ChatGPT to get feedback right away.",
+                "I use ChatGPT to get feedback in real time."
+            ]
+        },
+        "7": {
+            "question": "I'm sure you'll do well if you keep practicing.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        }
+    }
+}

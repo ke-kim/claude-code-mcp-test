@@ -1,0 +1,310 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "옷 가게에서 쇼핑 중이에요. 티셔츠의 디자인과 가격은 마음에 드는데 색상과 사이즈는 다른 것을 선택하려고 해요. 매장 직원과 대화를 나눠 보세요.",
+            "title": "그 하얀 게 나머지 저거보다 더 낫다."
+        },
+        "0": {
+            "is_mission": false,
+            "question": "Can I help you?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I’m just browsing.\n그냥 둘러보는 거예요."
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Feel free to look around.",
+            "mission": "미션\n다른 색상 혹은 사이즈의 티셔츠가 있는지 물어보세요.\n• 필수 사용 문법\n  - another",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 이 티셔츠 다른 색으로 있나요?\n키워드: Do you have / in another color\n\n2. 이 티셔츠 다른 사이즈로 있나요?\n키워드: Do you have / in another size"
+        },
+        "2": {
+            "is_mission": false,
+            "question": "Yes, we have two more colors. One is white and the other is navy.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. I’d like the navy one.\n저는 네이비 색 티셔츠가 좋아요.\n\n2. I like the design, but it’s not the color I want.\n디자인은 좋은데, 제가 원하는 색상이 아니에요."
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Yes, which size would you like?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. I’d like one size larger than this.\n이것보다 한 사이즈 큰 거면 좋겠어요.\n\n2. I’d like one size smaller than this.\n이것보다 한 사이즈 작은 거면 좋겠어요."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Okay. I'll bring it for you right away.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Thank you so much.\n정말 감사합니다."
+        },
+        "5": {
+            "is_mission": false,
+            "question": "I'm sorry, this is the only color left. All the other colors are sold out.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. That’s too bad. I’ll look around and come back later.\n아쉽네요. 둘러보고 나중에 다시 올게요."
+        },
+        "6": {
+            "is_mission": false,
+            "question": "Okay. I'll bring it for you right away.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Thank you so much.\n정말 감사합니다."
+        },
+        "7": {
+            "is_mission": false,
+            "question": "I'm sorry, the smaller sizes are all sold out.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. That’s too bad. I’ll look around and come back later.\n아쉽네요. 둘러보고 나중에 다시 올게요."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Can I help you?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Can I help you?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Feel free to look around."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m just browsing.",
+                "I’m just looking around.",
+                "I’m just looking, thanks.",
+                "I’m just having a look.",
+                "I’m just taking a look."
+            ]
+        },
+        "1": {
+            "question": "Feel free to look around.",
+            "question_index": "1",
+            "next_question": {
+                "2": "Yes, we have two more colors. One is white and the other is navy."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Do you have this T-shirt in another size?",
+                "Do you have this one in another size?",
+                "Do you have this in another size?",
+                "Do you have another size for this T-shirt?",
+                "Do you have another size for this one?",
+                "Do you have another size for this?",
+                "Is there another size available for this T-shirt?",
+                "Is there another size available for this one?",
+                "Is there another size available for this?",
+                "Is this T-shirt available in another size?",
+                "Is this one available in another size?",
+                "Is this available in another size?",
+                "Can I get this T-shirt in another size?",
+                "Can I get this one in another size?",
+                "Can I get this in another size?"
+            ]
+        },
+        "2": {
+            "question": "Feel free to look around.",
+            "question_index": "1",
+            "next_question": {
+                "3": "Yes, which size would you like?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Do you have this T-shirt in another size?",
+                "Do you have this one in another size?",
+                "Do you have this in another size?",
+                "Do you have another size for this T-shirt?",
+                "Do you have another size for this one?",
+                "Do you have another size for this?",
+                "Is there another size available for this T-shirt?",
+                "Is there another size available for this one?",
+                "Is there another size available for this?",
+                "Is this T-shirt available in another size?",
+                "Is this one available in another size?",
+                "Is this available in another size?",
+                "Can I get this T-shirt in another size?",
+                "Can I get this one in another size?",
+                "Can I get this in another size?"
+            ]
+        },
+        "3": {
+            "question": "Yes, we have two more colors. One is white and the other is navy.",
+            "question_index": "2",
+            "next_question": {
+                "4": "Okay. I'll bring it for you right away."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’d like the navy one.",
+                "I’d like the navy.",
+                "I’ll take the navy one.",
+                "I’ll go with the navy one.",
+                "I’ll pick the navy one.",
+                "I’ll get the navy one.",
+                "I’m going to take the navy one."
+            ]
+        },
+        "4": {
+            "question": "Yes, we have two more colors. One is white and the other is navy.",
+            "question_index": "2",
+            "next_question": {
+                "5": "I'm sorry, this is the only color left. All the other colors are sold out."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I like the design, but it’s not the color I want.",
+                "I like the design, but it isn’t the color I want.",
+                "I like the design, but this isn’t the color I want.",
+                "I like the design, but I’m looking for another color.",
+                "I like the design, but not this color.",
+                "I like the design, but it isn’t the color I’m looking for.",
+                "I like the design, but this color isn’t right for me.",
+                "I like the design, but I want it in a different color.",
+                "I like the design, but I want a different color.",
+                "I like the design, but this color doesn’t suit me.",
+                "I like the design, but I’d like it in another color."
+            ]
+        },
+        "5": {
+            "question": "Yes, which size would you like?",
+            "question_index": "3",
+            "next_question": {
+                "6": "Okay. I'll bring it for you right away."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’d like one size larger than this.",
+                "I’d like a size larger than this one.",
+                "I’d like a size larger than this.",
+                "I’d like a size bigger than this one.",
+                "I’d like a size bigger than this.",
+                "I’d like one size bigger.",
+                "I’d like one size larger.",
+                "I’d like a bigger size than this.",
+                "I’d like a larger size than this.",
+                "I’d like a bigger size than this one.",
+                "I’d like a larger size than this one.",
+                "I’d like one size up.",
+                "I’d like a size up from this."
+            ]
+        },
+        "6": {
+            "question": "Yes, which size would you like?",
+            "question_index": "3",
+            "next_question": {
+                "7": "I'm sorry, the smaller sizes are all sold out."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’d like one size smaller than this.",
+                "I’d like a size smaller than this one.",
+                "I’d like a size smaller than this.",
+                "I’d like one size smaller.",
+                "I’d like a smaller size than this.",
+                "I’d like a smaller size than this one.",
+                "I’d like one size down.",
+                "I’d like a size down from this."
+            ]
+        },
+        "7": {
+            "question": "Okay. I'll bring it for you right away.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Thank you so much.",
+                "Thanks a lot.",
+                "Thank you.",
+                "I appreciate it.",
+                "Thank you very much."
+            ]
+        },
+        "8": {
+            "question": "I'm sorry, this is the only color left. All the other colors are sold out.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That’s too bad. I’ll look around and come back later.",
+                "I’ll look around and come back later.",
+                "That’s too bad. I’ll come back later.",
+                "That’s too bad. I’ll have a look and come back later.",
+                "That’s too bad. I’ll check out other things and come back later.",
+                "That’s too bad. I’ll browse a bit and come back later.",
+                "Sorry, I’ll look around and come back later.",
+                "Sorry, I’ll come back later.",
+                "Sorry, I’ll have a look and come back later.",
+                "Sorry, I’ll check out other things and come back later.",
+                "Sorry, I’ll browse a bit and come back later."
+            ]
+        },
+        "9": {
+            "question": "Okay. I'll bring it for you right away.",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Thank you so much.",
+                "Thanks a lot.",
+                "Thank you.",
+                "I appreciate it.",
+                "Thank you very much."
+            ]
+        },
+        "10": {
+            "question": "I'm sorry, the smaller sizes are all sold out.",
+            "question_index": "7",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That’s too bad. I’ll look around and come back later.",
+                "I’ll look around and come back later.",
+                "That’s too bad. I’ll come back later.",
+                "That’s too bad. I’ll have a look and come back later.",
+                "That’s too bad. I’ll check out other things and come back later.",
+                "That’s too bad. I’ll browse a bit and come back later.",
+                "Sorry, I’ll look around and come back later.",
+                "Sorry, I’ll come back later.",
+                "Sorry, I’ll have a look and come back later.",
+                "Sorry, I’ll check out other things and come back later.",
+                "Sorry, I’ll browse a bit and come back later."
+            ]
+        }
+    }
+}

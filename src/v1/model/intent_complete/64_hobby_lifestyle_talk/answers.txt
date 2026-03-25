@@ -1,0 +1,192 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+
+
+
+
+
+
+
+🟡 User:   I like hiking, and there’s a mountain I often go to.  (나는 하이킹을 좋아하는데, 내가 자주 가는 산이 있어요. 라는 의미의 유사표현)
+
+I like hiking, and there’s a mountain I usually go to.
+I like hiking, and there’s a mountain I go to a lot.
+I like hiking, and there’s a mountain I like to go to.
+I like hiking, and there’s a mountain I sometimes go to.
+I like hiking, and there’s a mountain I love to go to.
+I like hiking, and there’s a mountain I enjoy going to.
+I love hiking, and there’s a mountain I often go to.
+I love hiking, and there’s a mountain I usually go to.
+I love hiking, and there’s a mountain I go to a lot.
+I love hiking, and there’s a mountain I like to go to.
+I love hiking, and there’s a mountain I sometimes go to.
+I love hiking, and there’s a mountain I love to go to.
+I love hiking, and there’s a mountain I enjoy going to.
+
+
+
+
+
+
+
+🟡 User:  I like exploring restaurants, and there are some places I often go to.  (나는 맛집 탐방을 좋아하는데, 내가 자주 가는 곳들이 있어요. 라는 의미의 유사표현)
+
+I like exploring restaurants, and there are some restaurants I often go to.
+I like exploring restaurants, and there are restaurants I often go to.
+I like exploring restaurants, and there are some places I go to a lot.
+I like exploring restaurants, and there are places I often go to.
+I like exploring restaurants, and there are some places I like to go to.
+I like exploring restaurants, and there are some places I enjoy going to.
+I like exploring restaurants, and there are some places I love to go to.
+I like exploring restaurants, and there are good places I like to go to.
+I love exploring restaurants, and there are some places I often go to.
+I love exploring restaurants, and there are some restaurants I often go to.
+I love exploring restaurants, and there are restaurants I often go to.
+I love exploring restaurants, and there are some places I go to a lot.
+I love exploring restaurants, and there are places I often go to.
+I love exploring restaurants, and there are some places I like to go to.
+I love exploring restaurants, and there are some places I enjoy going to.
+I love exploring restaurants, and there are some places I love to go to.
+I love exploring restaurants, and there are good places I like to go to.
+
+
+
+
+
+
+
+🟡 User: I like visiting art museums, and there are some museums I often go to.  (나는 미술관에 가는 것을 좋아하는데, 자주 가는 미술관들이 있어요. 라는 의미의 유사표현)
+
+I like visiting art museums, and there are museums I often go to.
+I like visiting art museums, and there are some museums I go to a lot.
+I like visiting art museums, and there are art museums I often go to.
+I like visiting art museums, and there are some art museums I often go to.
+I like visiting art museums, and there are some museums I like to go to.
+I like visiting art museums, and there are some museums I enjoy going to.
+I like visiting art museums, and there are some museums I love to go to.
+I like visiting art museums, and there are good museums I like to go to.
+I love visiting art museums, and there are some museums I often go to.
+I love visiting art museums, and there are museums I often go to.
+I love visiting art museums, and there are some museums I go to a lot.
+I love visiting art museums, and there are art museums I often go to.
+I love visiting art museums, and there are some art museums I often go to.
+I love visiting art museums, and there are some museums I like to go to.
+I love visiting art museums, and there are some museums I enjoy going to.
+I love visiting art museums, and there are some museums I love to go to.
+I love visiting art museums, and there are good museums I like to go to.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+
+
+
+🟡 User: There’s someone I go with, and he’s very experienced.  (같이 가는 사람이 있는데, 그는 경험이 많아요. 라는 의미의 유사표현)
+
+There’s someone I go with, and he knows a lot.
+There’s someone I go with, and he’s a pro.
+There’s someone I go with, and he’s really experienced.
+There’s someone I go with, and he’s so experienced.
+There’s someone I go with, and he’s experienced.
+There’s a friend I go with, and he’s very experienced.
+There’s a friend I go with, and he knows a lot.
+There’s a friend I go with, and he’s a pro.
+There’s a friend I go with, and he’s really experienced.
+There’s a friend I go with, and he’s so experienced.
+There’s a friend I go with, and he’s experienced.
+
+
+
+
+
+
+
+🟡 User:  There’s someone I go with, and he’s actually a YouTuber.  (같이 가는 사람이 있는데, 그는 사실 유튜버예요. 라는 의미의 유사표현)
+
+There’s someone I go with, and he’s a YouTuber.
+There’s someone I go with, and he runs a channel.
+There’s someone I go with, and he posts on YouTube.
+There’s a friend I go with, and he’s actually a YouTuber.
+There’s a friend I go with, and he’s a YouTuber.
+There’s a friend I go with, and he runs a channel.
+There’s a friend I go with, and he posts on YouTube.
+
+
+
+
+
+
+
+🟡 User:  There’s someone I go with, and she’s really into art.  (같이 가는 사람이 있는데, 그녀는 미술을 무척 좋아해요. 라는 의미의 유사표현)
+
+There’s someone I go with, and she loves art.
+There’s someone I go with, and she really enjoys art.
+There’s someone I go with, and she likes art very much.
+There’s someone I go with, and she knows art.
+There’s someone I go with, and she’s a big art fan.
+There’s a friend I go with, and she’s really into art.
+There’s a friend I go with, and she loves art.
+There’s a friend I go with, and she really enjoys art.
+There’s a friend I go with, and she likes art very much.
+There’s a friend I go with, and she knows art.
+There’s a friend I go with, and she’s a big art fan.
+
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+
+
+
+🟡 User: Yes, he really knows the mountain trails well.  (그래요, 그는 항상 가장 좋은 길을 알아요. 라는 의미의 유사표현)
+
+He really knows the mountain trails well.
+Yes, he knows the mountain trails well.
+Yes, he knows the mountain routes well.
+Yes, he really knows the mountain routes well.
+Yes, he’s really familiar with the mountain trails.
+Yes, he knows all the mountain trails well.
+Yes, he knows all the mountain routes well.
+Yes, he knows the mountain trails really well.
+Yes, he knows the mountain routes really well.
+
+
+
+
+
+
+
+🟡 User:  Yes, sometimes. I even appear in his videos.  (네, 가끔 그래요. 저는 그의 영상에 나오기도 해요! 라는 의미의 유사표현)
+
+I even appear in his videos.
+Yes, sometimes. I appear in his videos.
+Yes, sometimes. I even appear.
+Yes, sometimes. I’m in his videos.
+Yes, sometimes. I appear there.
+Yes, sometimes. I’m in those videos.
+Yes, sometimes. I appear too.
+
+
+
+
+
+
+
+🟡 User: Yeah, I learn a lot from her.  (네, 저는 그녀에게서 많은 걸 배워요. 라는 의미의 유사표현)
+
+I learn a lot from her.
+Yeah, I learn a lot.
+Yeah, I learn from her.
+Yeah, I get help from her.
+Yeah, I get help from her a lot.
+Yeah, she explains a lot.

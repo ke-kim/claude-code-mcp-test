@@ -1,0 +1,112 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ 
+
+
+
+
+
+
+🟡 User:  I couldn’t have made this without the recipe.
+(나 이거 레시피 없었으면 못 만들었어.) 유사 답변
+
+I couldn’t have baked this without the recipe.
+I couldn’t have made the pie without the recipe.
+I couldn’t have baked the pie without the recipe.
+I couldn’t have made the apple pie without the recipe.
+I couldn’t have baked the apple pie without the recipe.
+I couldn’t have made it without the recipe.
+I couldn’t have baked it without the recipe.
+I couldn’t have made this without the guide.
+I couldn’t have baked this without the guide.
+I couldn’t have made the pie without the guide.
+I couldn’t have baked the pie without the guide.
+I couldn’t have made the apple pie without the guide.
+I couldn’t have baked the apple pie without the guide.
+I couldn’t have made it without the guide.
+I couldn’t have baked it without the guide.
+ 
+
+
+
+
+
+
+🟡 User: I couldn’t have made this without your apples.
+(나 이거 너가 준 사과 없었으면 못 만들었어.) 유사 답변
+
+I couldn’t have baked this without your apples.
+I couldn’t have made the pie without your apples.
+I couldn’t have baked the pie without your apples.
+I couldn’t have made the apple pie without your apples.
+I couldn’t have baked the apple pie without your apples.
+I couldn’t have made it without your apples.
+I couldn’t have baked it without your apples.
+I couldn’t have made this without the apples from you.
+I couldn’t have baked this without the apples from you.
+I couldn’t have made the pie without the apples from you.
+I couldn’t have baked the pie without the apples from you.
+I couldn’t have made the apple pie without the apples from you.
+I couldn’t have baked the apple pie without the apples from you.
+I couldn’t have made it without the apples from you.
+I couldn’t have baked it without the apples from you.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+
+
+
+🟡 User: It was pretty difficult.
+(꽤 어려웠어.) 유사 답변
+
+It was hard.
+It was pretty hard.
+It was quite hard.
+It was not easy.
+It was difficult.
+It was quite difficult.
+
+
+
+
+
+
+
+🟡 User: It was easy since I followed the recipe.
+(레시피 따라하니까 쉬웠어.) 유사 답변
+
+It was simple since I followed the recipe.
+It was easy since I used the recipe.
+It was simple since I used the recipe.
+It was easy thanks to the recipe.
+It was simple thanks to the recipe.
+It was easy since I followed the guide.
+It was simple since I followed the guide.
+It was easy since I used the guide.
+It was simple since I used the guide.
+It was easy thanks to the guide.
+It was simple thanks to the guide.
+세 번째 턴 유사 답변
+ans3-1
+
+
+
+
+
+
+
+🟡 User: I couldn’t have made this without an oven.
+(오븐이 없었으면 이거 못 만들었을 거야.) 유사 답변
+
+I couldn’t have baked this without an oven.
+I couldn’t have made the pie without an oven.
+I couldn’t have baked the pie without an oven.
+I couldn’t have made the apple pie without an oven.
+I couldn’t have baked the apple pie without an oven.
+I couldn’t have made it without an oven.
+I couldn’t have baked it without an oven.

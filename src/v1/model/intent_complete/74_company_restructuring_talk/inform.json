@@ -1,0 +1,172 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "회사가 조직개편 또는 구조조정이 있을 거라는 소문으로 매우 어수선한 상황이에요. 걱정하는 회사 동료와 대화를 나눠보세요.",
+            "title": "내 말의 스펙트럼을 넓혀주는 ‘명사 덩어리’"
+        },
+        "0": {
+            "is_mission": false,
+            "question": "Why is the whole office so nervous and quiet today?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Didn’t you hear that?\n그거 못 들으셨나요?"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Hear what? Spit it out.",
+            "mission": "미션 1\n중요한 소식이 있을 예정이라고 말해 보세요.\n• 필수 사용 문법\n  - 명사 덩어리 (that + 주어 + 동사)",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. They say 중요한 소식이 있을 예정이라고\n키워드: there’s going to / big news"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Any idea what it's about?",
+            "mission": "미션 2\n조직개편 또는 구조조정이 있을 것 같다고 말해 보세요.\n• 필수 사용 문법\n  - 명사 덩어리 (that + 주어 + 동사)",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I think 회사가 큰 변화를 계획하고 있다고\n키워드: company / is planning / changes\n\n2. I heard 몇몇 직원이 일자리를 잃게 될 수도 있다고\n키워드: employees / might lose"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Do you think my team will be affected?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. It’s possible, but nothing is official yet.\n가능하지만, 어느 것도 아직 공식적인 것은 없어요."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "That sounds really serious.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I just hope our team will be okay.\n전 단지 우리 팀은 괜찮기를 바라요."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Why is the whole office so nervous and quiet today?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Why is the whole office so nervous and quiet today?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Hear what? Spit it out."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Didn’t you hear that?",
+                "Didn’t you hear?",
+                "Didn’t you get that?",
+                "You didn’t hear that?",
+                "You didn’t get that?"
+            ]
+        },
+        "1": {
+            "question": "Hear what? Spit it out.",
+            "question_index": "1",
+            "next_question": {
+                "2": "Any idea what it's about?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "They say that there’s going to be big news.",
+                "They say that big news is coming.",
+                "They say that there will be big news.",
+                "They say that there’s going to be important news.",
+                "They say that there’s going to be a big announcement.",
+                "They say that a big announcement is coming.",
+                "They say that the company will make a big announcement.",
+                "They say that they will make a big announcement.",
+                "They say that there will be a big announcement.",
+                "They say that there’s going to be an important announcement."
+            ]
+        },
+        "2": {
+            "question": "Any idea what it's about?",
+            "question_index": "2",
+            "next_question": {
+                "3": "Do you think my team will be affected?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I think that the company is planning big changes.",
+                "I think that the company is planning some big changes.",
+                "I think that the company will make big changes.",
+                "I think that the company is planning to make big changes.",
+                "I think that the company will make some big changes.",
+                "I think that the company is going to make big changes.",
+                "I think that the company will change some parts."
+            ]
+        },
+        "3": {
+            "question": "Any idea what it's about?",
+            "question_index": "2",
+            "next_question": {
+                "4": "That sounds really serious."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I heard that some employees might lose their jobs.",
+                "I heard that some employees will lose their jobs.",
+                "I heard that some workers will lose their jobs.",
+                "I heard that some employees might be fired.",
+                "I heard that some workers might be fired.",
+                "I heard that some employees could lose their jobs.",
+                "I heard that some workers could lose their jobs.",
+                "I heard that some employees may be fired.",
+                "I heard that some workers may be fired."
+            ]
+        },
+        "4": {
+            "question": "Do you think my team will be affected?",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It’s possible, but nothing is official yet.",
+                "It’s possible, but it’s not official yet.",
+                "It’s possible, but we don’t know for sure yet.",
+                "It’s possible, but nothing is decided yet.",
+                "It’s possible, but no official news yet."
+            ]
+        },
+        "5": {
+            "question": "That sounds really serious.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I just hope our team will be okay.",
+                "I just hope our team will be fine.",
+                "I just hope our team will be safe.",
+                "I just hope our team won’t be affected.",
+                "I just hope our team will be alright."
+            ]
+        }
+    }
+}

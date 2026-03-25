@@ -1,0 +1,171 @@
+첫 번째 턴 유사 답변
+ans1
+
+
+
+
+🟡 User: That's true. It’s autumn, but it’s still so hot. (맞아. 이미 가을인데 아직도 날씨가 뜨거워.라는 의미의 유사표현)
+
+It’s autumn, but it’s still so hot.
+It’s autumn, but it’s still hot.
+It’s autumn, but it’s hot.
+It’s autumn, but it’s so hot.
+It’s autumn, but it’s still very hot.
+It’s autumn, but it’s still really hot.
+That's true. It’s autumn, but it’s still hot.
+That's true. It’s autumn, but it’s hot.
+That's true. It’s autumn, but it’s so hot.
+That's true. It’s autumn, but it’s still very hot.
+That's true. It’s autumn, but it’s still really hot.
+That's true. It’s fall, but it’s still hot.
+That's true. It’s fall, but it’s hot.
+That's true. It’s fall, but it’s so hot.
+That's true. It’s fall, but it’s still very hot.
+That's true. It’s fall, but it’s still really hot.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+🟡 User: Yes, there was a flood in the Middle East although it is a desert area.
+(맞아, 중동은 사막인데 홍수가 났었어. 라는 의미의 유사표현)
+
+Yes, there was a flood in the Middle East although it’s a desert.
+Yes, there was a flood in the Middle East although it’s desert land.
+Yes, there was a flood in the Middle East although it’s dry.
+There was a flood in the Middle East although it is a desert area.
+There was a flood in the Middle East although it’s a desert.
+There was a flood in the Middle East although it’s desert land.
+There was a flood in the Middle East although it’s dry.
+Yes, although it is a desert area, there was a flood in the Middle East.
+Although it is a desert area, there was a flood in the Middle East.
+
+
+
+
+🟡 User: Yes, ski resorts in the Alps had no snow although it was winter.
+(맞아, 겨울이었는데 알프스에 있는 스키 리조트는 눈이 없었어.라는 의미의 유사표현)
+
+Yes, ski resorts had no snow although it was winter.
+Ski resorts in the Alps had no snow although it was winter.
+Ski resorts in the Alps had no snow although it was cold.
+Ski resorts had no snow although it was winter.
+Ski resorts had no snow although it was cold.
+Yes, although it was winter, ski resorts in the Alps had no snow.
+Although it was winter, ski resorts in the Alps had no snow.
+Yes, ski resorts in the Alps had no snow although it was cold.
+Yes, ski resorts in the Alps had little snow although it was cold.
+Yes, ski resorts in the Alps had little snow although it was winter.
+
+
+
+
+🟡 User: Yes, in Australia, they’re facing wildfires although it’s not summer yet.
+(맞아, 호주는 아직 여름도 아닌데 산불이 나고 있어. 라는 의미의 유사표현)
+
+Yes, they’re facing wildfires although it’s not summer yet.
+Yes, in Australia, they’re facing wildfires although it’s not summer.
+Yes, in Australia, they’re facing wildfires, although summer hasn’t come yet.
+Yes, in Australia, they’re facing wildfires, although summer hasn’t started yet.
+Yes, in Australia, although it’s not summer yet, they’re facing wildfires.
+In Australia, although it’s not summer yet, they’re facing wildfires.
+In Australia, they’re facing wildfires although it’s not summer yet.
+In Australia, they’re facing wildfires although it’s not summer.
+In Australia, they’re facing wildfires, although summer hasn’t come yet.
+In Australia, they’re facing wildfires, although summer hasn’t started yet.
+They’re facing wildfires although it’s not summer yet.
+They’re facing wildfires although it’s not summer.
+They’re facing wildfires, although summer hasn’t come yet.
+They’re facing wildfires, although summer hasn’t started yet.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+🟡  User: We should use clean energy even if it costs more.
+(비록 비용이 더 든다고 해도 청정 에너지를 써야 해. 라는 의미의 유사 표현)
+
+We should use clean energy, even if it’s expensive.
+We should use clean energy, even if it costs a lot.
+We must use clean energy, even if it costs more.
+We must use clean energy, even if it’s expensive.
+We must use clean energy, even if it costs a lot.
+We should use clean energy although it costs more.
+We should use clean energy, although it’s expensive.
+We should use clean energy, although it costs a lot.
+We must use clean energy, although it costs more.
+We must use clean energy, although it’s expensive.
+We must use clean energy, although it costs a lot.
+Even if it costs more, we should use clean energy.
+Although it costs more, we should use clean energy.
+
+
+
+
+🟡 User: We should use public transport more although it may not be convenient.
+(비록 불편하더라도 우리는 대중교통을 더 이용해야 해. 라는 의미의 유사표현)
+
+We should use public transport more although it’s not convenient.
+We should use public transport more although it’s not easy.
+We should use public transport more although it’s not comfortable.
+We must use public transport more although it’s not convenient.
+We must use public transport more although it’s not easy.
+We must use public transport more although it’s not comfortable.
+We should use public transport more even if it’s not convenient.
+We should use public transport more even if it’s not easy.
+We should use public transport more even if it’s not comfortable.
+We must use public transport more even if it’s not convenient.
+We must use public transport more even if it’s not easy.
+We must use public transport more even if it’s not comfortable.
+Although it may not be convenient, we should use public transport more.
+Even if it may not be convenient, we should use public transport more.
+
+
+
+
+🟡 User: The country should make strong laws although companies say no.
+(비록 회사들이 반대하더라도 국가가 강력한 법을 만들어야 해. 라는 의미의 유사표현
+
+The country should make strong laws although companies disagree.
+The country should make strong laws although companies resist.
+The country should make tough laws although companies say no.
+The country should make tough laws although companies disagree.
+The country should make tough laws although companies resist.
+The country must make strong laws although companies say no.
+The country must make strong laws although companies disagree.
+The country must make strong laws although companies resist.
+The country must make tough laws although companies say no.
+The country must make tough laws although companies disagree.
+The country must make tough laws although companies resist.
+The country should make strong laws even if companies say no.
+The country should make strong laws even if companies disagree.
+The country should make strong laws even if companies resist.
+The country should make tough laws even if companies say no.
+The country should make tough laws even if companies disagree.
+The country should make tough laws even if companies resist.
+The country must make strong laws even if companies say no.
+The country must make strong laws even if companies disagree.
+The country must make strong laws even if companies resist.
+The country must make tough laws even if companies say no.
+The country must make tough laws even if companies disagree.
+The country must make tough laws even if companies resist.
+Although companies say no, the country should make strong laws.
+Even if companies say no, the country should make strong laws.
+네 번째 턴 유사 답변
+ans4
+
+
+
+
+🟡 User: Every action matters.  (모든 행동이 중요해. 라는 의미의 유사표현)
+
+Every action counts.
+Every action is important.
+Every little action matters.
+Every little action counts.
+Every little action is important.
+Each action matters.
+Each action counts.
+Each action is important.

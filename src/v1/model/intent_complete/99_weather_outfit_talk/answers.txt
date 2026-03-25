@@ -1,0 +1,74 @@
+첫 번째 턴 유사 답변
+ans1-1
+ 
+
+
+
+
+
+
+🟡 User:  What do you think I should wear today?
+(나 오늘 뭐 입어야 될 거 같아?) 유사 답변
+
+What do you think I should wear?
+What do you think is good to wear today?
+What do you think is the best to wear today?
+What do you think I need to wear today?
+What do you think I should put on today?
+What do you think is good to put on today?
+What do you think is the best to put on today?
+What do you think I need to put on today?
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+
+
+
+🟡 User: Which do you think is better, a hoodie or a cardigan?
+(후드티랑 카디건 중에 뭐가 더 나은 것 같아?) 유사 답변
+
+Which one do you think is better, a hoodie or a cardigan?
+Which do you think I should wear, a hoodie or a cardigan?
+Which one do you think I should wear, a hoodie or a cardigan?
+Which do you think I should wear today, a hoodie or a cardigan?
+Which one do you think I should wear today, a hoodie or a cardigan?
+Which do you think is nicer, a hoodie or a cardigan?
+Which one do you think is nicer, a hoodie or a cardigan?
+
+
+
+
+
+
+
+🟡 User: Which do you think is better, a trench coat or a wool jacket?
+(트렌치 코트랑 울 자켓 중에 뭐가 더 나은 것 같아?) 유사 답변
+
+Which one do you think is better, a trench coat or a wool jacket?
+Which do you think I should wear, a trench coat or a wool jacket?
+Which one do you think I should wear, a trench coat or a wool jacket?
+Which do you think I should wear today, a trench coat or a wool jacket?
+Which one do you think I should wear today, a trench coat or a wool jacket?
+Which do you think is nicer, a trench coat or a wool jacket?
+Which one do you think is nicer, a trench coat or a wool jacket?
+세 번째 턴 유사 답변
+ans3-1
+
+
+
+
+
+
+
+🟡 User: Thanks for helping me choose.
+(고르는 거 도와줘서 고마워.) 유사 답변
+
+Thanks for helping me pick.
+Thanks for helping me decide.
+Thank you for helping me choose.
+Thank you for helping me pick.
+Thank you for helping me decide.

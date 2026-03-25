@@ -1,0 +1,253 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "주말에 사고 싶었던 물건을 구매했는지 또는 구매했으면 오프라인 또는 온라인으로 구매했는지에 관한 대화를 나눠 보세요.",
+            "title": "나 그거 일부러 그런 거 아니야."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Hey, did you go shopping last weekend?",
+            "mission": "미션 1\n상대의 질문에 주말에 쇼핑 하지 않았다고 답해 보세요. \n• 필수 사용 문법\n  - did not 또는 didn't",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 아니, 돈이 없었어.\n키워드: enough\n\n2. 아니, 갈 시간이 없었어.\n키워드: time to go"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Oh, so you didn't buy those shoes you wanted?",
+            "mission": "미션 2\n쇼핑과 관련하여 하지 않은(못한) 일에 대해 말해 보세요.\n\n2-1\n원하는 신발을 사지 않았다고 답해 보세요.\n• 필수 사용 문법\n  - did not 또는 didn't\n\n2-2\n아예 온라인 쇼핑을 하지 않았다고 답해 보세요.\n• 필수 사용 문법\n  - did not 또는 didn't\n\n2-3\n온라인 쇼핑을 하긴 했지만 좋은 것을 못봤다고 말해 보세요.\n• 필수 사용 문법\n  - did not 또는 didn't",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. 아니, 안 샀어. I’m waiting for a sale.\n키워드: buy"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Did you find anything online instead?",
+            "mission": "미션 2\n쇼핑과 관련하여 하지 않은(못한) 일에 대해 말해 보세요.\n\n2-1\n원하는 신발을 사지 않았다고 답해 보세요.\n• 필수 사용 문법\n  - did not 또는 didn't\n\n2-2\n아예 온라인 쇼핑을 하지 않았다고 답해 보세요.\n• 필수 사용 문법\n  - did not 또는 didn't\n\n2-3\n온라인 쇼핑을 하긴 했지만 좋은 것을 못봤다고 말해 보세요.\n• 필수 사용 문법\n  - did not 또는 didn't",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. 아니, 쳐다보지도 않았어.\n키워드: even look\n\n2. I just looked a little. But 특별한 건 못 봤어.\n키워드: anything good"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "When will you buy them then?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Maybe I will buy them next month.\n아마 다음 달에 살 것 같아.\n\n2. I’ll wait for the next sale.\n다음 세일을 기다릴 거야."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Do you shop online often?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. No, I prefer to go to stores.\n아니, 나는 매점에 가는 걸 선호해지.\n\n2. Yeah, but I didn't find anything good this time.\n맞아, 그런데 이번에는 좋은 게 없더라고."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Hey, did you go shopping last weekend?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Hey, did you go shopping last weekend?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Oh, so you didn't buy those shoes you wanted?"
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, I didn’t have enough money.",
+                "No, I didn’t have enough cash.",
+                "No, I didn’t have the money for it.",
+                "No, I didn’t have any extra money.",
+                "No, I didn’t have money to spend.",
+                "No, I didn’t have enough in my wallet.",
+                "No, I didn’t have enough for that."
+            ]
+        },
+        "1": {
+            "question": "Hey, did you go shopping last weekend?",
+            "question_index": "0",
+            "next_question": {
+                "2": "Did you find anything online instead?"
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-2",
+                "2-3"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, I didn’t have time to go.",
+                "No, I didn’t have the chance to go.",
+                "No, I didn’t have a free time.",
+                "No, I didn’t have time for that.",
+                "No, I didn’t have any spare time.",
+                "No, I didn’t have enough time.",
+                "No, I didn’t have time last weekend.",
+                "No, I didn’t have time to get there.",
+                "No, I didn’t have time to go shopping.",
+                "No, I didn’t have time to go shopping last weekend."
+            ]
+        },
+        "2": {
+            "question": "Oh, so you didn't buy those shoes you wanted?",
+            "question_index": "1",
+            "next_question": {
+                "3": "When will you buy them then?"
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, I didn’t buy them. I’m waiting for a sale.",
+                "No, I didn’t buy them. I’m waiting for a discount.",
+                "No, I didn’t buy them. I’ll buy them on sale.",
+                "No, I didn’t buy them. I’ll buy when they’re on sale."
+            ]
+        },
+        "3": {
+            "question": "Did you find anything online instead?",
+            "question_index": "2",
+            "next_question": {
+                "4": "Do you shop online often?"
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, I didn’t even look.",
+                "No, I didn’t even check.",
+                "No, I didn’t even try to find something.",
+                "No, I didn’t even take a look.",
+                "No, I didn’t even browse.",
+                "No, I didn’t even look around."
+            ]
+        },
+        "4": {
+            "question": "Did you find anything online instead?",
+            "question_index": "2",
+            "next_question": {
+                "4": "Do you shop online often?"
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-3"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I just looked a little. But I didn’t find anything good.",
+                "I didn’t find anything good.",
+                "I just browsed a little. But I didn’t find anything good.",
+                "I just looked a little. But I didn’t find anything special.",
+                "I just browsed a little. But I didn’t find anything special.",
+                "I just looked a little. But I didn’t find anything nice.",
+                "I just browsed a little. But I didn’t find anything nice.",
+                "I just looked a little. But I didn’t find anything great.",
+                "I just browsed a little. But I didn’t find anything great.",
+                "I just looked a little. But I didn’t find anything appealing.",
+                "I just browsed a little. But I didn’t find anything appealing."
+            ]
+        },
+        "5": {
+            "question": "When will you buy them then?",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Maybe I will buy them next month.",
+                "Probably I will buy them next month.",
+                "I think I will buy them next month.",
+                "I will buy them next month, maybe.",
+                "I guess I will buy them next month.",
+                "I might buy them next month.",
+                "I’ll probably buy them next month."
+            ]
+        },
+        "6": {
+            "question": "When will you buy them then?",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’ll wait for the next sale.",
+                "I’ll wait until the next sale.",
+                "I’ll wait until the next discount.",
+                "I’ll wait for the next discount.",
+                "I’ll wait until the price goes down.",
+                "I’ll wait until they’re on sale.",
+                "I’ll wait for a lower price."
+            ]
+        },
+        "7": {
+            "question": "Do you shop online often?",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, I prefer to go to stores.",
+                "No, I prefer to go to stores in person.",
+                "No, I prefer to go to physical stores.",
+                "No, I prefer to go to real stores.",
+                "No, I prefer real stores.",
+                "No, I prefer shopping in stores.",
+                "No, I prefer shopping in person.",
+                "No, I enjoy browsing in stores.",
+                "No, I prefer buying in stores.",
+                "No, I enjoy shopping at stores."
+            ]
+        },
+        "8": {
+            "question": "Do you shop online often?",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yeah, but I didn’t find anything good this time.",
+                "Yeah, but I didn’t find anything special this time.",
+                "Yeah, but I didn’t find anything nice this time.",
+                "Yeah, but I didn’t find anything great this time.",
+                "Yeah, but I didn’t find anything appealing this time."
+            ]
+        }
+    }
+}

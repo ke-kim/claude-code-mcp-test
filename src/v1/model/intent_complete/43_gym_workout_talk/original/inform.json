@@ -1,0 +1,219 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "요즘 헬스장에 가서 꾸준하게 운동을 하고 있어요. 운동의 목적과 운동을 하며 무엇을 하는지 묻는 친구의 질문에 답변해 보세요.",
+            "title": "나 아무것도 안 하고 그냥 집에 있었어."
+        },
+        "0": {
+            "is_mission": false,
+            "question": "Did you work out yesterday too?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Yes, I went to the gym.\n응, 헬스장 다녀왔어."
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Why do you work out so hard?",
+            "mission": "미션 1\n운동을 하는 목적을 말해 보세요.\n• 필수 사용 문법\n  - to부정사 (to + 동사)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 몸매 유지하려고 운동해.\n키워드: keep in shape\n\n2. 스트레스 해소하려고 운동해.\n키워드: relieve stress\n\n3. 근육 만들려고 운동해.\n키워드: build muscle"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Wow! Do you usually do something else when you work out?",
+            "mission": "미션 2\n운동을 하면서 동시에 하는 것들에 대해 말해 보세요.\n• 필수 사용 문법\n  - 현재분사(동사ing)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 보통 노래 들으면서 운동해.\n키워드: usually / listening to\n\n2. 보통 야구 경기 보면서 운동해.\n키워드: usually / watching baseball games\n\n3. 보통 운동에만 집중해서 해.\n키워드: usually / focusing only on / exercises"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Ah, I see. Keep going with your workouts!"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Did you work out yesterday too?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Did you work out yesterday too?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Why do you work out so hard?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, I went to the gym.",
+                "Yes, I went to the gym yesterday.",
+                "Yes, I hit the gym yesterday.",
+                "Yes, I went to the gym to work out yesterday.",
+                "Yes, I exercised at the gym yesterday.",
+                "Yes, I worked out at the gym yesterday.",
+                "Yes, I hit the gym.",
+                "Yes, I went to the gym to work out.",
+                "Yes, I exercised at the gym.",
+                "Yes, I worked out at the gym.",
+                "Yes, I worked out.",
+                "I went to the gym."
+            ]
+        },
+        "1": {
+            "question": "Why do you work out so hard?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Wow! Do you usually do something else when you work out?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I work out to keep in shape.",
+                "I exercise to keep in shape.",
+                "I exercise to stay in shape.",
+                "I work out to stay in shape.",
+                "I exercise to stay fit.",
+                "I work out to stay fit.",
+                "I exercise to keep fit.",
+                "I work out to keep fit.",
+                "I exercise to keep my body in shape.",
+                "I work out to keep my body in shape.",
+                "I exercise to stay in good shape.",
+                "I work out to stay in good shape.",
+                "I work out so hard to keep in shape."
+            ]
+        },
+        "2": {
+            "question": "Why do you work out so hard?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Wow! Do you usually do something else when you work out?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I work out to relieve stress.",
+                "I exercise to relieve stress.",
+                "I exercise to reduce stress.",
+                "I work out to reduce stress.",
+                "I exercise to get rid of stress.",
+                "I work out to get rid of stress.",
+                "I exercise to lower my stress.",
+                "I work out to lower my stress.",
+                "I exercise to manage stress.",
+                "I work out to manage stress.",
+                "I work out so hard to relieve stress."
+            ]
+        },
+        "3": {
+            "question": "Why do you work out so hard?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Wow! Do you usually do something else when you work out?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I work out to build muscle.",
+                "I exercise to build muscle.",
+                "I exercise to gain muscle.",
+                "I work out to gain muscle.",
+                "I work out to get stronger.",
+                "I exercise to get stronger.",
+                "I work out so hard to build muscle."
+            ]
+        },
+        "4": {
+            "question": "Wow! Do you usually do something else when you work out?",
+            "question_index": "2",
+            "next_question": {
+                "3": "Ah, I see. Keep going with your workouts!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I usually work out listening to music.",
+                "I usually exercise listening to music.",
+                "I exercise listening to music.",
+                "I work out listening to music.",
+                "I do my workout listening to music.",
+                "I usually do my workout listening to music."
+            ]
+        },
+        "5": {
+            "question": "Wow! Do you usually do something else when you work out?",
+            "question_index": "2",
+            "next_question": {
+                "3": "Ah, I see. Keep going with your workouts!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I usually work out watching baseball games.",
+                "I usually exercise watching baseball games.",
+                "I exercise watching baseball games.",
+                "I work out watching baseball games.",
+                "I do my workout watching baseball games.",
+                "I usually do my workout watching baseball games.",
+                "I usually exercise watching baseball.",
+                "I usually work out watching baseball.",
+                "I exercise watching baseball.",
+                "I work out watching baseball.",
+                "I do my workout watching baseball.",
+                "I usually do my workout watching baseball."
+            ]
+        },
+        "6": {
+            "question": "Wow! Do you usually do something else when you work out?",
+            "question_index": "2",
+            "next_question": {
+                "3": "Ah, I see. Keep going with your workouts!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I usually work out focusing only on my exercises.",
+                "I usually work out focusing only on the exercises.",
+                "I usually exercise focusing only on my exercises.",
+                "I exercise focusing only on my exercises.",
+                "I work out focusing only on my exercises.",
+                "I do my workout focusing only on my exercises.",
+                "I usually do my workout focusing only on my exercises."
+            ]
+        },
+        "7": {
+            "question": "Ah, I see. Keep going with your workouts!",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        }
+    }
+}

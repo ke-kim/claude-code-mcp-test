@@ -1,0 +1,207 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "지출을 너무 많이 해서 월급일이어도 출출하거나 했네요. 그런데 소비에 대해 후회하며 반성하는 대화를 나눠 보세요.",
+            "title": "차 가져오지 말걸…"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Happy payday! Any plans to treat yourself today?",
+            "mission": "미션 1\n돈을 이미 다 썼다고 말하며 과거에 하지 말았어야 할 소비 행위에 대한 후회를 표현해 보세요.\n• 필수 사용 문법\n  - shouldn’t have p.p.(과거분사)",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Honestly, I’m not in the mood to treat myself.\n솔직히, 나를 챙길 기분은 아니야."
+        },
+        "1": {
+            "is_mission": false,
+            "question": "Really? Why not? It's payday!",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I’m almost out of money. 온라인으로 너무 많은 것을 사지 말았어야 했는데.\n키워드: bought / so many things / online\n\n2. I’m almost out of money. 화장품에 돈을 너무 많이 쓰지 말았어야 했는데.\n키워드: spent / so much on\n\n3. I’m almost out of money. 게임 아이템에 돈을 낭비하지 말았어야 했는데.\n키워드: wasted / money on\n\n4. I’m almost out of money. 신용카드를 너무 많이 쓰지 말았어야 했는데.\n키워드: used / my credit card / too much"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Maybe you should make a spending plan.",
+            "mission": "미션 2\n생각 없이 돈을 쓴 것에 대해 후회한다고 말해 보세요.\n• 필수 사용 문법\n  - shouldn’t have p.p.(과거분사)",
+            "guide": "아래 문장을 말해 보세요.\n\n1. You’re right. 생각 없이 돈을 쓰지 말았어야 했어.\n키워드: spent / without thinking"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "I'm glad you realized that. You can start fresh next month.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. True. I’ll be more careful with my spending from now on.\n맞아. 앞으로는 지출에 좀 더 신중할 거야."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Happy payday! Any plans to treat yourself today?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Happy payday! Any plans to treat yourself today?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Really? Why not? It's payday!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Honestly, I’m not in the mood to treat myself.",
+                "Honestly, I don’t feel like treating myself.",
+                "Honestly, I’m not really feeling like treating myself.",
+                "Honestly, I’m not feeling like treating myself.",
+                "To be honest, I’m not in the mood to treat myself.",
+                "To be honest, I don’t feel like treating myself.",
+                "To be honest, I’m not really feeling like treating myself.",
+                "To be honest, I’m not feeling like treating myself."
+            ]
+        },
+        "1": {
+            "question": "Really? Why not? It's payday!",
+            "question_index": "1",
+            "next_question": {
+                "2": "Maybe you should make a spending plan."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m almost out of money. I shouldn’t have bought so many things online.",
+                "I’m almost out of money. I shouldn’t have bought so much online.",
+                "I’m almost out of money. I shouldn’t have shopped so much online.",
+                "I’m almost out of money. I shouldn’t have bought too much online.",
+                "I’m almost out of money. I shouldn’t have shopped too much online.",
+                "I’m almost out of money. I shouldn’t have ordered so many things online.",
+                "I’m almost out of money. I shouldn’t have spent so much online.",
+                "I’m almost out of money. I shouldn’t have spent too much online."
+            ]
+        },
+        "2": {
+            "question": "Really? Why not? It's payday!",
+            "question_index": "1",
+            "next_question": {
+                "2": "Maybe you should make a spending plan."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m almost out of money. I shouldn’t have spent so much on makeup.",
+                "I’m almost out of money. I shouldn’t have spent too much on makeup.",
+                "I’m almost out of money. I shouldn’t have wasted money on makeup.",
+                "I’m almost out of money. I shouldn’t have spent so much on cosmetics.",
+                "I’m almost out of money. I shouldn’t have bought a lot of makeup."
+            ]
+        },
+        "3": {
+            "question": "Really? Why not? It's payday!",
+            "question_index": "1",
+            "next_question": {
+                "2": "Maybe you should make a spending plan."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m almost out of money. I shouldn’t have wasted money on game items.",
+                "I’m almost out of money. I shouldn’t have wasted money on game.",
+                "I’m almost out of money. I shouldn’t have spent so much money on game items.",
+                "I’m almost out of money. I shouldn’t have bought so many game items.",
+                "I’m almost out of money. I shouldn’t have bought too many game items.",
+                "I’m almost out of money. I shouldn’t have spent so much on game coins.",
+                "I’m almost out of money. I shouldn’t have wasted money on game coins."
+            ]
+        },
+        "4": {
+            "question": "Really? Why not? It's payday!",
+            "question_index": "1",
+            "next_question": {
+                "2": "Maybe you should make a spending plan."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m almost out of money. I shouldn’t have used my credit card too much.",
+                "I’m almost out of money. I shouldn’t have used my card too much.",
+                "I’m almost out of money. I shouldn’t have used my credit card carelessly.",
+                "I’m almost out of money. I shouldn’t have used my credit card so much without thinking.",
+                "I’m almost out of money. I shouldn’t have used my credit card so much.",
+                "I’m almost out of money. I shouldn’t have used my card so much.",
+                "I’m almost out of money. I shouldn’t have used my credit card without thinking."
+            ]
+        },
+        "5": {
+            "question": "Maybe you should make a spending plan.",
+            "question_index": "2",
+            "next_question": {
+                "3": "I'm glad you realized that. You can start fresh next month."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "You’re right. I shouldn’t have spent without thinking.",
+                "You’re right. I shouldn’t have spent so much money.",
+                "You’re right. I shouldn’t have spent too much money.",
+                "You’re right. I shouldn’t have spent all my money.",
+                "You’re right. I shouldn’t have spent a lot of money.",
+                "You’re right. I shouldn’t have wasted money like that.",
+                "You’re right. I shouldn’t have spent money carelessly.",
+                "You’re right. I shouldn’t have used money without thinking.",
+                "You’re right. I shouldn’t have wasted money without thinking."
+            ]
+        },
+        "6": {
+            "question": "I'm glad you realized that. You can start fresh next month.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "True. I’ll be more careful with my spending from now on.",
+                "I’ll be more careful with my spending from now on.",
+                "True. I’ll be more careful with my spending.",
+                "True. I will be careful with my spending from now on.",
+                "True. I will spend money more carefully from now on.",
+                "True. I will not spend money carelessly from now on.",
+                "True. I will be careful with money from now on.",
+                "True. I will not waste money from now on.",
+                "True. I will spend money wisely from now on.",
+                "True. I will spend more carefully from now on.",
+                "True. I will spend carefully from now on."
+            ]
+        },
+        "7": {
+            "question": "END",
+            "question_index": "-2",
+            "next_question": {},
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        }
+    }
+}

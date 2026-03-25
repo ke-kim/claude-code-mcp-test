@@ -1,0 +1,98 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+
+
+
+
+
+
+
+🟡 User: Yeah, I should’ve bought some stocks earlier.
+(그래 맞아, 일찍 주식을 샀어야 했는데... 라는 의미의 유사표현)
+
+I should’ve bought some stocks earlier.
+Yeah, I should’ve bought stocks earlier.
+Yeah, I should’ve bought stocks before.
+Yeah, I should’ve bought stocks before.
+Yeah, I should’ve bought them before.
+Yeah, I should’ve bought them earlier.
+Yeah, I should’ve started buying stocks earlier.
+Yeah, I should’ve started earlier.
+Yeah, I should’ve bought some before.
+
+
+
+
+
+
+
+🟡 User: Yeah, I should’ve bought some coins earlier.
+(그래 맞아, 일찍 코인을 좀 샀어야 했는데... 라는 의미의 유사표현)
+
+I should’ve bought some coins earlier.
+Yeah, I should’ve bought coins earlier.
+Yeah, I should’ve bought coins before.
+Yeah, I should’ve bought coins before.
+Yeah, I should’ve started buying coins earlier.
+두 번째 턴 유사 답변
+ans2
+
+
+
+
+
+
+
+🟡 User:  I could’ve made some money too if I had tried earlier.
+(내가 일찍 시도해봤다면 나도 돈을 좀 벌 수 있었을텐데. 라는 의미의 유사표현)
+
+I could’ve made money too if I had tried earlier.
+I could’ve made money if I had tried earlier.
+I could’ve made some money if I had tried earlier.
+I could’ve earned money too if I had tried earlier.
+I could’ve earned some money too if I had tried earlier.
+I could’ve made some money too if I had started earlier.
+I could’ve made money too if I had started earlier.
+I could’ve made money if I had started earlier.
+I could’ve made some money if I had started earlier.
+I could’ve earned money too if I had started earlier.
+I could’ve earned some money too if I had started earlier.
+세 번째 턴 유사 답변
+ans3
+
+
+
+
+
+
+
+🟡 User:  True, I’ll start small this time.
+(맞아, 이번에는 작게 시작할 거야. 라는 의미의 유사표현)
+
+I’ll start small this time.
+True, I’ll begin with something small this time.
+True, I’ll start with a small amount this time.
+True, I’ll start small for now.
+True, I’ll keep it small this time.
+네 번째 턴 유사 답변
+ans4
+
+
+
+
+
+
+
+🟡 User:  I could’ve gotten some experience if I had tried earlier.
+(내가 일찍 시도해봤다면 경험을 쌓을 수 있었을 텐데. 라는 의미의 유사표현)
+
+I could’ve had some experience if I had tried earlier.
+I could’ve gained some experience if I had tried earlier.
+I could’ve learned something if I had tried earlier.
+I could’ve learned a lot if I had tried earlier.
+I could’ve gotten some experience if I had started earlier.
+I could’ve had some experience if I had started earlier.
+I could’ve gained some experience if I had started earlier.
+I could’ve learned something if I had started earlier.
+I could’ve learned a lot if I had started earlier.

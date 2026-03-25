@@ -1,0 +1,116 @@
+첫 번째 턴 유사 답변
+ans1-1
+
+
+
+
+
+
+
+🟡 User: Do you remember the restaurant you recommended last time?
+(너가 저번에 추천해줬던 식당 기억나?) 유사 답변
+
+Do you remember the restaurant that you recommended last time?
+Do you remember the restaurant which you recommended last time?
+Do you remember the restaurant that you recommended?
+Do you remember the restaurant which you recommended?
+Do you remember the place you recommended last time?
+Do you remember the restaurant you suggested last time?
+Do you remember the place you suggested last time?
+Do you remember the restaurant you recommended?
+Do you remember the place you recommended?
+Do you remember the restaurant you suggested?
+Do you remember the place you suggested?
+두 번째 턴 유사 답변
+ans2-1
+
+
+
+
+
+
+
+🟡 User: Yeah, I’m going to go there.
+(응, 거기 갈 예정이야.) 유사 답변
+
+I’m going to go there.
+Yeah, I’m going to go that restaurant.
+Yeah, I’ll go there.
+Yeah, I’ll go that restaurant.
+Yeah, I’ll visit there.
+Yeah, I’ll visit that restaurant.
+Yeah, I’m planning to go there.
+Yeah, I’m planning to go that restaurant.
+Yeah, I’m going to try there.
+Yeah, I’m going to try that restaurant.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+
+
+
+🟡 User: The pasta you recommended would be good.
+(너가 추천해준 파스타가 좋을 것 같아.) 유사 답변
+
+The pasta that you recommended would be good.
+The pasta which you recommended would be good.
+The pasta that you recommended would be great.
+The pasta which you recommended would be great.
+The pasta you recommended would be great.
+The pasta you suggested would be good.
+The pasta you suggested would be great.
+
+
+
+
+
+
+
+🟡 User: I will check the reviews people wrote.
+(사람들이 적은 리뷰를 확인해보려고.) 유사 답변
+
+I will check the reviews that people wrote.
+I will check the reviews which people wrote.
+I will read the reviews people wrote.
+I will look at the reviews people wrote.
+I will check the comments people wrote.
+I will read the comments people wrote.
+I will look at the comments people wrote.
+I will check the comments people left.
+I will read the comments people left.
+I will look at the comments people left.
+I will check the reviews people left.
+I will read the reviews people left.
+I will look at the reviews people left.
+
+
+
+
+
+
+
+🟡 User: I’d like to eat the dish I have never tried.
+(내가 시도해보지 않은 음식을 먹고 싶어.) 유사 답변
+
+I’d like to eat the dish that I have never tried.
+I’d like to eat the dish which I have never tried.
+I’d like to eat the food I have never tried.
+I’d like to eat the dish I haven’t tried.
+I’d like to eat the food I haven’t tried.
+I want to eat the dish I have never tried.
+I want to eat the food I have never tried.
+I want to eat the dish I haven’t tried.
+I want to eat the food I haven’t tried.
+I’d like to try the dish I have never eaten.
+I’d like to try the food I have never eaten.
+I’d like to try the dish I haven’t eaten.
+I’d like to try the food I haven’t eaten.
+I want to try the dish I have never eaten.
+I want to try the food I have never eaten.
+I want to try the dish I haven’t eaten.
+I want to try the food I haven’t eaten.

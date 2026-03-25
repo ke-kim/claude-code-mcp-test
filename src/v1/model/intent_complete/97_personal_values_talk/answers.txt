@@ -1,0 +1,200 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+ 
+
+
+
+
+
+
+🟡 User: I think it’s important to save money for the future.
+(미래를 위해 돈을 모으는 게 중요하다고 생각해.) 유사 답변
+
+I think it’s important to try to save money for the future.
+I think it’s important to save money for my future.
+I think it’s important to save money for a better future.
+I think it’s important to save money for later.
+I think it’s important to save some money for the future.
+I think it’s important to save some money for my future.
+I think it’s important to save some money for a better future.
+I think it’s important to save some money for later.
+ 
+
+
+
+
+
+
+🟡 User: I think it’s important to stay healthy.
+(건강을 유지하는 게 중요하다고 생각해.) 유사 답변
+
+I think it’s important to keep healthy.
+I think it’s important to take care of my health.
+I think it’s important to live a healthy life.
+I think it’s important to keep my body healthy.
+ 
+
+
+
+
+
+
+🟡 User: I think it’s important to enjoy today.
+(오늘을 즐기는 게 중요하다고 생각해.) 유사 답변
+
+I think it’s important to enjoy the day.
+I think it’s important to enjoy my day.
+I think it’s important to enjoy life.
+I think it’s important to enjoy every day.
+I think it’s important to enjoy every moment.
+I think it’s important to enjoy life every day.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+ans2-4
+ans2-5
+ans2-6
+
+
+
+
+
+
+
+🟡 User: Yes, but it’s hard to stop shopping.
+(응, 근데 쇼핑을 멈추는 게 어려워.) 유사 답변
+
+Yes, but it’s hard not to shop.
+Yes, but it’s hard to stop buying things.
+Yes, but it’s hard to control my shopping.
+Yes, but it’s hard to stop buying new things.
+Yes, but it’s hard to stop going shopping.
+Yes, but it’s difficult to stop shopping.
+Yes, but it’s difficult not to shop.
+Yes, but it’s difficult to stop buying things.
+Yes, but it’s difficult to control my shopping.
+Yes, but it’s difficult to stop buying new things.
+Yes, but it’s difficult to stop going shopping.
+
+
+
+
+
+
+
+🟡 User: Yes, but it's hard to stop eating out.
+(응, 근데 외식을 멈추는 게 어려워.) 유사 답변
+
+Yes, but it is hard to avoid eating out.
+Yes, but it is hard to quit eating out.
+Yes, but it is hard to stay away from eating out.
+Yes, but it is hard to stop myself from eating out.
+Yes, but it's difficult to stop eating out.
+Yes, but it is difficult to avoid eating out.
+Yes, but it is difficult to quit eating out.
+Yes, but it is difficult to stay away from eating out.
+Yes, but it is difficult to stop myself from eating out.
+
+
+
+
+
+
+
+🟡 User: Yes, but it’s hard to stop eating snacks.
+(응, 근데 간식 먹는 걸 멈추는 게 어려워.) 유사 답변
+
+Yes, but it’s hard to stop eating sweets.
+Yes, but it’s hard to stop eating unhealthy food.
+Yes, but it’s hard to stop eating treats.
+Yes, but it’s hard to avoid snacks.
+Yes, but it’s difficult to stop eating snacks.
+Yes, but it’s difficult to stop eating sweets.
+Yes, but it’s difficult to stop eating unhealthy food.
+Yes, but it’s difficult to stop eating treats.
+Yes, but it’s difficult to avoid snacks.
+
+
+
+
+
+
+
+🟡 User: Yes, but it’s hard to work out often.
+(응, 근데 자주 운동하는 게 어려워.) 유사 답변
+
+Yes, but it’s hard to exercise often.
+Yes, but it’s hard to exercise regularly.
+Yes, but it’s hard to work out regularly.
+Yes, but it’s hard to go to the gym often.
+Yes, but it’s hard to keep exercising.
+Yes, but it’s difficult to work out often.
+Yes, but it’s difficult to exercise often.
+Yes, but it’s difficult to exercise regularly.
+Yes, but it’s difficult to work out regularly.
+Yes, but it’s difficult to go to the gym often.
+Yes, but it’s difficult to keep exercising.
+
+
+
+
+
+
+
+🟡 User: Yes, but it’s hard to stop thinking about the future.
+(응, 근데 미래에 대한 생각을 멈추는 게 어려워.) 유사 답변
+
+Yes, but it’s hard to stop thinking about my future.
+Yes, but it’s hard to stop worrying about the future.
+Yes, but it’s hard to stop worrying about my future.
+Yes, but it’s hard to stop planning for the future.
+Yes, but it’s hard to stop planning for my future.
+Yes, but it’s difficult to stop thinking about the future.
+Yes, but it’s difficult to stop thinking about my future.
+Yes, but it’s difficult to stop worrying about the future.
+Yes, but it’s difficult to stop worrying about my future.
+Yes, but it’s difficult to stop planning for the future.
+Yes, but it’s difficult to stop planning for my future.
+
+
+
+
+
+
+
+🟡 User: Yes, but it’s hard to enjoy the little things.
+(응, 근데 작은 것들을 즐기는 게 어려워.) 유사 답변
+
+Yes, but it’s hard to enjoy the little things in life.
+Yes, but it’s hard to enjoy small things.
+Yes, but it’s hard to enjoy everyday things.
+Yes, but it’s hard to enjoy small moments.
+Yes, but it’s hard to enjoy everyday moments.
+Yes, but it’s difficult to enjoy the little things.
+Yes, but it’s difficult to enjoy the little things in life.
+Yes, but it’s difficult to enjoy small things.
+Yes, but it’s difficult to enjoy everyday things.
+Yes, but it’s difficult to enjoy small moments.
+Yes, but it’s difficult to enjoy everyday moments.
+세 번째 턴 유사 답변
+ans3-1
+
+
+
+
+
+
+
+🟡 User: Let’s try together!
+(같이 노력해보자!) 유사 답변
+
+Let’s try our best together!
+Let’s do our best together!
+Let’s do it together!
+We can try together.
+We can do it together.
+We can try our best together.
+We can do our best together.

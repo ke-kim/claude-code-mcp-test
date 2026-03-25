@@ -1,0 +1,168 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ 
+
+
+
+
+
+
+🟡 User: The tomato pizza looks more delicious than the basil pizza.
+(토마토 피자가 바질 피자보다 맛있어 보여.) 유사 답변
+
+The tomato pizza looks tastier than the basil pizza.
+The tomato pizza looks better than the basil pizza.
+The tomato pizza seems more delicious than the basil pizza.
+The tomato pizza seems tastier than the basil pizza.
+The tomato pizza seems better than the basil pizza.
+The tomato pizza looks more delicious than the basil one.
+The tomato pizza looks tastier than the basil one.
+The tomato pizza looks better than the basil one.
+The tomato pizza seems more delicious than the basil one.
+The tomato pizza seems tastier than the basil one.
+The tomato pizza seems better than the basil one.
+ 
+
+
+
+
+
+
+🟡 User: The basil pizza looks more delicious than the tomato pizza.
+(바질 피자가 토마토 피자보다 맛있어 보여.) 유사 답변
+
+The basil pizza looks tastier than the tomato pizza.
+The basil pizza looks better than the tomato pizza.
+The basil pizza seems more delicious than the tomato pizza.
+The basil pizza seems tastier than the tomato pizza.
+The basil pizza seems better than the tomato pizza.
+The basil pizza looks more delicious than the tomato one.
+The basil pizza looks tastier than the tomato one.
+The basil pizza looks better than the tomato one.
+The basil pizza seems more delicious than the tomato one.
+The basil pizza seems tastier than the tomato one.
+The basil pizza seems better than the tomato one.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+ans2-4
+
+
+
+
+
+
+
+🟡 User: That’s because the tomato pizza is bigger.
+(토마토 피자가 더 크니까.) 유사 답변
+
+That’s because the tomato pizza looks bigger.
+That’s because the tomato pizza seems bigger.
+That’s because the tomato pizza is larger.
+That’s because the tomato pizza looks larger.
+That’s because the tomato pizza seems larger.
+That’s because the tomato pizza is bigger than the basil pizza.
+That’s because the tomato pizza looks bigger than the basil pizza.
+That’s because the tomato pizza seems bigger than the basil pizza.
+That’s because the tomato pizza is larger than the basil pizza.
+That’s because the tomato pizza looks larger than the basil pizza.
+That’s because the tomato pizza seems larger than the basil pizza.
+
+
+
+
+
+
+
+🟡 User: That’s because the tomato pizza is more colorful. 
+(토마토 피자가 더 알록달록하니까.) 유사 답변
+
+That’s because the tomato pizza looks more colorful.
+That’s because the tomato pizza seems more colorful.
+That’s because the tomato pizza is prettier.
+That’s because the tomato pizza looks prettier.
+That’s because the tomato pizza seems prettier.
+That’s because the tomato pizza is more colorful than the basil pizza.
+That’s because the tomato pizza looks more colorful than the basil pizza.
+That’s because the tomato pizza seems more colorful than the basil pizza.
+That’s because the tomato pizza is prettier than the basil pizza.
+That’s because the tomato pizza looks prettier than the basil pizza.
+That’s because the tomato pizza seems prettier than the basil pizza.
+
+
+
+
+
+
+
+🟡 User: That’s because the basil pizza looks healthier.
+(바질 피자가 더 건강해 보이니까) 유사 답변
+
+That’s because the basil pizza seems healthier.
+That’s because the basil pizza is healthier.
+That’s because the basil pizza seems a bit healthier.
+That’s because the basil pizza looks a bit healthier.
+That’s because the basil pizza is a bit healthier.
+That’s because the basil pizza seems healthier than the tomato pizza.
+That’s because the basil pizza looks healthier than the tomato pizza.
+That’s because the basil pizza is healthier than the tomato pizza.
+That’s because the basil pizza seems a bit healthier than the tomato pizza.
+That’s because the basil pizza looks a bit healthier than the tomato pizza.
+That’s because the basil pizza is a bit healthier than the tomato pizza.
+
+
+
+
+
+
+
+🟡 User: That’s because the basil pizza looks fresher.
+(바질 피자가 더 신선해 보이니까.) 유사 답변
+
+That’s because the pizza with basil looks fresher.
+That’s because the basil pizza seems fresher.
+That’s because the pizza with basil seems fresher.
+That’s because the pizza with basil looks fresher than the other.
+That’s because the pizza with basil looks fresher than the other one.
+That’s because the one with basil looks fresher than the other.
+That’s because the one with basil looks fresher than the other one.
+That’s because the basil topping looks fresher.
+That’s because the basil topping seems fresher.
+That’s because the basil pizza looks fresher than the tomato pizza.
+That’s because the basil pizza seems fresher than the tomato pizza.
+Because the pizza with basil looks fresher.
+Because the basil pizza seems fresher.
+Because the pizza with basil seems fresher.
+Because the pizza with basil looks fresher than the other.
+Because the pizza with basil looks fresher than the other one.
+Because the one with basil looks fresher than the other.
+Because the one with basil looks fresher than the other one.
+Because the basil topping looks fresher.
+Because the basil topping seems fresher.
+Because the basil pizza looks fresher than the tomato pizza.
+Because the basil pizza seems fresher than the tomato pizza.
+세 번째 턴 유사 답변
+ans3-1
+
+
+
+
+
+
+
+🟡 User: I’ll give it a try now.
+(지금 먹어볼게.) 유사 답변
+
+I’m going to try it now.
+I’ll try it now.
+I’ll taste it now.
+Let’s try it now.
+Let’s taste it now.
+I’ll give them a try now.
+I’m going to try them now.
+I’ll try them now.
+I’ll taste them now.
+Let’s try them now.
+Let’s taste them now.

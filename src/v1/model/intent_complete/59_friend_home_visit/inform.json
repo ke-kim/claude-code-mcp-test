@@ -1,0 +1,137 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "친한 친구가 집으로 놀러 온 상황이에요. 집의 상태에 관해 이야기하고, 방을 보여주며 이런저런 대화를 나눠 보세요.",
+            "title": "너무 바쁜 우리… 무언가를 ‘할’ 시간이 없어요."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Your home is little messy. What happened to you? ",
+            "mission": "미션 1\n집이 왜 지저분하냐는 질문에 청소할 시간이 없었다고 말해 보세요.\n• 필수 사용 문법\n  - 명사 + to부정사 (time + to + 동사)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 집을 청소할 시간이 없었어.\n키워드: didn’t have / clean the house\n\n2. 요즘 집에 머무는 시간이 없어.\n키워드: don’t have / stay at home / these days"
+        },
+        "1": {
+            "is_mission": false,
+            "question": "Well, my house is messy too.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Let’s go to my room.\n내 방으로 가자."
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Oh, the desk is a mess with books!",
+            "mission": "미션 2\n책상 위에 치우지 않은 책이 왜이리 많은지 말해 보세요.\n• 필수 사용 문법\n  - 명사 + to부정사 (time + to + 동사)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 요즘 읽을 시간이 없어.\n키워드: didn't have time / read / these days\n\n2. 책을 치울 시간이 없었어.\n키워드: didn't have time / put away"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Your home is little messy. What happened to you? "
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Your home is little messy. What happened to you? ",
+            "question_index": "0",
+            "next_question": {
+                "1": "Well, my house is messy too."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I didn’t have time to clean the house.",
+                "I didn’t have time to clean my house.",
+                "I didn’t have time to tidy the house.",
+                "I didn’t have time to tidy my house.",
+                "I didn’t have time to do the cleaning.",
+                "I didn’t have time to clean up the house.",
+                "I didn’t have time to clean up my house.",
+                "I didn’t have time to do housework."
+            ]
+        },
+        "1": {
+            "question": "Your home is little messy. What happened to you? ",
+            "question_index": "0",
+            "next_question": {
+                "1": "Well, my house is messy too."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I don’t have time to stay at home these days.",
+                "I don’t have time to be at home these days.",
+                "I don’t have time to rest at home these days.",
+                "I don’t have time to relax at home these days.",
+                "I don’t have time to stay in the house these days.",
+                "I don’t have time to stay in my house these days.",
+                "I don’t have time to spend time at home these days."
+            ]
+        },
+        "2": {
+            "question": "Well, my house is messy too.",
+            "question_index": "1",
+            "next_question": {
+                "2": "Oh, the desk is a mess with books!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Let’s go to my room.",
+                "Come to my room.",
+                "Let’s go into my room.",
+                "Follow me to my room."
+            ]
+        },
+        "3": {
+            "question": "Oh, the desk is a mess with books!",
+            "question_index": "2",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I don’t have time to read these days.",
+                "I don’t have time to read.",
+                "I don’t have time to read books.",
+                "I don’t have time to read books these days."
+            ]
+        },
+        "4": {
+            "question": "Oh, the desk is a mess with books!",
+            "question_index": "2",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I didn’t have time to put the books away.",
+                "I didn’t have time to put them away.",
+                "I didn’t have time to tidy the books.",
+                "I didn’t have time to organize the books."
+            ]
+        }
+    }
+}

@@ -1,0 +1,248 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "레스토랑에 방문하여 음식을 주문하려고 해요. 스테이크를 주문하고, 고기의 굽기 정도를 묻는 점원의 질문에 대답해 보세요.",
+            "title": "저 2명 저녁 예약하고 싶어요."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "May I take your order?",
+            "mission": "미션 1\n스테이크 또는 추천받은 메뉴로 주문하겠다고 말해 보세요.\n• 필수 사용 문법\n  - would like to (동사)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 스테이크로 할게요.\n키워드: a steak\n\n2. 추천해 주시는 걸로 주문할게요.\n키워드: order / what you recommend"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "How would you like your steak cooked?",
+            "mission": "미션 2\n직원에게 원하는 정도의 굽기에 대해 답변해 보세요.\n• 필수 사용 문법\n  - would like it (형용사)",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 저는 {익힘 정도}로 주세요.\n키워드: rare, well-done 등 익힘 정도 관련 표현"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Sure! I recommend our steak. How would you like it cooked?",
+            "mission": "미션 2\n직원에게 원하는 정도의 굽기에 대해 답변해 보세요.\n• 필수 사용 문법\n  - would like it (형용사)",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 저는 {익힘 정도}로 주세요.\n키워드: rare, well-done 등 익힘 정도 관련 표현"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Would you like some wine with your meal?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. I’d like a glass of red wine, please.\n레드 와인 한 잔 주세요.\n\n2. I’ll think about it.\n좀 생각해볼게요.\n\n3. No, thank you. I’ll skip the wine.\n아니요, 괜찮아요. 와인 안 마실게요."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Certainly. Your wine will be served shortly, thank you."
+        },
+        "5": {
+            "is_mission": false,
+            "question": "Certainly. Your meal will be served shortly, thank you."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "May I take your order?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "May I take your order?",
+            "question_index": "0",
+            "next_question": {
+                "1": "How would you like your steak cooked?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I'd like to get a steak.",
+                "I would like to get a steak, please.",
+                "I would like to get a steak today.",
+                "I would like to get this steak.",
+                "I would like to get this steak, please.",
+                "I would like to get the steak.",
+                "I would like to get the steak, please.",
+                "I would like a steak.",
+                "I would like a steak, please.",
+                "I would like a steak today.",
+                "I would like this steak.",
+                "I would like this steak, please.",
+                "I would like the steak.",
+                "I would like the steak, please.",
+                "I would like to have a steak.",
+                "I would like to have a steak, please.",
+                "I would like to have a steak today.",
+                "I would like to have this steak.",
+                "I would like to have this steak, please.",
+                "I would like to have the steak.",
+                "I would like to have the steak, please.",
+                "I would like to order a steak.",
+                "I would like to order a steak, please.",
+                "I would like to order a steak today.",
+                "I would like to order this steak.",
+                "I would like to order this steak, please.",
+                "I would like to order the steak.",
+                "I would like to order the steak, please.",
+                "I would like to try a steak.",
+                "I would like to try a steak, please",
+                "I would like to try a steak today.",
+                "I would like to try this steak.",
+                "I would like to try this steak, please.",
+                "I would like to try the steak.",
+                "I would like to try the steak, please."
+            ]
+        },
+        "1": {
+            "question": "May I take your order?",
+            "question_index": "0",
+            "next_question": {
+                "2": "Sure! I recommend our steak. How would you like it cooked?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’d like to order what you recommend.",
+                "I would like to try what you recommend.",
+                "I would like to eat what you recommend.",
+                "I would like to have what you recommend.",
+                "I would like to go with your recommendation.",
+                "I would like to choose what you recommend.",
+                "I would like to take your recommendation.",
+                "I would like to follow your recommendation."
+            ]
+        },
+        "2": {
+            "question": "How would you like your steak cooked?",
+            "question_index": "1",
+            "next_question": {
+                "3": "Would you like some wine with your meal?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                "[doneness of steak]"
+            ],
+            "answers": [
+                "I’d like it [doneness of steak].",
+                "I’d like it [doneness of steak].",
+                "I’d like the steak [doneness of steak].",
+                "I’d like this steak [doneness of steak].",
+                "I’d like a steak [doneness of steak].",
+                "I’d like my steak [doneness of steak]."
+            ]
+        },
+        "3": {
+            "question": "Sure! I recommend our steak. How would you like it cooked?",
+            "question_index": "2",
+            "next_question": {
+                "3": "Would you like some wine with your meal?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                "[doneness of steak]"
+            ],
+            "answers": [
+                "I’d like it [doneness of steak].",
+                "I’d like it [doneness of steak].",
+                "I’d like the steak [doneness of steak].",
+                "I’d like this steak [doneness of steak].",
+                "I’d like a steak [doneness of steak].",
+                "I’d like my steak [doneness of steak]."
+            ]
+        },
+        "4": {
+            "question": "Would you like some wine with your meal?",
+            "question_index": "3",
+            "next_question": {
+                "4": "Certainly. Your wine will be served shortly, thank you."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’d like a glass of red wine, please.",
+                "I’d like some red wine, please.",
+                "I’d like some red wine, thank you.",
+                "I’d like some red wine.",
+                "I’d like one glass of red wine, please.",
+                "I’d like one glass of red wine, thank you.",
+                "I’d like one glass of red wine.",
+                "I’d like a glass of red wine, thank you.",
+                "I’d like a glass of red wine."
+            ]
+        },
+        "5": {
+            "question": "Would you like some wine with your meal?",
+            "question_index": "3",
+            "next_question": {
+                "5": "Certainly. Your meal will be served shortly, thank you."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’ll think about it.",
+                "I’ll have it later, thank you.",
+                "I’m good for now, maybe later.",
+                "I’ll decide in a moment.",
+                "I need a little time to think.",
+                "I’ll decide soon, thank you.",
+                "I’ll think about it, thank you."
+            ]
+        },
+        "6": {
+            "question": "Would you like some wine with your meal?",
+            "question_index": "3",
+            "next_question": {
+                "5": "Certainly. Your meal will be served shortly, thank you."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, thank you. I’ll skip the wine.",
+                "No, thank you. I’ll skip it.",
+                "No, thank you. I don’t feel like wine.",
+                "No, thank you. I won’t drink wine.",
+                "No, thank you. I’m okay, thanks.",
+                "No, thank you.",
+                "I’ll skip the wine."
+            ]
+        },
+        "7": {
+            "question": "Certainly. Your wine will be served shortly, thank you.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        },
+        "8": {
+            "question": "Certainly. Your meal will be served shortly, thank you.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        }
+    }
+}

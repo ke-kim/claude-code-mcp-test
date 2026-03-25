@@ -1,0 +1,264 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+ans1-4
+
+
+
+
+
+
+
+🟡 User:: Hi, I’d like to change the date of my stay.
+(저는 숙박 날짜를 변경하고 싶어요. 라는 의미의 유사표현)
+
+Hi, I’d like to change my booking date.
+Hi, I’d like to change my reservation date.
+Hi, I’d like to change the check-in date.
+Hi, I’d like to change the date I booked.
+
+
+
+
+
+
+
+🟡 User:: Hi, I’d like to change my room type if possible.
+(가능하다면 방 종류를 바꾸고 싶어요. 라는 의미의 유사표현)
+
+Hi, I’d like to change my room.
+Hi, I’d like to change the type of my room.
+Hi, I’d like to change my room type.
+Hi, I’d like to change to a different room.
+Hi, I’d like to change to another room type.
+Hi, I’d like to change my room if possible.
+Hi, I’d like to change the type of my room if possible.
+Hi, I’d like to change to a different room if possible.
+Hi, I’d like to change to another room type if possible.
+
+
+
+
+
+
+
+🟡 User:: Hi, I’d like to cancel my reservation for this weekend.
+(저는 이번 주말 예약을 취소하고 싶어요. 라는 의미의 유사표현)
+
+Hi, I’d like to cancel my booking for this weekend.
+Hi, I’d like to cancel my stay for this weekend.
+Hi, I’d like to cancel the booking for this weekend.
+Hi, I’d like to cancel my weekend reservation.
+Hi, I’d like to cancel this weekend reservation.
+Hi, I’d like to cancel the reservation for this weekend.
+
+
+
+
+
+
+
+🟡 User:: Hi, I’d like to cancel my stay for tomorrow.
+(저는 내일 숙박을 취소하고 싶어요. 라는 의미의 유사표현)
+
+Hi, I’d like to cancel my booking for tomorrow.
+Hi, I’d like to cancel the booking for tomorrow.
+Hi, I’d like to cancel my reservation for tomorrow.
+Hi, I’d like to cancel the reservation for tomorrow.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+ans2-4
+
+
+
+
+
+
+
+🟡 User::   I’m wondering if I can switch my stay to next Friday.
+
+I’m wondering if I can switch my reservation to next Friday.
+I’m wondering if I can switch the reservation to next Friday.
+I’m wondering if I can switch my booking to next Friday.
+I’m wondering if I can switch the booking to next Friday.
+I’m wondering if I can change my stay to next Friday.
+I’m wondering if I can change my reservation to next Friday.
+I’m wondering if I can change the reservation to next Friday.
+I’m wondering if I can change my booking to next Friday.
+I’m wondering if I can change the booking to next Friday.
+
+
+
+
+
+
+
+🟡 User:: I’m wondering if I can change from a standard room to a deluxe one.
+
+I’m wondering if an upgrade to deluxe is possible. 
+I’m wondering if I could switch to a deluxe room.
+I’m wondering if I could change to a deluxe room.
+I’m wondering if I could switch from a standard room to a deluxe one.
+I’m wondering if a deluxe room is available.
+I’m wondering if a deluxe room upgrade is possible.
+I’m wondering if I can change from a standard room to a deluxe room.
+
+
+
+
+
+
+
+🟡 User:: I’m wondering if I have to pay any fee for canceling. (취소 수수료를 내야 하는지 궁금합니다. 라는 의미의 유사표현)
+
+I’m wondering if I need to pay any fee for canceling.
+I’m wondering if I have to pay a fee to cancel.
+I’m wondering if I need to pay a fee for canceling.
+I’m wondering if there is a fee for canceling.
+I’m wondering if I have to pay any charge for canceling.
+I’m wondering if I need to pay any charge for canceling.
+I’m wondering if there is a charge for canceling.
+I’m wondering if I need to pay a charge to cancel.
+I’m wondering if I have to pay a charge to cancel.
+I’m wondering if I have to pay any money for canceling.
+I’m wondering if I have to pay a cancellation fee.
+I’m wondering if I need to pay a cancellation fee.
+
+
+
+
+
+
+
+🟡 User:: I’m wondering if I have to pay any fee for canceling. (취소 수수료를 내야 하는지 궁금합니다. 라는 의미의 유사표현)
+
+I’m wondering if I need to pay any fee for canceling.
+I’m wondering if I have to pay a fee to cancel.
+I’m wondering if I need to pay a fee for canceling.
+I’m wondering if there is a fee for canceling.
+I’m wondering if I have to pay any charge for canceling.
+I’m wondering if I need to pay any charge for canceling.
+I’m wondering if there is a charge for canceling.
+I’m wondering if I need to pay a charge to cancel.
+I’m wondering if I have to pay a charge to cancel.
+I’m wondering if I have to pay any money for canceling.
+I’m wondering if I have to pay a cancellation fee.
+I’m wondering if I need to pay a cancellation fee.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+ans3-4
+
+
+
+
+
+
+
+🟡 User:: I’d like to know if parking is free for guests. (투숙객은 주차가 무료인지 알고 싶어요. 라는 의미의 유사표현)
+
+I’d like to know if parking is free.
+I’d like to know if guests can park for free.
+I’d like to know if parking is free for hotel guests.
+I’d like to know if guests can use the parking for free.
+I’d like to know if guests can park without paying.
+I’d like to know if there is no parking fee for guests.
+
+
+
+
+
+
+
+🟡 User:: I’d like to know if parking is free for guests. (투숙객은 주차가 무료인지 알고 싶어요. 라는 의미의 유사표현)
+
+I’d like to know if parking is free.
+I’d like to know if guests can park for free.
+I’d like to know if parking is free for hotel guests.
+I’d like to know if guests can use the parking for free.
+I’d like to know if guests can park without paying.
+I’d like to know if there is no parking fee for guests.
+
+
+
+
+
+
+
+🟡 User:: That’s good to hear. I’d like to know if my reservation is canceled. (좋은 일이네요. 예약이 취소된 건지 알고 싶어요. 라는 의미의 유사표현)
+
+I’d like to know if my reservation is canceled.
+I’d like to know if the reservation is canceled.
+That’s good to hear. I’d like to know if the reservation is canceled.
+That’s good to hear. I’d like to know if my booking is canceled.
+That’s good to hear. I’d like to know if my stay is canceled.
+That’s good to hear. I’d like to know if my room is canceled.
+
+
+
+
+
+
+
+🟡 User::  I see. I’d like to know if the fee will be charged to my card. (그렇군요. 그 수수료가 제 카드로 청구되는지 알고 싶어요. 라는 의미의 유사표현)
+
+I’d like to know if the fee will be charged to my card.
+I see. I’d like to know if the fee will be charged to my credit card.
+I see. I’d like to know if the fee will be taken from my card.
+I see. I’d like to know if the fee will be added to my card.
+I see. I’d like to know if the fee is on my card.
+I see. I’d like to know if it will be charged to my card.
+I see. I’d like to know if it will be taken from my card.
+I see. I’d like to know if it will be added to my card.
+I see. I’d like to know if it is on my card.
+네 번째 턴 유사 답변
+ans4-1
+ans4-2
+ans4-3
+
+
+
+
+
+
+
+🟡 User::  Thank you very much! (감사합니다. 라는 의미의 유사표현)
+
+Thank you so much!
+Thanks a lot!
+Thanks!
+Thank you!
+I appreciate it.
+
+
+
+
+
+
+
+🟡 User:: That sounds great! Please go ahead with the change. (좋아요! 변경 진행해 주세요. 라는 의미의 유사표현)
+
+Please go ahead with the change.
+That sounds great! Please make the change.
+That sounds great! Please go ahead and change it.
+That sounds great! Please do it for me.
+That sounds great! Please change it.
+That sounds great! Please change it for me.
+
+
+
+
+
+
+
+🟡 User:: Okay, I understand. Please go ahead and cancel the reservation. (네, 알겠습니다. 예약을 취소해 주세요. 라는 의미의 유사표현)
+
+Please go ahead and cancel the reservation.
+Okay, I understand. Please cancel my reservation.
+Okay, I understand. Please cancel the reservation.
+Okay, I understand. Please go ahead and cancel my reservation.
+Okay, I understand. Please go ahead and cancel it.

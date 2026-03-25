@@ -1,0 +1,67 @@
+첫 번째 턴 유사 답변
+ques1
+
+
+
+
+🟡 User: How could you do this to me? I was waiting for hours.
+(어떻게 나한테 이럴 수 있어? 몇 시간을 기다렸다고 라는 의미의 유사표현)
+
+How could you do this to me?
+How could you do that to me? I was waiting for hours.
+How could you hurt me like this? I was waiting for hours.
+How could you leave me waiting so long? I was waiting for hours.
+How could you let me down like this? I was waiting for hours.
+두 번째 턴 유사 답변
+ans2
+
+
+
+
+🟡 User:  You should have at least texted me.
+(적어도 문자는 했어야지 라는 의미의 유사표현)
+
+You should have texted me.
+You should have at least let me know.
+You should have at least contacted me.
+세 번째 턴 유사 답변
+ques3
+
+
+
+
+🟡 User:  How could you not even text me? I can’t understand.
+(어떻게 문자조차 안 할 수가있어? 난 이해할 수가 없어 라는 의미의 유사표현)
+
+How could you not even text me?
+How could you not text me at all? I can’t understand.
+How could you not send even one message? I can’t understand.
+How could you not let me know? I can’t understand.
+How could you not contact me even once? I can’t understand.
+네 번째 턴 유사 답변
+ans4-1
+ans4-2
+
+
+
+
+🟡 User:  Okay, I’ll forgive you. Don’t break it again.
+(알았어, 용서해줄게. 다시는 약속 깨지마.라는 의미의 유사표현)
+
+Okay, I’ll forgive you.
+Okay, I’ll forgive you. Don't do it again.
+Okay, I’ll forgive you. But don't do it again.
+Okay, I’ll forgive you. Don't make the same mistake twice.
+Okay, I’ll forgive you. Don’t repeat this mistake again.
+
+
+
+
+🟡 User: No, I won’t. Do you know how hurt I felt?
+(아니, 난 용서 못해. 내가 얼마나 상처받았는지 알아? 라는 의미의 유사표현)
+
+No, I won’t. Do you know how hurt I was?
+No, I won’t. Do you know how angry I was?
+No, I won’t. Do you know how upset I was?
+No, I won’t. Do you know how angry I felt?
+No, I won’t. Do you know how upset I felt?

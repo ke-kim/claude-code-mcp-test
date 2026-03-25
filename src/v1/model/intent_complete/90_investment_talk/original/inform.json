@@ -1,0 +1,174 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "주식, 코인 등의 금융 시장이 상승 랠리를 펼치고 있는 상황에서 나만 투자를 못 한 거 같아 아쉬워요. 주식, 코인 투자에 대해 대화를 나눠 보세요.",
+            "title": "이만한 게 다행이야."
+        },
+        "0": {
+            "is_mission": false,
+            "question": "The financial market is booming these days.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Yeah, I should’ve bought some stocks earlier.\n맞아, 일찍 주식을 샀어야 했는데.\n\n2. Yeah, I should’ve bought some coins earlier.\n맞아, 일찍 코인을 샀어야 했는데."
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Many people are earning a lot now.",
+            "mission": "미션 1\n일찍 시도해 봤다면 어땠을지 금전적인 측면에서 드는 후회의 말을 해보세요.\n• 필수 사용 문법\n  - could’ve + p.p.(과거분사)",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. 나도 돈을 좀 벌 수 있었을 텐데 if I had tried earlier.\n키워드: made / some money / too"
+        },
+        "2": {
+            "is_mission": false,
+            "question": "Well, don't feel bad. There's always another chance.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. True, I’ll start small this time.\n맞아, 이번에는 작게 시작할 거야."
+        },
+        "3": {
+            "is_mission": true,
+            "question": "That sounds wise.",
+            "mission": "미션 2\n일찍 시도해 봤다면 어땠을지 경험적인 측면에서 드는 후회의 말을 해보세요.\n• 필수 사용 문법\n  - could’ve + p.p.(과거분사)",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. 경험을 쌓을 수 있었을 텐데 if I had tried earlier.\n키워드: gotten / some experience"
+        },
+        "4": {
+            "is_mission": false,
+            "question": "It's not too late to start now."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "The financial market is booming these days."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "The financial market is booming these days.",
+            "question_index": "0",
+            "next_question": {
+                "1": "Many people are earning a lot now."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yeah, I should’ve bought some stocks earlier.",
+                "I should’ve bought some stocks earlier.",
+                "Yeah, I should’ve bought stocks earlier.",
+                "Yeah, I should’ve bought stocks before.",
+                "Yeah, I should’ve bought stocks before.",
+                "Yeah, I should’ve bought them before.",
+                "Yeah, I should’ve bought them earlier.",
+                "Yeah, I should’ve started buying stocks earlier.",
+                "Yeah, I should’ve started earlier.",
+                "Yeah, I should’ve bought some before."
+            ]
+        },
+        "1": {
+            "question": "The financial market is booming these days.",
+            "question_index": "0",
+            "next_question": {
+                "1": "Many people are earning a lot now."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yeah, I should’ve bought some coins earlier.",
+                "I should’ve bought some coins earlier.",
+                "Yeah, I should’ve bought coins earlier.",
+                "Yeah, I should’ve bought coins before.",
+                "Yeah, I should’ve bought coins before.",
+                "Yeah, I should’ve started buying coins earlier."
+            ]
+        },
+        "2": {
+            "question": "Many people are earning a lot now.",
+            "question_index": "1",
+            "next_question": {
+                "2": "Well, don't feel bad. There's always another chance."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I could’ve made some money too if I had tried earlier.",
+                "I could’ve made money too if I had tried earlier.",
+                "I could’ve made money if I had tried earlier.",
+                "I could’ve made some money if I had tried earlier.",
+                "I could’ve earned money too if I had tried earlier.",
+                "I could’ve earned some money too if I had tried earlier.",
+                "I could’ve made some money too if I had started earlier.",
+                "I could’ve made money too if I had started earlier.",
+                "I could’ve made money if I had started earlier.",
+                "I could’ve made some money if I had started earlier.",
+                "I could’ve earned money too if I had started earlier.",
+                "I could’ve earned some money too if I had started earlier."
+            ]
+        },
+        "3": {
+            "question": "Well, don't feel bad. There's always another chance.",
+            "question_index": "2",
+            "next_question": {
+                "3": "That sounds wise."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "True, I’ll start small this time.",
+                "I’ll start small this time.",
+                "True, I’ll begin with something small this time.",
+                "True, I’ll start with a small amount this time.",
+                "True, I’ll start small for now.",
+                "True, I’ll keep it small this time."
+            ]
+        },
+        "4": {
+            "question": "That sounds wise.",
+            "question_index": "3",
+            "next_question": {
+                "4": "It's not too late to start now."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I could’ve gotten some experience if I had tried earlier.",
+                "I could’ve had some experience if I had tried earlier.",
+                "I could’ve gained some experience if I had tried earlier.",
+                "I could’ve learned something if I had tried earlier.",
+                "I could’ve learned a lot if I had tried earlier.",
+                "I could’ve gotten some experience if I had started earlier.",
+                "I could’ve had some experience if I had started earlier.",
+                "I could’ve gained some experience if I had started earlier.",
+                "I could’ve learned something if I had started earlier.",
+                "I could’ve learned a lot if I had started earlier."
+            ]
+        },
+        "5": {
+            "question": "It's not too late to start now.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        }
+    }
+}

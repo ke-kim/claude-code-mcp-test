@@ -1,0 +1,369 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "태국 음식점에 방문한 상황인데 처음 먹어보는 태국 음식인 똠얌꿍의 향과 맛을 표현해 보세요.",
+            "title": "되게 낯이 익으시네요."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Here's Tom Yum Goong. How does it smell?",
+            "mission": "미션 1\n음식의 향을 표현해 보세요.\n• 필수 사용 문법\n  - 감각 동사 smell (+ like)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 허브 향이 나.\n키워드: herbs\n\n2. {향 표현} 향이 나.\n키워드: spicy 등 냄새 관련 표현\n\n3. 향이 강하네.\n키워드: strong\n\n4. 향이 강하지 않네.\n키워드: doesn’t / strong"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Yeah, same here. What about the taste?",
+            "mission": "미션 2\n음식의 맛을 표현해 보세요.\n• 필수 사용 문법\n  - 감각 동사 taste (+ like)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 라임 맛이 나.\n키워드: lime\n\n2. {맛 표현} 맛이 나.\n키워드: spicy, sour 등 맛 관련 표현\n\n3. 신맛이 나지 않아.\n키워드: doesn’t / sour"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Oh, really? What about the taste?",
+            "mission": "미션 2\n음식의 맛을 표현해 보세요.\n• 필수 사용 문법\n  - 감각 동사 taste (+ like)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 라임 맛이 나.\n키워드: lime\n\n2. {맛 표현} 맛이 나.\n키워드: spicy, sour 등 맛 관련 표현\n\n3. 신맛이 나지 않아.\n키워드: doesn’t / sour"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Would you eat it again?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Yes, I love it.\n응, 마음에 들어.\n\n2. I’ll try a bit more and see.\n좀 더 먹어보고 판단해 볼게.\n\n3. It’s not really my thing.\n내 스타일 아니야."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Good to know you like it!"
+        },
+        "5": {
+            "is_mission": false,
+            "question": "I hope you like it!"
+        },
+        "6": {
+            "is_mission": false,
+            "question": "That's too bad. Let's try something else next time."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Here's Tom Yum Goong. How does it smell?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Here's Tom Yum Goong. How does it smell?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Yeah, same here. What about the taste?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It smells like herbs.",
+                "This smells like herbs.",
+                "It really smells like herbs.",
+                "This really smells like herbs.",
+                "This soup smells like herbs.",
+                "This soup really smells like herbs."
+            ]
+        },
+        "1": {
+            "question": "Here's Tom Yum Goong. How does it smell?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Yeah, same here. What about the taste?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It smells [smell adjective].",
+                "This smells [smell adjective].",
+                "It really smells [smell adjective].",
+                "This really smells [smell adjective].",
+                "This soup smells [smell adjective].",
+                "This soup really smells [smell adjective]."
+            ]
+        },
+        "2": {
+            "question": "Here's Tom Yum Goong. How does it smell?",
+            "question_index": "0",
+            "next_question": {
+                "2": "Oh, really? What about the taste?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It smells strong.",
+                "This smells strong.",
+                "This soup smells strong."
+            ]
+        },
+        "3": {
+            "question": "Here's Tom Yum Goong. How does it smell?",
+            "question_index": "0",
+            "next_question": {
+                "2": "Oh, really? What about the taste?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It doesn’t smell strong.",
+                "This doesn’t smell strong.",
+                "This soup doesn’t smell strong."
+            ]
+        },
+        "4": {
+            "question": "Yeah, same here. What about the taste?",
+            "question_index": "1",
+            "next_question": {
+                "3": "Would you eat it again?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It tastes like lime.",
+                "This tastes like lime.",
+                "It really tastes like lime.",
+                "This really tastes like lime.",
+                "This soup tastes like lime.",
+                "This soup really tastes like lime.",
+                "It only tastes like lime.",
+                "This only tastes like lime.",
+                "This soup only tastes like lime."
+            ]
+        },
+        "5": {
+            "question": "Yeah, same here. What about the taste?",
+            "question_index": "1",
+            "next_question": {
+                "3": "Would you eat it again?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                "[taste adjective]"
+            ],
+            "answers": [
+                "It tastes [taste adjective].",
+                "This tastes [taste adjective].",
+                "It really tastes [taste adjective].",
+                "This really tastes [taste adjective].",
+                "This soup really tastes [taste adjective].",
+                "This soup tastes [taste adjective]."
+            ]
+        },
+        "6": {
+            "question": "Yeah, same here. What about the taste?",
+            "question_index": "1",
+            "next_question": {
+                "3": "Would you eat it again?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It doesn’t taste sour.",
+                "This doesn’t taste sour.",
+                "This soup doesn’t taste sour."
+            ]
+        },
+        "7": {
+            "question": "Oh, really? What about the taste?",
+            "question_index": "2",
+            "next_question": {
+                "3": "Would you eat it again?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It tastes like lime.",
+                "This tastes like lime.",
+                "It really tastes like lime.",
+                "This really tastes like lime.",
+                "This soup tastes like lime.",
+                "This soup really tastes like lime.",
+                "It only tastes like lime.",
+                "This only tastes like lime.",
+                "This soup only tastes like lime."
+            ]
+        },
+        "8": {
+            "question": "Oh, really? What about the taste?",
+            "question_index": "2",
+            "next_question": {
+                "3": "Would you eat it again?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                "[taste adjective]"
+            ],
+            "answers": [
+                "It tastes [taste adjective].",
+                "This tastes [taste adjective].",
+                "It really tastes [taste adjective].",
+                "This really tastes [taste adjective].",
+                "This soup really tastes [taste adjective].",
+                "This soup tastes [taste adjective]."
+            ]
+        },
+        "9": {
+            "question": "Oh, really? What about the taste?",
+            "question_index": "2",
+            "next_question": {
+                "3": "Would you eat it again?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It doesn’t taste sour.",
+                "This doesn’t taste sour.",
+                "This soup doesn’t taste sour."
+            ]
+        },
+        "10": {
+            "question": "Would you eat it again?",
+            "question_index": "3",
+            "next_question": {
+                "4": "Good to know you like it!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, I love it.",
+                "Yes, I like it.",
+                "Yes, I love this.",
+                "Yes, I like this.",
+                "Yes, I would eat it again.",
+                "Yes, I would try it again.",
+                "Yes, I would have it again.",
+                "Yes, I want to eat it again.",
+                "Yes, I want to try it again.",
+                "Yes, I want to have it again.",
+                "Yes, I’d like to have it again.",
+                "Yes, I’d like to try it again.",
+                "Yes, I’d like to eat it again.",
+                "Yes, I would eat it next time too.",
+                "Yes, I would try it next time too.",
+                "Yes, I would have it next time too.",
+                "Yes, I’d love to eat it again.",
+                "Yes, I’d love to try it again.",
+                "Yes, I’d love to have it again.",
+                "Yes, I want to eat it next time too.",
+                "Yes, I want to try it next time too.",
+                "Yes, I want to have it next time too."
+            ]
+        },
+        "11": {
+            "question": "Would you eat it again?",
+            "question_index": "3",
+            "next_question": {
+                "5": "I hope you like it!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I will try a bit more and see.",
+                "I will taste a bit more and see.",
+                "I will have a bit more and see.",
+                "I will eat a bit more and see.",
+                "I will taste a bit more and decide.",
+                "I will have a bit more and decide.",
+                "I will eat a bit more and decide.",
+                "I will taste a little more and see.",
+                "I will have a little more and see.",
+                "I will eat a little more and see.",
+                "I will taste a little more and decide.",
+                "I will have a little more and decide.",
+                "I will eat a little more and decide.",
+                "I will taste a bit more and think.",
+                "I will have a bit more and think.",
+                "I will eat a bit more and think.",
+                "I will taste a little more and think.",
+                "I will have a little more and think.",
+                "I will eat a little more and think."
+            ]
+        },
+        "12": {
+            "question": "Would you eat it again?",
+            "question_index": "3",
+            "next_question": {
+                "6": "That's too bad. Let's try something else next time."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It’s not really my thing.",
+                "I’m not a fan.",
+                "I’m not a big fan.",
+                "I don’t really like it.",
+                "It’s not for me.",
+                "I don’t like it that much.",
+                "It’s not my style.",
+                "It’s not really for me.",
+                "I don’t like the taste.",
+                "It doesn’t suit me.",
+                "I’m not a fan of it."
+            ]
+        },
+        "13": {
+            "question": "Good to know you like it!",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        },
+        "14": {
+            "question": "I hope you like it!",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        },
+        "15": {
+            "question": "That's too bad. Let's try something else next time.",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        }
+    }
+}

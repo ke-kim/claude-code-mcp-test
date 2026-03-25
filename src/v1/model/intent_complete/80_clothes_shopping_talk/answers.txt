@@ -1,0 +1,182 @@
+첫 번째 턴 유사 답변
+ans1
+
+
+
+
+
+
+
+🟡 User: I’m just browsing.
+(그냥 둘러보는 거에요. 라는 의미의 유사표현)
+
+I’m just looking around.
+I’m just looking, thanks.
+I’m just having a look.
+I’m just taking a look.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+
+
+
+🟡 User: Do you have this T-shirt in another color? (이 티셔츠 다른 색으로 있나요? 라는 의미의 유사표현)
+
+Do you have this one in another color?
+Do you have this in another color?
+Do you have another color for this T-shirt?
+Do you have another color for this one?
+Do you have another color for this?
+Is there another color available for this T-shirt?
+Is there another color available for this one?
+Is there another color available for this?
+Is this T-shirt available in another color?
+Is this one available in another color?
+Is this available in another color?
+Can I get this T-shirt in another color?
+Can I get this one in another color?
+Can I get this in another color?
+
+
+
+
+
+
+
+🟡 User:  Do you have this T-shirt in another size? (이 티셔츠 다른 사이즈로 있나요? 라는 의미의 유사표현)
+
+Do you have this one in another size?
+Do you have this in another size?
+Do you have another size for this T-shirt?
+Do you have another size for this one?
+Do you have another size for this?
+Is there another size available for this T-shirt?
+Is there another size available for this one?
+Is there another size available for this?
+Is this T-shirt available in another size?
+Is this one available in another size?
+Is this available in another size?
+Can I get this T-shirt in another size?
+Can I get this one in another size?
+Can I get this in another size?
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+ans3-4
+
+
+
+
+
+
+
+🟡 User: I’d like the navy one.
+(나는 네이비색이 좋아요 라는 의미의 유사표현)
+
+I’d like the navy.
+I’ll take the navy one.
+I’ll go with the navy one.
+I’ll pick the navy one.
+I’ll get the navy one.
+I’m going to take the navy one.
+
+
+
+
+
+
+
+🟡 User:  I like the design, but it’s not the color I want.
+(디자인은 좋은데, 내가 원하는 색상이 아니에요. 라는 의미의 유사표현)
+
+I like the design, but it isn’t the color I want.
+I like the design, but this isn’t the color I want.
+I like the design, but I’m looking for another color.
+I like the design, but not this color.
+I like the design, but it isn’t the color I’m looking for.
+I like the design, but this color isn’t right for me.
+I like the design, but I want it in a different color.
+I like the design, but I want a different color.
+I like the design, but this color doesn’t suit me.
+I like the design, but I’d like it in another color.
+
+
+
+
+
+
+
+🟡 User:  I’d like one size larger than this.
+(나는 이것 보다 한 사이즈 큰 거면 좋겠어요. 라는 의미의 유사표현)
+
+I’d like a size larger than this one.
+I’d like a size larger than this.
+I’d like a size bigger than this one.
+I’d like a size bigger than this.
+I’d like one size bigger.
+I’d like one size larger.
+I’d like a bigger size than this.
+I’d like a larger size than this.
+I’d like a bigger size than this one.
+I’d like a larger size than this one.
+I’d like one size up.
+I’d like a size up from this.
+
+
+
+
+
+
+
+🟡 User:  I’d like one size smaller than this.
+(나는 이것 보다 한 사이즈 작은 거면 좋겠어요. 라는 의미의 유사표현)
+
+I’d like a size smaller than this one.
+I’d like a size smaller than this.
+I’d like one size smaller.
+I’d like a smaller size than this.
+I’d like a smaller size than this one.
+I’d like one size down.
+I’d like a size down from this.
+네 번째 턴 유사 답변
+ans4-1
+ans4-2
+
+
+
+
+
+
+
+🟡 User: Thank you so much.
+(정말 감사합니다. 라는 의미의 유사표현)
+
+Thanks a lot.
+Thank you.
+I appreciate it.
+Thank you very much.
+
+
+
+
+
+
+
+🟡 User:  That’s too bad. I’ll look around and come back later.
+(아쉽네요. 둘러보고 다시 올게요. 라는 의미의 유사표현)
+
+ I’ll look around and come back later.
+That’s too bad. I’ll come back later.
+That’s too bad. I’ll have a look and come back later.
+That’s too bad. I’ll check out other things and come back later. 
+That’s too bad. I’ll browse a bit and come back later.
+Sorry, I’ll look around and come back later.
+Sorry, I’ll come back later.
+Sorry, I’ll have a look and come back later.
+Sorry, I’ll check out other things and come back later.
+Sorry, I’ll browse a bit and come back later.

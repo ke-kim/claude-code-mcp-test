@@ -1,0 +1,158 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+
+
+
+
+🟡 User: Yes, I listen to music often.
+(음악 자주 들음) 유사 답변
+
+Yes, I like music.
+Yes, I love music.
+Yes, I love listening to music.
+Yes, I like listening to music.
+Yes, I love to listen to music.
+Yes, I like to listen to music.
+Yes, I listen every day.
+Yes, I always listen to music.
+Yes, I enjoy it.
+Yes, I like songs.
+Yes, I listen a lot.
+Yes, I listen to music a lot.
+Yes, I really like music.
+Yes, I really like listen to music.
+
+
+
+
+
+
+🟡 User: It depends on the day. (상황에 따라 다름) 유사 답변
+
+It depends on my mood.
+It depends on the mood.
+It depends on the time.
+It depends on the place.
+It depends on what I’m doing.
+It depends on the weather.
+It depends on my feeling.
+It depends on the situation.
+
+
+
+
+
+
+🟡 User: No, I don’t listen to music often. (음악 자주 안 들음) 유사 답변
+
+No, I don’t like music.
+No, I don’t love music.
+No, I don’t love listening to music.
+No, I don’t like listening to music.
+No, I don’t love to listen to music.
+No, I don’t like to listen to music.
+No, I don’t listen every day.
+No, I don’t enjoy it.
+No, I don’t like songs.
+No, I don’t listen a lot.
+No, I don’t listen to music a lot.
+No, I don’t really like music.
+No, I don’t really like listening to music.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+ans2-4
+
+
+
+
+
+
+🟡 User: I listened to music on {day of the week}.
+(특정 요일에 노래 들었음) 유사 답변
+
+I really enjoyed listening to music on {day of the week}.
+I enjoyed listening to music on {day of the week}.
+I last listened to music on {day of the week}.
+The last time I listened to music was on {day of the week}.
+
+
+
+
+🟡 User: I listened to music today. (오늘 노래 들었음) 유사 답변
+
+I really enjoyed listening to music today.
+I enjoyed listening to music today.
+The last time I listened to music was today.
+
+
+
+
+🟡 User: I listened to music yesterday. (어제 노래 들었음) 유사 답변
+
+I really enjoyed listening to music yesterday.
+I enjoyed listening to music yesterday.
+The last time I listened to music was yesterday.
+
+
+
+
+
+🟡 User: I didn’t listen to music recently.
+(최근에 노래 안 들음) 유사 답변
+
+I didn’t listen to any music lately.
+I didn’t listen to music these days.
+
+
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+🟡 User: I listen to music when I exercise.
+(운동할 때 노래 들음) 유사 답변
+
+I usually listen to music when I exercise.
+I listen to music while I exercise.
+I listen to music every time I exercise.
+I listen to music whenever I exercise.
+I usually listen to music while I exercise.
+I listen to music whenever I exercise.
+
+
+
+
+
+
+🟡 User: I listen to music when I feel {emotional adjective}. (~감정일 때 노래 들음) 유사 답변
+
+I usually listen to music when I feel {emotional adjective}.
+I listen to music when I am {emotional adjective}.
+I usually listen to music when I am {emotional adjective}.
+I listen to music whenever I feel {emotional adjective}.
+I listen to music every time I feel {emotional adjective}.
+
+
+
+
+
+
+🟡 User: I don’t listen to music at night. (밤에는 노래 안 들음) 유사 답변
+
+I don’t usually listen to music at night.
+I don’t listen to any music at night.
+I don’t listen to songs at all at night.
+I don’t listen to music much at night.
+I don’t enjoy music at all at night.
+I don’t enjoy songs at all at night.
+I don’t like listening to music at night.
+I don’t like to listen to music at night.
+I never enjoy songs at night.
+I never enjoy music at night.

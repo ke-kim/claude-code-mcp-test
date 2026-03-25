@@ -1,0 +1,128 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+
+
+
+
+🟡 User: Yes, it has a really good camera.
+( 카메라 성능이 정말 좋아요. 라는 의미의 유사표현)
+
+It has a really good camera.
+It has an excellent camera.
+It has a fantastic camera.
+It has a nice camera.
+It has a great camera.
+It has an amazing camera.
+Yes, it has an excellent camera.
+Yes, it has a fantastic camera.
+Yes, it has a nice camera.
+Yes, it has a great camera.
+Yes, it has an amazing camera.
+
+
+
+
+🟡 User: Yes, it has various AI features. (네, 다양한 인공지능 기능이 있어요. 라는 의미의 유사표현)
+
+It has various AI features.
+It has various AI functions.
+It has many AI features.
+It has many AI functions.
+Yes, it has various AI functions.
+Yes, it has many AI features.
+Yes, it has many AI functions.
+
+
+
+
+🟡 User: Yes, it has a very large screen. (네, 화면이 아주 커요. 라는 의미의 유사표현)
+
+It has a very large screen.
+It has a wide screen.
+It has a very wide screen.
+It has a large screen.
+It has a big screen.
+It has a very big screen.
+Yes, it has a wide screen.
+Yes, it has a very wide screen.
+Yes, it has a large screen.
+Yes, it has a big screen.
+Yes, it has a very big screen.
+Yes, it has a wide display.
+Yes, it has a very wide display.
+Yes, it has a large display.
+Yes, it has a very large display.
+Yes, it has a big display.
+Yes, it has a very big display.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+🟡 User: It has a powerful processor, so it’s very fast. (프로세서가 강력해서 아주 빨라요. 라는 의미의 유사표현)
+
+It has a fast processor, so it’s very fast.
+It has a quick processor, so it’s very fast.
+It has a speedy processor, so it’s very fast.
+
+
+
+
+🟡 User:  Well, I don’t really have any problems. (글쎄요... 불편함은 거의 없어요. 라는 의미의 유사표현)
+
+I don’t really have any problems.
+Well, I don't have any problems.
+Well, I don't have any difficulties. 
+Well, I don't really have any difficulties. 
+Well, there are no problems.
+Well, there are few problems.
+Well, I use it without any problems.
+
+
+
+
+🟡 User: It feels a bit slow when I use the AI features. (인공지능 기능을 사용할 때는 조금 느려지는 것 같아요라는 의미의 유사표현)
+
+It gets a bit slow when I use the AI features.
+It’s not very fast when I use the AI features.
+It slows down when I use the AI features.
+It’s slow when I use the AI features.
+It feels a bit slow when I use the AI functions.
+It gets a bit slow when I use the AI functions.
+It’s not very fast when I use the AI functions.
+It slows down when I use the AI functions.
+It’s slow when I use the AI functions.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+🟡 User: It has as much as 512GB of storage.
+(512기가  바이트나 있어요. 라는 의미의 유사표현)
+
+It has as much as 512GB of storage space.
+It has a lot of memory.
+It has a lot of storage.
+It has 512GB of storage.
+It has 512GB.
+
+
+
+
+🟡 User:  It has limited storage, so it got full quickly.
+(용량이 제한되어 있어서 금방 차버렸어요. 라는 의미의 유사표현)
+
+It has limited storage.
+It has little storage.
+It has minimal storage.
+It has not much storage.
+It has little storage, so it got full quickly.
+It has minimal storage, so it got full quickly.
+It has not much storage, so it got full quickly.

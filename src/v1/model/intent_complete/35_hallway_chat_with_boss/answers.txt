@@ -1,0 +1,159 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+
+
+
+
+🟡 User: I’m going to a restaurant nearby.
+(근처 식당 감) 유사 답변
+
+I’m heading to a restaurant nearby. 
+I’m heading to a nearby restaurant.
+I’m heading to a restaurant nearby for lunch. 
+I’m heading to a nearby restaurant for lunch.
+I’m heading to a local restaurant.
+I’m heading to a local restaurant for lunch.
+I’m going to a local restaurant.
+I’m going to a local restaurant for lunch.
+I’m going to a nearby restaurant for lunch.
+I’m going to a nearby restaurant.
+I’m going to a restaurant nearby for lunch.
+
+
+
+
+🟡 User: I’m having a quick snack.
+(간단하게 먹으러 감) 유사 답변
+
+I’m having a light lunch.
+I’m having something light.
+I’m having something quick.
+I’m having just a snack.
+I’m having a quick meal.
+I’m having a light meal.
+I’m grabbing a quick bite.
+I’m grabbing something quick.
+I’m grabbing something light.
+I’m grabbing a light meal.
+I’m grabbing a quick meal.
+I’m eating something light.
+I’m eating something quick.
+
+
+
+
+🟡 User: I’m going to the cafeteria. (구내 식당 감) 유사 답변
+
+I’m going to the cafeteria for lunch.
+I’m heading to the cafeteria for lunch.
+I’m heading to the cafeteria.
+I’m having lunch at the cafeteria.
+I’m grabbing lunch at the cafeteria.
+I’m going to the cafeteria to have lunch.
+I’m going to the cafeteria for a meal.
+I’m having my lunch at the cafeteria.
+I’m having today’s lunch at the cafeteria.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+🟡 User: I’m going to attend a meeting this afternoon.
+(미팅 참석 예정) 유사 답변
+
+I’m going to attend a meeting.
+I’m going to join a meeting.
+I’m going to be in a meeting.
+I’m going to have a meeting.
+I’m going to go to a meeting.
+I’m going to join a meeting this afternoon.
+I’m going to be in a meeting this afternoon.
+I’m going to have a meeting this afternoon.
+I’m going to go to a meeting this afternoon.
+
+
+
+
+🟡 User: I’m going to attend a seminar this afternoon.
+(세미나 참석 예정) 유사 답변
+
+I’m going to attend a seminar.
+I’m going to join a seminar.
+I’m going to be in a seminar.
+I’m going to go to a seminar.
+I’m going to join a seminar this afternoon.
+I’m going to be in a seminar this afternoon.
+I’m going to go to a seminar this afternoon.
+
+
+
+
+🟡 User: I’m going to be on a business trip this afternoon.
+(출장 갈 예정) 유사 답변
+
+I’m going to be on a business trip.
+I’m going to travel for work.
+I’m going to go on a business trip.
+I’m going to attend a business trip.
+I’m going to be away on a business trip.
+I’m going to travel for work this afternoon.
+I’m going to go on a business trip this afternoon.
+I’m going to attend a business trip this afternoon.
+I’m going to be away on a business trip this afternoon.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+🟡 User: I’ll write it on {day of the week}.
+(특정 요일에 작성할 거임) 유사 답변
+
+I will write the report on {day of the week}.
+I will work on the report on {day of the week}.
+I will prepare the report on {day of the week}.
+I will start working on the report on {day of the week}.
+I will write it on {day of the week}.
+I will work on it on {day of the week}.
+I will prepare it on {day of the week}.
+I will start working on it on {day of the week}.
+
+
+
+
+🟡 User: I’ll write it next week.
+(다음주에 작성할 거임) 유사 답변
+
+I will write the report next week.
+I will work on the report next week.
+I will prepare the report next week.
+I will start working on the report next week.
+I will write it next week.
+I will work on it next week.
+I will prepare it next week.
+I will start working on it next week.
+
+
+
+
+🟡 User: I’ll write it as soon as I finish my current task.
+(지금 하고 있는 일 끝나자마자 쓸 거임) 유사 답변
+
+I will write the report as soon as I finish my current task.
+I will work on the report as soon as I finish my current task.
+I will start working on the report as soon as I finish my current task.
+I will work on it as soon as I finish my current task.
+I will start working on it as soon as I finish my current task.
+I will write the report once I finish my current task.
+I will work on the report once I finish my current task.
+I will start working on the report once I finish my current task.
+I will write it once I finish my current task.
+I will work on it once I finish my current task.
+I will start working on it once I finish my current task.

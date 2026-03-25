@@ -1,0 +1,81 @@
+첫 번째 턴 유사 답변
+ans1-1
+
+
+
+
+🟡 User: That’s interesting. How’s it going with him exactly?
+(흥미롭네. 정확히는 어떻게 되어가고 있어?) 유사 답변
+
+How’s it going with him exactly?
+That’s interesting. How are you two doing exactly?
+That’s interesting. What’s going on with him exactly?
+That’s interesting. What’s happening with him exactly?
+That’s interesting. What’s going on between you two exactly?
+That’s interesting. How’s everything going with him exactly?
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+🟡 User: If I were you, I would text him right now.
+(내가 너라면, 지금 당장 그에게 연락할 거야.) 유사 답변
+
+If I were you, I would contact him right now.
+If I were you, I would message him right now.
+If I were you, I would DM him right now.
+If I were you, I would send him a message right now.
+If I were you, I would hit him up right now.
+If I were you, I would text him right away.
+If I were you, I would contact him right away.
+If I were you, I would message him right away.
+If I were you, I would DM him right away.
+If I were you, I would send him a message right away.
+If I were you, I would hit him up right away.
+
+
+
+
+🟡 User: If I were you, I would wait a little longer.
+(내가 너라면, 조금만 더 기다릴 거야.) 유사 답변
+
+If I were you, I would wait a bit longer.
+If I were you, I would wait a little while.
+If I were you, I would wait a little more.
+If I were you, I would wait a bit more.
+If I were you, I would wait a few more days.
+If I were you, I would wait a little.
+If I were you, I would wait just a little longer.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+🟡 User: If you were me, would you text him how you feel?
+(네가 나라면, 문자로 네 마음을 전할 거야?) 유사 답변
+
+If you were me, would you text him your feelings?
+If you were me, would you message him how you feel?
+If you were me, would you message him your feelings?
+If you were me, would you message him that you like him?
+If you were me, would you text him that you like him?
+If you were me, would you send him your feelings by text?
+
+
+
+
+🟡 User:  If you were me, would you confess to him?
+(네가 나라면, 그에게 고백할 거야?) 유사 답변
+
+If you were me, would you tell him you like him?
+If you were me, would you tell him your feelings?
+If you were me, would you tell him that you like him?
+If you were me, would you tell him about your feelings?
+If you were me, would you show him you like him?
+If you were me, would you show him your feelings?
+If you were me, would you confess your feelings to him?
+If you were me, would you confess?

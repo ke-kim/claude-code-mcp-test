@@ -1,0 +1,73 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+
+
+
+
+
+
+
+🟡 User: Yeah, I got my hair cut. Do I look okay? ( 응, 머리를 깎았지. 나 괜찮아 보여? 라는 의미의 유사표현)
+
+I got my hair cut. Do I look okay?
+I got my hair done. Do I look okay?
+I got my hair trimmed. Do I look okay?
+I got my hair shortened. Do I look okay?
+Yeah, I got my hair cut.
+I got my hair cut.
+Yeah, I got my hair done. Do I look okay?
+Yeah, I got my hair trimmed. Do I look okay?
+Yeah, I got my hair shortened. Do I look okay?
+
+
+
+
+
+
+
+🟡 User: Yeah, I got my hair permed. Do I look okay? ( 응, 파마를 했어. 나 괜찮아 보여? 라는 의미의 유사표현)
+
+I got my hair permed. Do I look okay?
+I got my hair curled. Do I look okay?
+I got my hair styled. Do I look okay?
+Yeah, I got my hair permed.
+I got my hair permed.
+Yeah, I got my hair curled. Do I look okay?
+Yeah, I got my hair styled. Do I look okay?
+두 번째 턴 유사 답변
+ans2-1
+
+
+
+
+
+
+
+🟡 User: I have a favorite salon. I get my hair done there almost every four months. (나는 단골 미용실이 있어. 거기서 거의 4달에 한 번씩 머리를 해. 라는 의미의 유사표현)
+
+I get my hair done there every four months.
+I get my hair done at my favorite salon every four months.
+I have a favorite salon. I always get my hair done there every four months.
+I have a favorite salon. I usually get my hair done there every four months.
+I have a favorite salon. I get it done there every few months.
+I have a favorite salon. I always get it done there every four months.
+I have a favorite salon. I usually get it done there every four months.
+세 번째 턴 유사 답변
+ans3-1
+
+
+
+
+
+
+
+🟡 User: Not really. And if you go ten times, you get one free. ( 그렇지는 않아. 10번 가면 한 번은 무료야. 라는 의미의 유사표현)
+
+Not really. And they give you one free after ten visits.
+Not really. And if you go ten times, the next one’s on the house.
+Not really. And you get a free one after ten visits.
+Not really. And you get a free service after ten visits.
+Not really. And they offer a free service once you’ve been there ten times.
+Not really. And after ten visits, you get one for free.
+Not really. And you get one free every tenth visit.

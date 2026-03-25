@@ -1,0 +1,129 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+ans1-4
+
+
+
+
+🟡 User: I want to go to Alaska.
+(나는 알래스카에 가고 싶어요 라는 의미의 유사표현)
+I want to visit Alaska.
+I'd like to go to Alaska.
+I'd like to visit Alaska.
+I want to take a trip to Alaska.
+
+
+
+
+🟡 User: I want to go to Mongolia.
+(나는 몽골에 가고 싶어요 라는 의미의 유사표현)
+I want to visit Mongolia.
+I'd like to go to Mongolia.
+I'd like to visit Mongolia.
+I want to take a trip to Mongolia.
+
+
+
+
+🟡 User: I want to go to Bali.
+(나는 발리에 가고 싶어요 라는 의미의 유사표현)
+I want to visit Bali.
+I'd like to go to Bali.
+I'd like to visit Bali.
+I want to take a trip to Bali.
+
+
+
+
+🟡 User: I want to go to New York.
+(나는 뉴욕에 가고 싶어요 라는 의미의 유사표현)
+I want to visit New York.
+I'd like to go to New York.
+I'd like to visit New York.
+I want to take a trip to New York.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+ans2-4
+
+
+
+
+🟡 User:  Was it beautiful when you were there?
+ (그곳에 갔을 때 아름다웠나요? 라는 의미의 유사답변)
+
+Was it beautiful there? 
+Was it nice there? 
+Was it amazing there?
+Was it wonderful there? 
+Was it nice when you were there? 
+Was it amazing when you were there?
+Was it wonderful when you were there?
+
+
+
+
+🟡 User: Was it exciting there?
+ (거기에서 신났어요? 라는 의미의 유사답변)
+
+Was it exciting for you?
+Was it exciting for you there?
+Was it enjoyable there?
+Was it enjoyable for you?
+Was it enjoyable for you there?
+Was it fun for you?
+Was it fun there?
+Was it fun for you there?
+
+
+
+
+🟡 User: Was it relaxing for you?
+  (당신에게 편안했나요? 라는 의미의 유사답변)
+
+Was it relaxing there?
+Was it relaxing for you there?
+Was it relaxing when you were there?
+Was it peaceful for you?
+Was it peaceful there?
+Was it peaceful for you there?
+Was it peaceful when you were there?
+Was it comfortable for you?
+Was it comfortable there?
+Was it comfortable for you there?
+Was it comfortable when you were there?
+
+
+
+
+🟡 User: Was it fun for you?
+ (당신에게 재미있었나요? 라는 의미의 유사답변)
+
+Was it exciting there?
+Was it exciting for you?
+Was it exciting for you there?
+Was it enjoyable there?
+Was it enjoyable for you?
+Was it enjoyable for you there?
+Was it fun there?
+Was it fun for you there?
+세 번째 턴 유사 답변  (answer 3-1~3-4 모두에 해당함)
+ans3-1
+ans3-2
+ans3-3
+ans3-4
+
+
+
+
+🟡 User: Is the weather nice there now?
+ (거기 지금 날씨 좋나요? 라는 의미의 유사답변)
+
+Is the weather good there now?
+Is the weather okay there now?
+Is the weather nice there?
+Is the weather good there?
+Is the weather okay there?

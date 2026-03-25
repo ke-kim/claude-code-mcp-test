@@ -1,0 +1,157 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "약속한 시간이 되었는데도 약속 장소 앞에 나타나지 않는 친구가 꽤 한 명씩은 있죠. 오늘 오전에 그러기 해 늦었을지 추측해 보세요.",
+            "title": "너 그거 거기 카페에 두고 온 거 같은데..."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Do you know why she was late this morning?",
+            "mission": "미션 1\n오늘 그녀가 버스를 놓쳤거나 늦잠을 잤을 거라고 추측해 보세요.\n• 필수 사용 문법\n  - might’ve p.p.(과거분사)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 아마 버스를 놓쳤을지도 몰라.\n키워드: missed\n\n2. 늦게 일어났던 건지도 몰라.\n키워드: gotten up / late"
+        },
+        "1": {
+            "is_mission": false,
+            "question": "Yeah, she often did that...",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I heard she was very busy yesterday.\n어제 그녀가 많이 바빴다고 들었어."
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Why?",
+            "mission": "미션 2\n어제 그녀가 바빴던 이유에 대해 추측해 보세요.\n• 필수 사용 문법\n  - might’ve p.p.(과거분사)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 회의가 많았을지도 몰라.\n키워드: had / many meetings\n\n2. 친구들을 만났을지도 몰라.\n키워드: met / her friends"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Ah, that's why."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Do you know why she was late this morning?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Do you know why she was late this morning?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Yeah, she often did that..."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "She might've missed the bus.",
+                "She might've missed her bus.",
+                "She might've missed the bus again.",
+                "She might've missed the bus today.",
+                "She might've missed the bus in the morning.",
+                "She might've missed the bus at the stop."
+            ]
+        },
+        "1": {
+            "question": "Do you know why she was late this morning?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Yeah, she often did that..."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "She might’ve gotten up late.",
+                "She might’ve woken up late.",
+                "She might’ve slept too long.",
+                "She might’ve overslept.",
+                "She might’ve been too tired.",
+                "She might’ve fallen asleep again in the morning."
+            ]
+        },
+        "2": {
+            "question": "Yeah, she often did that...",
+            "question_index": "1",
+            "next_question": {
+                "2": "Why?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I heard she was very busy yesterday.",
+                "I heard she was really busy yesterday.",
+                "I heard she was busy yesterday.",
+                "I heard she had many things to do yesterday.",
+                "I heard she had a lot to do yesterday."
+            ]
+        },
+        "3": {
+            "question": "Why?",
+            "question_index": "2",
+            "next_question": {
+                "3": "Ah, that's why."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "She might’ve had many meetings.",
+                "She might’ve had a lot of meetings.",
+                "She might’ve had several meetings.",
+                "She might’ve had meetings all day.",
+                "She might’ve had important meetings.",
+                "She might’ve had too many meetings.",
+                "She might’ve had meetings at work."
+            ]
+        },
+        "4": {
+            "question": "Why?",
+            "question_index": "2",
+            "next_question": {
+                "3": "Ah, that's why."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "She might’ve met her friends.",
+                "She might’ve seen her friends.",
+                "She might’ve hung out with her friends.",
+                "She might’ve spent time with her friends.",
+                "She might’ve met up with her friends.",
+                "She might’ve met some friends."
+            ]
+        },
+        "5": {
+            "question": "Ah, that's why.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        }
+    }
+}

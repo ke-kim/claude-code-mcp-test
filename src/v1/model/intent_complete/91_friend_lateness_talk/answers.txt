@@ -1,0 +1,83 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ 
+
+
+
+
+
+
+🟡 User: She might've missed the bus.
+(아마 버스를 놓쳤을지도 몰라.) 유사 답변
+
+She might've missed her bus.
+She might've missed the bus again.
+She might've missed the bus today.
+She might've missed the bus in the morning.
+She might've missed the bus at the stop.
+ 
+
+
+
+
+
+
+🟡 User: She might’ve gotten up late.
+(아마 늦게 일어났던 것 같아.) 유사 답변
+
+She might’ve woken up late.
+She might’ve slept too long.
+She might’ve overslept.
+She might’ve been too tired.
+She might’ve fallen asleep again in the morning.
+두 번째 턴 유사 답변
+ans2-1
+
+
+
+
+
+
+
+🟡 User: I heard she was very busy yesterday.
+(어제 그녀가 많이 바빴다고 들었어.) 유사 답변
+
+I heard she was really busy yesterday.
+I heard she was busy yesterday.
+I heard she had many things to do yesterday.
+I heard she had a lot to do yesterday.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+
+
+
+🟡 User: She might’ve had many meetings.
+(회의가 많았을지도 몰라.) 유사 답변
+
+She might’ve had a lot of meetings.
+She might’ve had several meetings.
+She might’ve had meetings all day.
+She might’ve had important meetings.
+She might’ve had too many meetings.
+She might’ve had meetings at work.
+
+
+
+
+
+
+
+🟡 User: She might’ve met her friends.
+(친구들을 만났을지도 몰라.) 유사 답변
+
+She might’ve seen her friends.
+She might’ve hung out with her friends.
+She might’ve spent time with her friends.
+She might’ve met up with her friends.
+She might’ve met some friends.

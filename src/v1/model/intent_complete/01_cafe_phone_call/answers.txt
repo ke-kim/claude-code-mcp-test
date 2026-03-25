@@ -1,0 +1,121 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+🟡 User: I’m reading a book at a café with my friend. (책 읽는 중) 유사 답변
+
+I’m reading a book with my friend.
+I’m reading with my friend.
+I’m reading at a café.
+I’m reading a book at a café.
+I’m focusing on reading a book at a café.
+I’m enjoying reading at a café.
+I’m focusing on a book at a café.
+I’m concentrating on reading at a café.
+I’m reading a novel at a café.
+I’m reading a magazine at a café.
+I’m reading an e-book at a café.
+I’m focusing on reading a book with my friend.
+I’m enjoying reading with my friend.
+I’m focusing on a book with my friend.
+I’m concentrating on reading with my friend.
+I’m reading a novel with my friend.
+I’m reading a magazine with my friend.
+I’m reading an e-book with my friend.
+I’m reading at a café with my friend.
+I’m focusing on reading a book at a café with my friend.
+I’m enjoying reading at a café with my friend.
+I’m focusing on a book at a café with my friend.
+I’m concentrating on reading at a café with my friend.
+I’m reading a novel at a café with my friend.
+I’m reading a magazine at a café with my friend.
+I’m reading an e-book at a café with my friend.
+🟡 User: I’m working at a café with my friend. (일하는 중) 유사 답변
+
+I’m working at a café.
+I’m writing reports at a café.
+I’m doing my work at a café.
+I’m working on a project at a café.
+I’m doing research at a café.
+I’m working on my computer at a café.
+I’m having a meeting at a café.
+I’m working with my friend.
+I’m writing reports with my friend.
+I’m doing my work with my friend.
+I’m working on a project with my friend.
+I’m doing research with my friend.
+I’m writing reports at a café  with my friend.
+I’m doing my work at a café with my friend.
+I’m working on a project at a café with my friend.
+I’m doing research at a café with my friend.
+I’m working on my computer at a café with my friend.
+I’m having a meeting at a café with my friend.
+🟡 User: I’m meeting my friend at a café. (친구 만나고 있음) 유사 답변
+
+I’m hanging out with my friend.
+I’m talking with my friend.
+I’m spending time with my friend.
+I’m relaxing with my friend.
+I’m enjoying time with my friend.
+I’m having a good time with my friend.
+I’m spending time here with my friend.
+I’m having fun with my friend.
+I’m hanging out with my friend at a café.
+I’m talking with my friend at a café.
+I’m spending time with my friend at a café.
+I’m relaxing with my friend at a café.
+I’m enjoying time with my friend at a café.
+I’m eating something with my friend at a café.
+I’m having a good time with my friend at a café.
+I’m spending time here with my friend at a café.
+I’m having fun with my friend at a café.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+🟡 User: Yes, I’m busy this evening. What’s up?
+(저녁에 바쁨) 유사 답변
+
+Yes, I have plans today evening. What’s up?
+Yes, I have plans this evening. What’s up?
+Yes, I’m not free this evening. What’s up?
+Yes, I’m not free today evening. What’s up?
+Yes, I already have plans. What’s up?
+Yes, I have no free time today. What’s up?
+Yes, I have no free time this evening. What’s up?
+Yes, I’m busy after this. What’s up?
+🟡 User: I’m not that busy. What’s up?
+(그럭저럭한 상태임) 유사 답변
+
+It’s not too bad. What’s up?
+I’m not too busy. What’s up?
+🟡 User: I’m not busy at all. What’s up?
+(전혀 바쁘지 않은 상태임) 유사 답변
+
+I’m not busy. What’s up?
+I’m free. What’s up?
+I’m free this evening. What’s up?
+I have some free time. What’s up?
+I have nothing to do. What’s up?
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+🟡 User: Sorry, I’m planning to have dinner with my friend soon.
+(곧 친구랑 저녁 먹을 예정) 유사 답변
+
+Sorry, I’m having dinner with my friend soon.
+Sorry, I’m eating dinner with my friend soon.
+Sorry, I’m meeting my friend for dinner soon.
+Sorry, I’m waiting at the café with my friend to have dinner soon.
+Sorry, I’m waiting at the café with my friend to eat dinner soon.
+Sorry, I’m sitting here with my friend to have dinner soon.
+Sorry, I’m sitting here with my friend to eat dinner soon.
+🟡 User: Yes, I’m sitting at the café.
+(카페에 앉아/기다리고 있음) 유사 답변
+
+Yes, I’m waiting at the café.
+Yes, I’m sitting at the table.
+Yes, I’m sitting by the window at the café.
+Yes, I’m sitting in the corner at the café.
+Yes, I’m waiting at the table.
+Yes, I’m sitting here at the café.

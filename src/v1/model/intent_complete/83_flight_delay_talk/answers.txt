@@ -1,0 +1,113 @@
+첫 번째 턴 유사 답변
+ans1-1
+ 
+
+
+
+
+
+
+🟡 User: Hold on! Our flight is delayed.
+(잠시만! 우리 비행기 지연됐어.) 유사 답변
+
+Our flight is delayed.
+Hold on! The flight is delayed.
+Hold on! Our plane is delayed.
+Hold on! The plane is delayed.
+Wait! Our flight is delayed.
+Wait! The flight is delayed.
+Wait! Our plane is delayed.
+Wait! The plane is delayed.
+두 번째 턴 유사 답변
+ans2-1
+
+
+
+
+
+
+
+🟡 User: They said it’s a 90-minute delay.
+(90분 지연이래.) 유사 답변
+
+They said it’s a one and a half hour delay.
+It’s a 90-minute delay.
+It’s a one and a half hour delay.
+They said the delay is 90 minutes.
+They said the delay is one and a half hours.
+They said it’s delayed for 90 minutes.
+They said it’s delayed for one and a half hours.
+They told me it’s a 90-minute delay
+They told me it’s a one and a half hour delay.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+
+
+
+🟡 User: They said the baggage is delayed at the airport.
+(수하물이 공항에서 지연되고 있대.) 유사 답변
+
+They said the baggage is delayed.
+The baggage is delayed at the airport.
+The baggage is delayed.
+They said the luggage is delayed at the airport.
+They said the luggage is delayed.
+The luggage is delayed at the airport.
+The luggage is delayed.
+They said the bags are delayed at the airport.
+They said the bags are delayed.
+The bags are delayed at the airport.
+The bags are delayed.
+They told me the baggage is delayed at the airport.
+They told me the baggage is delayed.
+They told me the luggage is delayed at the airport.
+They told me the luggage is delayed.
+They told me the bags are delayed at the airport.
+They told me the bags are delayed.
+
+
+
+
+
+
+
+🟡 User: They said strong wind is detected.
+(강풍이 감지되고 있대.) 유사 답변
+
+Strong wind is detected.
+They said strong wind is reported.
+Strong wind is reported.
+They said strong wind is noticed.
+Strong wind is noticed.
+They said strong wind is observed.
+Strong wind is observed.
+They told me strong wind is detected.
+They told me strong wind is reported.
+They told me strong wind is noticed.
+They told me strong wind is observed.
+
+
+
+
+
+
+
+🟡 User: They said the runway is slightly covered with snow.
+(활주로가 눈으로 약간 덮여 있대.) 유사 답변
+
+The runway is slightly covered with snow.
+They said the runway is covered with a little snow.
+They said the runway is covered with some snow.
+They said the runway is covered with snow.
+They said the runway is covered slightly with snow.
+They told me the runway is slightly covered with snow.
+They told me the runway is covered with a little snow.
+They told me the runway is covered with some snow.
+They told me the runway is covered with snow.
+They told me the runway is covered slightly with snow.

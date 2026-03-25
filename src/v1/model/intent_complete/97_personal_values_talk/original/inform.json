@@ -1,0 +1,334 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "모두의 가치관은 다르기 마련이에요. 요즘 중요하게 생각하는 가치에 대해 말하고 그 가치를 실현하는 과정에서 겪는 어려움도 함께 말해 보세요.",
+            "title": "점심 먹고 나서 커피를 안 마신다는 건 이상해."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "What do you care about most?",
+            "mission": "미션 1\n요즘 중요하게 생각하는 가치에 대해 말해 보세요.\n• 필수 사용 문법\n  - It is 형용사 + to 동사",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I think 미래를 위해 돈을 모으는 게 중요하다고\n키워드: save / for the future\n\n2. I think 건강을 유지하는 게 중요하다고\n키워드: stay healthy\n\n3. I think 오늘을 즐기는 게 중요하다고\n키워드: enjoy / today"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Oh, right. That's important. Are you saving money?",
+            "mission": "미션 2\n실현하는 과정에서 겪는 어려움에 대해 말해 보세요.\n• 필수 사용 문법\n  - It is 형용사 + to 동사",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Yes, but 쇼핑을 멈추는 게 어려워.\n키워드: hard / stop / shopping\n\n2. Yes, but 외식을 멈추는 게 어려워.\n키워드: hard / stop / eating out"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Oh, right. That's important. Do you work out these days?",
+            "mission": "미션 2\n실현하는 과정에서 겪는 어려움에 대해 말해 보세요.\n• 필수 사용 문법\n  - It is 형용사 + to 동사",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Yes, but 간식 먹는 걸 멈추는 게 어려워.\n키워드: hard / stop / eating\n\n2. Yes, but 자주 운동하는 게 어려워.\n키워드: hard / work out / often"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "Oh, right. That's important. Are you enjoying your day?",
+            "mission": "미션 2\n실현하는 과정에서 겪는 어려움에 대해 말해 보세요.\n• 필수 사용 문법\n  - It is 형용사 + to 동사",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Yes, but 미래에 대한 생각을 멈추는 게 어려워.\n키워드: hard / stop / thinking about\n\n2. Yes, but 작은 것들을 즐기는 게 어려워.\n키워드: hard / enjoy / the little things"
+        },
+        "4": {
+            "is_mission": false,
+            "question": "I'm trying to save money too, but it's not easy.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Let’s try together!\n같이 노력해보자!"
+        },
+        "5": {
+            "is_mission": false,
+            "question": "I'm trying to stay healthy too, but it's not easy.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Let’s try together!\n같이 노력해보자!"
+        },
+        "6": {
+            "is_mission": false,
+            "question": "I'm trying to enjoy my day too, but it's not easy.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Let’s try together!\n같이 노력해보자!"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "What do you care about most?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "What do you care about most?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Oh, right. That's important. Are you saving money?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I think it’s important to save money for the future.",
+                "I think it’s important to try to save money for the future.",
+                "I think it’s important to save money for my future.",
+                "I think it’s important to save money for a better future.",
+                "I think it’s important to save money for later.",
+                "I think it’s important to save some money for the future.",
+                "I think it’s important to save some money for my future.",
+                "I think it’s important to save some money for a better future.",
+                "I think it’s important to save some money for later."
+            ]
+        },
+        "1": {
+            "question": "What do you care about most?",
+            "question_index": "0",
+            "next_question": {
+                "2": "Oh, right. That's important. Do you work out these days?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I think it’s important to stay healthy.",
+                "I think it’s important to keep healthy.",
+                "I think it’s important to take care of my health.",
+                "I think it’s important to live a healthy life.",
+                "I think it’s important to keep my body healthy."
+            ]
+        },
+        "2": {
+            "question": "What do you care about most?",
+            "question_index": "0",
+            "next_question": {
+                "3": "Oh, right. That's important. Are you enjoying your day?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I think it’s important to enjoy today.",
+                "I think it’s important to enjoy the day.",
+                "I think it’s important to enjoy my day.",
+                "I think it’s important to enjoy life.",
+                "I think it’s important to enjoy every day.",
+                "I think it’s important to enjoy every moment.",
+                "I think it’s important to enjoy life every day."
+            ]
+        },
+        "3": {
+            "question": "Oh, right. That's important. Are you saving money?",
+            "question_index": "1",
+            "next_question": {
+                "4": "I'm trying to save money too, but it's not easy."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, but it’s hard to stop shopping.",
+                "Yes, but it’s hard not to shop.",
+                "Yes, but it’s hard to stop buying things.",
+                "Yes, but it’s hard to control my shopping.",
+                "Yes, but it’s hard to stop buying new things.",
+                "Yes, but it’s hard to stop going shopping.",
+                "Yes, but it’s difficult to stop shopping.",
+                "Yes, but it’s difficult not to shop.",
+                "Yes, but it’s difficult to stop buying things.",
+                "Yes, but it’s difficult to control my shopping.",
+                "Yes, but it’s difficult to stop buying new things.",
+                "Yes, but it’s difficult to stop going shopping."
+            ]
+        },
+        "4": {
+            "question": "Oh, right. That's important. Are you saving money?",
+            "question_index": "1",
+            "next_question": {
+                "4": "I'm trying to save money too, but it's not easy."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, but it's hard to stop eating out.",
+                "Yes, but it is hard to avoid eating out.",
+                "Yes, but it is hard to quit eating out.",
+                "Yes, but it is hard to stay away from eating out.",
+                "Yes, but it is hard to stop myself from eating out.",
+                "Yes, but it's difficult to stop eating out.",
+                "Yes, but it is difficult to avoid eating out.",
+                "Yes, but it is difficult to quit eating out.",
+                "Yes, but it is difficult to stay away from eating out.",
+                "Yes, but it is difficult to stop myself from eating out."
+            ]
+        },
+        "5": {
+            "question": "Oh, right. That's important. Do you work out these days?",
+            "question_index": "2",
+            "next_question": {
+                "5": "I'm trying to stay healthy too, but it's not easy."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, but it’s hard to stop eating snacks.",
+                "Yes, but it’s hard to stop eating sweets.",
+                "Yes, but it’s hard to stop eating unhealthy food.",
+                "Yes, but it’s hard to stop eating treats.",
+                "Yes, but it’s hard to avoid snacks.",
+                "Yes, but it’s difficult to stop eating snacks.",
+                "Yes, but it’s difficult to stop eating sweets.",
+                "Yes, but it’s difficult to stop eating unhealthy food.",
+                "Yes, but it’s difficult to stop eating treats.",
+                "Yes, but it’s difficult to avoid snacks."
+            ]
+        },
+        "6": {
+            "question": "Oh, right. That's important. Do you work out these days?",
+            "question_index": "2",
+            "next_question": {
+                "5": "I'm trying to stay healthy too, but it's not easy."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, but it’s hard to work out often.",
+                "Yes, but it’s hard to exercise often.",
+                "Yes, but it’s hard to exercise regularly.",
+                "Yes, but it’s hard to work out regularly.",
+                "Yes, but it’s hard to go to the gym often.",
+                "Yes, but it’s hard to keep exercising.",
+                "Yes, but it’s difficult to work out often.",
+                "Yes, but it’s difficult to exercise often.",
+                "Yes, but it’s difficult to exercise regularly.",
+                "Yes, but it’s difficult to work out regularly.",
+                "Yes, but it’s difficult to go to the gym often.",
+                "Yes, but it’s difficult to keep exercising."
+            ]
+        },
+        "7": {
+            "question": "Oh, right. That's important. Are you enjoying your day?",
+            "question_index": "3",
+            "next_question": {
+                "6": "I'm trying to enjoy my day too, but it's not easy."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, but it’s hard to stop thinking about the future.",
+                "Yes, but it’s hard to stop thinking about my future.",
+                "Yes, but it’s hard to stop worrying about the future.",
+                "Yes, but it’s hard to stop worrying about my future.",
+                "Yes, but it’s hard to stop planning for the future.",
+                "Yes, but it’s hard to stop planning for my future.",
+                "Yes, but it’s difficult to stop thinking about the future.",
+                "Yes, but it’s difficult to stop thinking about my future.",
+                "Yes, but it’s difficult to stop worrying about the future.",
+                "Yes, but it’s difficult to stop worrying about my future.",
+                "Yes, but it’s difficult to stop planning for the future.",
+                "Yes, but it’s difficult to stop planning for my future."
+            ]
+        },
+        "8": {
+            "question": "Oh, right. That's important. Are you enjoying your day?",
+            "question_index": "3",
+            "next_question": {
+                "6": "I'm trying to enjoy my day too, but it's not easy."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, but it’s hard to enjoy the little things.",
+                "Yes, but it’s hard to enjoy the little things in life.",
+                "Yes, but it’s hard to enjoy small things.",
+                "Yes, but it’s hard to enjoy everyday things.",
+                "Yes, but it’s hard to enjoy small moments.",
+                "Yes, but it’s hard to enjoy everyday moments.",
+                "Yes, but it’s difficult to enjoy the little things.",
+                "Yes, but it’s difficult to enjoy the little things in life.",
+                "Yes, but it’s difficult to enjoy small things.",
+                "Yes, but it’s difficult to enjoy everyday things.",
+                "Yes, but it’s difficult to enjoy small moments.",
+                "Yes, but it’s difficult to enjoy everyday moments."
+            ]
+        },
+        "9": {
+            "question": "I'm trying to save money too, but it's not easy.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Let’s try together!",
+                "Let’s try our best together!",
+                "Let’s do our best together!",
+                "Let’s do it together!",
+                "We can try together.",
+                "We can do it together.",
+                "We can try our best together.",
+                "We can do our best together."
+            ]
+        },
+        "10": {
+            "question": "I'm trying to stay healthy too, but it's not easy.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Let’s try together!",
+                "Let’s try our best together!",
+                "Let’s do our best together!",
+                "Let’s do it together!",
+                "We can try together.",
+                "We can do it together.",
+                "We can try our best together.",
+                "We can do our best together."
+            ]
+        },
+        "11": {
+            "question": "I'm trying to enjoy my day too, but it's not easy.",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Let’s try together!",
+                "Let’s try our best together!",
+                "Let’s do our best together!",
+                "Let’s do it together!",
+                "We can try together.",
+                "We can do it together.",
+                "We can try our best together.",
+                "We can do our best together."
+            ]
+        }
+    }
+}

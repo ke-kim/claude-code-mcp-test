@@ -1,0 +1,277 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "형사와 목격자 사이의 대화는 특정 시점에 어떤 일이 있었고 목격자가 무엇을 하였는지가 매우 중요해요. 목격자가 되었다고 가정하고 대화를 나눠보세요.",
+            "title": "과거진행 시제 긍정, 부정, 의문문"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "What were you doing at around 9 p.m. last night?",
+            "mission": "미션 1\n어젯밤 9시에 무엇을 하고 있었는지 말해 보세요.\n• 필수 사용 문법\n  - 과거진행 (was/were + 동사ing) (예: read/work/cook)",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. 나는 책을 읽고 있었어요 when I heard screaming.\n키워드: a book\n\n2. 나는 사무실에서 일하고 있었어요.\n키워드: at the office\n\n3. 나는 저녁을 요리 중이었어요 when I heard screaming.\n키워드: dinner"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Did you look outside to see what it was?",
+            "mission": "미션 2\n어젯밤의 상황을 구체적으로 묻는 형사의 질문에 답해보세요.\n\n2-1\n무엇을 봤는지 물어보는 질문에 보고 있지 않았다고 답해보세요.\n• 필수 사용 문법\n  - 과거진행 부정 (wasn't/weren't + 동사ing)\n\n2-2\n집에 늦게 도착했냐는 질문에 운전하고 있었다고 답해보세요.\n• 필수 사용 문법\n  - 과거진행 (was/were + 동사ing)\n\n2-3\n무엇을 봤는지 물어보는 질문에 보고 있지 않았다고 답해보세요.\n• 필수 사용 문법\n  - 과거진행 부정 (wasn't/weren't + 동사ing)",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. 밖을 보지 않고 있었어요 because I was so scared.\n키워드: look outside"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Did you come home later that night?",
+            "mission": "미션 2\n어젯밤의 상황을 구체적으로 묻는 형사의 질문에 답해보세요.\n\n2-1\n무엇을 봤는지 물어보는 질문에 보고 있지 않았다고 답해보세요.\n• 필수 사용 문법\n  - 과거진행 부정 (wasn't/weren't + 동사ing)\n\n2-2\n집에 늦게 도착했냐는 질문에 운전하고 있었다고 답해보세요.\n• 필수 사용 문법\n  - 과거진행 (was/were + 동사ing)\n\n2-3\n무엇을 봤는지 물어보는 질문에 보고 있지 않았다고 답해보세요.\n• 필수 사용 문법\n  - 과거진행 부정 (wasn't/weren't + 동사ing)",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 밤 10시쯤 운전해서 집에 가는 중이었어요.\n키워드: home / around 10 p.m."
+        },
+        "3": {
+            "is_mission": true,
+            "question": "Did you see anything outside your kitchen window?",
+            "mission": "미션 2\n어젯밤의 상황을 구체적으로 묻는 형사의 질문에 답해보세요.\n\n2-1\n무엇을 봤는지 물어보는 질문에 보고 있지 않았다고 답해보세요.\n• 필수 사용 문법\n  - 과거진행 부정 (wasn't/weren't + 동사ing)\n\n2-2\n집에 늦게 도착했냐는 질문에 운전하고 있었다고 답해보세요.\n• 필수 사용 문법\n  - 과거진행 (was/were + 동사ing)\n\n2-3\n무엇을 봤는지 물어보는 질문에 보고 있지 않았다고 답해보세요.\n• 필수 사용 문법\n  - 과거진행 부정 (wasn't/weren't + 동사ing)",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 그때 나는 창밖을 보고 있지 않았어요.\n키워드: window / at that time"
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Did you hear anything else?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. No, it was quiet after that.\n아니요, 그 뒤로는 조용했어요."
+        },
+        "5": {
+            "is_mission": false,
+            "question": "Did you notice anything strange on your way home?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. No, everything seemed normal.\n아니요, 모든 게 평소처럼 보였어요."
+        },
+        "6": {
+            "is_mission": false,
+            "question": "Did anyone come into your house?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. No, the door was locked.\n아니요, 문이 잠겨있었어요."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "What were you doing at around 9 p.m. last night?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "What were you doing at around 9 p.m. last night?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Did you look outside to see what it was?"
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I was reading a book when I heard screaming.",
+                "I was reading a book.",
+                "I was reading a book last night.",
+                "I was reading a book when I heard a scream.",
+                "I was reading a book when I heard someone scream.",
+                "I was reading a book when I heard screaming outside.",
+                "I was reading a book at around 9 p.m. last night."
+            ]
+        },
+        "1": {
+            "question": "What were you doing at around 9 p.m. last night?",
+            "question_index": "0",
+            "next_question": {
+                "2": "Did you come home later that night?"
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I was working at the office.",
+                "I was working.",
+                "I was working at my office.",
+                "I was working late at the office.",
+                "I was working late at my office.",
+                "I was doing some work at the office.",
+                "I was doing some work at my office."
+            ]
+        },
+        "2": {
+            "question": "What were you doing at around 9 p.m. last night?",
+            "question_index": "0",
+            "next_question": {
+                "3": "Did you see anything outside your kitchen window?"
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-3"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I was cooking dinner when I heard screaming.",
+                "I was cooking dinner.",
+                "I was cooking dinner when I heard a scream.",
+                "I was cooking dinner when I heard someone scream.",
+                "I was cooking dinner when I heard screaming outside.",
+                "I was cooking when I heard screaming.",
+                "I was cooking when I heard a scream.",
+                "I was cooking when I heard someone scream.",
+                "I was cooking when I heard screaming outside.",
+                "I was cooking dinner in the kitchen when I heard screaming.",
+                "I was cooking dinner in the kitchen when I heard a scream.",
+                "I was cooking dinner in the kitchen when I heard someone scream.",
+                "I was cooking dinner in the kitchen when I heard screaming outside."
+            ]
+        },
+        "3": {
+            "question": "Did you look outside to see what it was?",
+            "question_index": "1",
+            "next_question": {
+                "4": "Did you hear anything else?"
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I wasn't looking outside because I was so scared.",
+                "I wasn’t looking outside.",
+                "I wasn’t looking outside the window because I was so scared.",
+                "I wasn’t checking outside because I was so scared.",
+                "I wasn’t looking outside then because I was so scared.",
+                "I wasn't looking outside because I was scared.",
+                "I wasn’t looking outside the window because I was scared.",
+                "I wasn’t checking outside because I was scared.",
+                "I wasn’t looking outside then because I was scared."
+            ]
+        },
+        "4": {
+            "question": "Did you come home later that night?",
+            "question_index": "2",
+            "next_question": {
+                "5": "Did you notice anything strange on your way home?"
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I was driving home around 10 p.m.",
+                "I was driving home.",
+                "I was driving around 10 p.m.",
+                "I was going home by car around 10 p.m.",
+                "I was going home around 10 p.m.",
+                "I was driving back home around 10 p.m.",
+                "I was driving home from work around 10 p.m.",
+                "I was going back home around 10 p.m."
+            ]
+        },
+        "5": {
+            "question": "Did you see anything outside your kitchen window?",
+            "question_index": "3",
+            "next_question": {
+                "6": "Did anyone come into your house?"
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-3"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I wasn’t looking out the window at that time.",
+                "I wasn’t looking out the window.",
+                "I wasn’t looking out at that time.",
+                "I wasn’t checking outside at that time.",
+                "I wasn’t checking outside the window at that time.",
+                "I wasn’t looking out the window then.",
+                "I wasn’t looking out then.",
+                "I wasn’t checking outside then.",
+                "I wasn’t checking outside the window then."
+            ]
+        },
+        "6": {
+            "question": "Did you hear anything else?",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, it was quiet after that.",
+                "It was quiet after that.",
+                "No, it stayed quiet after that.",
+                "No, it was very quiet after that.",
+                "No, it became quiet after that.",
+                "No, it was silent after that.",
+                "No, it was really quiet after that."
+            ]
+        },
+        "7": {
+            "question": "Did you notice anything strange on your way home?",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, everything seemed normal.",
+                "Everything seemed normal.",
+                "No, everything looked normal.",
+                "No, everything was normal.",
+                "No, everything seemed fine.",
+                "No, everything looked fine.",
+                "No, everything was fine.",
+                "No, everything seemed okay.",
+                "No, everything looked okay.",
+                "No, everything was okay."
+            ]
+        },
+        "8": {
+            "question": "Did anyone come into your house?",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, the door was locked.",
+                "No, my door was locked.",
+                "No, no one opened the door.",
+                "No, the entrance was locked.",
+                "No, the door stayed locked.",
+                "No, the door was closed.",
+                "No, the door stayed closed."
+            ]
+        }
+    }
+}

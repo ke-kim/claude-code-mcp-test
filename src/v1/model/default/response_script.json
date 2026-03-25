@@ -1,0 +1,23 @@
+{
+    "repeat_answers": {
+        "-101":"Sorry, could you say that again?",
+        "-102":"Could you say that again, please?",
+        "-103":"Sorry, could you repeat that in another way?",
+        "-104":"Could you repeat that in another way, please?",
+        "-105":"Sorry, I didn't catch that. Could you explain it again?",
+        "-106":"I didn't catch that. Could you explain it again, please?",
+        "-107":"Sorry, I'm having trouble understanding. Can you say it again?",
+        "-108":"I'm having trouble understanding. Can you say it again, please?"
+    },
+    "bad_answers":{
+        "-201": "Try again using the keyword below.",
+        "-202": "Please rephrase your sentence using the keyword below.",
+        "-203": "Can you try to say that again, but include the keyword below?",
+        "-204": "Let's try that again with the keyword below.",
+        "-205": "Please use the keyword below and try again.",
+        "-206": "Why don't you try again using the keyword below?",
+        "-207": "Why don't you rephrase that with the keyword below?",
+        "-208": "Why don't you include the keyword below and say it again?",
+        "-209": "Why don't you use the keyword below and try one more time?"
+    }
+}

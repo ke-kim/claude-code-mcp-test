@@ -1,0 +1,256 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "특별한 이유로 평소에 안 마시던 음료를 마시는 경우들이 종종 있어요. 그런 상황을 가정하여 대화를 나눠보세요.",
+            "title": "오늘 치마 입었네!? 너 원래 치마 안 입잖아."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "It looks tasty. What are you drinking?",
+            "mission": "미션 1\n음료를 마시고 있다고 말해 보세요.\n• 필수 사용 문법\n  - 현재진행 (am/are/is + 동사ing)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 커피 마시는 중이에요.\n키워드: having / coffee\n\n2. 바닐라 라테 마시는 중이에요.\n키워드: having / vanilla latte\n\n3. 레모네이드 마시는 중이에요.\n키워드: having / lemonade"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "You don't usually drink coffee, do you?",
+            "mission": "미션 2\n상대방이 언급한 음료를 마시지 않는다고 말해 보세요.\n• 필수 사용 문법\n  - don't",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. That’s right. 카페인 때문에 보통 커피는 안 마셔요.\n키워드: usually / drink / because of caffeine"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "You don't usually drink sweet drinks, do you?",
+            "mission": "미션 2\n상대방이 언급한 음료를 마시지 않는다고 말해 보세요.\n• 필수 사용 문법\n  - don't",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. That’s right. 단 음료는 잘 안 마셔요.\n키워드: usually / drink / sweet drinks"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "You don't usually drink soda, do you?",
+            "mission": "미션 2\n상대방이 언급한 음료를 마시지 않는다고 말해 보세요.\n• 필수 사용 문법\n  - don't",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. That’s right. 탄산음료는 보통 안 마셔요.\n키워드: usually / drink / soda"
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Then why are you drinking it today?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I have lots of work tonight, so I need coffee to stay awake.\n오늘밤 해야 할 일이 너무 많아서 깨어 있기 위해 커피가 필요해요."
+        },
+        "5": {
+            "is_mission": false,
+            "question": "So why are you having one today?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I worked really hard today, so I want something sweet.\n오늘 너무 열심히 일해서, 달달한 게 먹고 싶어요."
+        },
+        "6": {
+            "is_mission": false,
+            "question": "So why are you having one today?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I ate something greasy.\n느끼한 것을 먹었어요."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "It looks tasty. What are you drinking?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "It looks tasty. What are you drinking?",
+            "question_index": "0",
+            "next_question": {
+                "1": "You don't usually drink coffee, do you?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m having coffee.",
+                "I’m having some coffee.",
+                "I’m having my coffee.",
+                "I’m drinking coffee.",
+                "I’m drinking some coffee.",
+                "I’m drinking my coffee.",
+                "I’m enjoying coffee.",
+                "I’m enjoying my coffee.",
+                "I’m enjoying some coffee."
+            ]
+        },
+        "1": {
+            "question": "It looks tasty. What are you drinking?",
+            "question_index": "0",
+            "next_question": {
+                "2": "You don't usually drink sweet drinks, do you?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m having a vanilla latte.",
+                "I’m having some vanilla latte.",
+                "I’m having my vanilla latte.",
+                "I’m drinking vanilla latte.",
+                "I’m drinking some vanilla latte.",
+                "I’m drinking my vanilla latte.",
+                "I’m enjoying vanilla latte.",
+                "I’m enjoying my vanilla latte.",
+                "I’m enjoying some vanilla latte."
+            ]
+        },
+        "2": {
+            "question": "It looks tasty. What are you drinking?",
+            "question_index": "0",
+            "next_question": {
+                "3": "You don't usually drink soda, do you?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m having a lemonade.",
+                "I’m having some lemonade.",
+                "I’m having my lemonade.",
+                "I’m drinking lemonade.",
+                "I’m drinking some lemonade.",
+                "I’m drinking my lemonade.",
+                "I’m enjoying lemonade.",
+                "I’m enjoying my lemonade.",
+                "I’m enjoying some lemonade."
+            ]
+        },
+        "3": {
+            "question": "You don't usually drink coffee, do you?",
+            "question_index": "1",
+            "next_question": {
+                "4": "Then why are you drinking it today?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That’s right. I don’t usually drink coffee because of caffeine.",
+                "That’s right. Usually I don’t drink coffee because of caffeine.",
+                "That’s right. I usually don’t drink coffee because of caffeine.",
+                "That’s right. I don’t usually drink coffee.",
+                "That’s right. Usually I don’t drink coffee.",
+                "That’s right. I usually don’t drink coffee.",
+                "I don’t usually drink coffee because of caffeine.",
+                "Usually I don’t drink coffee because of caffeine.",
+                "I usually don’t drink coffee because of caffeine.",
+                "I don’t usually drink coffee.",
+                "Usually I don’t drink coffee.",
+                "I usually don’t drink coffee."
+            ]
+        },
+        "4": {
+            "question": "You don't usually drink sweet drinks, do you?",
+            "question_index": "2",
+            "next_question": {
+                "5": "So why are you having one today?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That’s right. I don’t usually drink sweet drinks.",
+                "That’s right. Usually I don’t drink sweet drinks.",
+                "That’s right. I usually don’t drink sweet drinks.",
+                "I don’t usually drink sweet drinks.",
+                "Usually I don’t drink sweet drinks.",
+                "I usually don’t drink sweet drinks."
+            ]
+        },
+        "5": {
+            "question": "You don't usually drink soda, do you?",
+            "question_index": "3",
+            "next_question": {
+                "6": "So why are you having one today?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That’s right. I don’t usually drink soda.",
+                "That’s right. Usually I don’t drink soda.",
+                "That’s right. I usually don’t drink soda.",
+                "I don’t usually drink soda.",
+                "Usually I don’t drink soda.",
+                "I usually don’t drink soda."
+            ]
+        },
+        "6": {
+            "question": "Then why are you drinking it today?",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I have lots of work tonight, so I need coffee to stay awake.",
+                "I have lots of work tonight.",
+                "I have lots of work tonight, so I need coffee to keep awake.",
+                "I have a lot of work tonight, so I need coffee to stay awake.",
+                "I have a lot of work tonight, so I need coffee to keep awake.",
+                "I need coffee because I have lots of work tonight.",
+                "I need coffee because I have a lot of work tonight."
+            ]
+        },
+        "7": {
+            "question": "So why are you having one today?",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I worked really hard today, so I want something sweet.",
+                "I worked really hard today.",
+                "I worked really hard today, so I’m craving something sweet.",
+                "I worked really hard today, so I want some sweets.",
+                "I worked so hard today, so I’m craving something sweet.",
+                "I worked so hard today, so I want some sweets.",
+                "I worked so hard today, so I want something sweet.",
+                "I worked hard today, so I’m craving something sweet.",
+                "I worked hard today, so I want some sweets.",
+                "I worked hard today, so I want something sweet."
+            ]
+        },
+        "8": {
+            "question": "So why are you having one today?",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I ate something greasy.",
+                "I ate greasy food.",
+                "I had greasy food.",
+                "I had something greasy.",
+                "I ate a greasy meal.",
+                "I had a greasy meal."
+            ]
+        }
+    }
+}

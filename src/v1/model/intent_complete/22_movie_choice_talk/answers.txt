@@ -1,0 +1,76 @@
+첫 번째 턴 유사 답변
+ques1
+
+
+
+
+🟡 User: Are there good movies on {name of OTT}?
+(OTT에 좋은 영화가 있나요? 라는 의미의 유사표현)
+
+Are there interesting movies on {name of OTT}?
+Are there popular movies on {name of OTT}?
+Are there exciting movies on {name of OTT}?
+Are there fun movies on {name of OTT}?
+Are there nice movies on {name of OTT}?
+두 번째 턴 유사 답변
+ques2
+
+
+
+
+🟡 User:  Are there any other genres?
+(다른 장르 중에 볼 만한 게 있나요? 라는 의미의 유사표현)
+
+Are there any other good genres?
+Are there any other genres we can watch?
+Are there any other genres worth watching?
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+🟡 User: I want to watch the action movie.
+(액션 영화를 보겠다는 의미의 유사표현)
+
+I want to see the action movie.
+I would like to watch the action movie.
+I would like to see the action movie.
+I want the action movie.
+
+
+
+
+🟡 User: The crime thriller sounds more interesting.
+(범죄 스릴러 보겠다는 의미의 유사답변)
+
+The crime thriller looks more interesting.
+The crime thriller seems more interesting.
+The crime thriller looks fun.
+The crime thriller seems fun.
+The crime thriller sounds fun.
+The crime thriller looks exciting.
+The crime thriller seems exciting.
+The crime thriller sounds exciting.
+The crime thriller looks better.
+The crime thriller seems better.
+The crime thriller sounds better.
+The crime thriller looks cool.
+The crime thriller seems cool.
+The crime thriller sounds cool.
+
+
+
+
+🟡 User:  Let’s watch the comedy movie.
+(코미디 영화를 보자는 의미의 유사표현)
+
+Let’s see the comedy movie.
+Let’s watch that comedy movie.
+Let’s see that comedy movie.
+Let’s watch the comedy.
+Let’s see the comedy.
+Let’s watch that comedy.
+Let’s see that comedy.

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>챗봇 시나리오 편집기</title>
+  <link rel="stylesheet" href="/css/editor.css?v=5">
+  <!-- jsPlumb Community Edition (local) -->
+  <script src="/js/jsplumb.min.js"></script>
+</head>
+<body>
+
+<!-- ── Toolbar ── -->
+<div id="toolbar">
+  <h1>🤖 챗봇 편집기</h1>
+  <select id="project-select">
+    <option value="">-- 프로젝트 선택 --</option>
+  </select>
+
+  <!-- Feature 4: node-add dropdown -->
+  <div class="dropdown-wrap" id="node-add-dropdown-wrap">
+    <button class="toolbar-btn" id="btn-add-node">+ 노드 추가 ▾</button>
+    <div class="dropdown-menu hidden" id="node-add-menu">
+      <button class="dropdown-item" id="btn-add-normal">◆ 일반 노드</button>
+      <button class="dropdown-item" id="btn-add-mission">★ 미션 노드</button>
+    </div>
+  </div>
+
+  <button class="toolbar-btn" id="btn-save">💾 저장 (Ctrl+S)</button>
+  <button class="toolbar-btn" id="btn-revert">↩ 원본으로 되돌리기</button>
+  <button class="toolbar-btn" id="btn-fit">⊞ 화면 맞춤</button>
+  <button class="toolbar-btn" id="btn-zoom-in">+</button>
+  <button class="toolbar-btn" id="btn-zoom-out">−</button>
+  <button class="toolbar-btn" id="btn-chat-test">🧪 챗봇 테스트</button>
+  <span id="status-msg">프로젝트를 선택하세요</span>
+</div>
+
+<!-- ── Main ── -->
+<div id="main">
+
+  <!-- Canvas area -->
+  <div id="canvas-wrapper">
+    <div id="canvas"></div>
+  </div>
+
+  <!-- Properties panel -->
+  <div id="panel" class="hidden">
+    <div id="panel-header">
+      <span>속성 편집</span>
+      <button id="panel-close">✕</button>
+    </div>
+    <div id="panel-content">
+      <p style="color:#999;font-size:12px;margin-top:20px;text-align:center;">노드를 클릭하면 속성이 표시됩니다.</p>
+    </div>
+    <div id="panel-actions">
+      <button class="panel-btn" id="btn-apply">적용</button>
+      <button class="panel-btn" id="btn-delete">삭제</button>
+    </div>
+  </div>
+
+  <!-- Chatbot test panel -->
+  <div id="chat-panel" class="hidden">
+    <div id="chat-panel-header">
+      <span>🧪 챗봇 테스트</span>
+      <span id="chat-dirty-badge" class="hidden">미저장 변경 포함</span>
+      <button id="chat-panel-close">✕</button>
+    </div>
+    <div id="chat-messages"></div>
+    <div id="chat-input-area">
+      <div id="chat-controls">
+        <button id="btn-chat-reset">↺ 초기화</button>
+      </div>
+      <div id="chat-input-row">
+        <input type="text" id="chat-input" placeholder="답변을 입력하세요..." disabled />
+        <button id="btn-chat-send" disabled>전송</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Floating edge delete button -->
+<div id="edge-delete-btn">× 삭제</div>
+
+<!-- Toast notification -->
+<div id="toast"></div>
+
+<!-- Feature 5: right-click context menu -->
+<div id="node-context-menu" class="hidden">
+  <div class="ctx-item" id="ctx-test-node">🔍 이 질문 테스트</div>
+</div>
+
+<!-- Feature 5: single-node test popup -->
+<div id="node-test-popup" class="hidden">
+  <div id="node-test-popup-inner">
+    <div id="node-test-header">
+      <span>질문 테스트</span>
+      <button id="node-test-close">✕</button>
+    </div>
+    <div id="node-test-messages"></div>
+    <div id="node-test-input-row">
+      <input type="text" id="node-test-input" placeholder="답변을 입력하세요...">
+      <button id="node-test-send">전송</button>
+    </div>
+  </div>
+</div>
+
+<!-- Scripts (order matters: api → canvas → node → editor) -->
+<script src="/js/api.js?v=4"></script>
+<script src="/js/canvas.js?v=4"></script>
+<script src="/js/node.js?v=4"></script>
+<script src="/js/editor.js?v=4"></script>
+
+</body>
+</html>

@@ -1,0 +1,97 @@
+첫 번째 턴 유사 답변
+ans1
+
+
+
+
+
+
+
+🟡 User: Didn’t you hear that? 
+(못들었어? 라는 의미의 유사표현)
+
+Didn’t you hear?
+Didn’t you get that?
+You didn’t hear that?
+You didn’t get that?
+두 번째 턴 유사 답변
+ans2
+
+
+
+
+
+
+
+🟡 User: They say that there’s going to be big news.
+(중요한 소식이 있을 예정이라고 해요. 라는 의미의 유사표현)
+
+They say that big news is coming.
+They say that there will be big news.
+They say that there’s going to be important news.
+They say that there’s going to be a big announcement.
+They say that a big announcement is coming.
+They say that the company will make a big announcement.
+They say that they will make a big announcement.
+They say that there will be a big announcement. 
+They say that there’s going to be an important announcement.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+🟡  User: I think that the company is planning big changes.
+(내 생각에 회사가 큰 변화를 계획하고 있는 것 같아. 라는 의미의 유사 표현)
+
+I think that the company is planning some big changes.
+I think that the company will make big changes.
+I think that the company is planning to make big changes.
+I think that the company will make some big changes.
+I think that the company is going to make big changes.
+I think that the company will change some parts.
+
+
+
+
+
+
+
+🟡 User:  I heard that some employees might lose their jobs.
+(내가 듣기로 몇몇 직원이 일자리를 잃게 될 수도 있대. 라는 의미의 유사표현)
+
+I heard that some employees will lose their jobs.
+I heard that some workers will lose their jobs.
+I heard that some employees might be fired.
+I heard that some workers might be fired.
+I heard that some employees could lose their jobs.
+I heard that some workers could lose their jobs.
+I heard that some employees may be fired.
+I heard that some workers may be fired.
+네 번째 턴 유사 답변
+ans4-1
+ans4-2
+
+
+
+
+
+
+
+🟡 User: It’s possible, but nothing is official yet.  (가능하지, 하지만 어느 것도 아직은 공식적인 것은 없어. 라는 의미의 유사표현)
+
+It’s possible, but it’s not official yet.
+It’s possible, but we don’t know for sure yet.
+It’s possible, but nothing is decided yet.
+It’s possible, but no official news yet.
+
+
+
+
+
+
+
+🟡 User: I just hope our team will be okay.
+(난 단지 우리 팀은 괜찮길 바라. 라는 의미의 유사표현)
+
+I just hope our team will be fine.
+I just hope our team will be safe.
+I just hope our team won’t be affected.
+I just hope our team will be alright.

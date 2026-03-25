@@ -1,0 +1,221 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "휴대 전화기를 새로 장만하면 기능과 사양에 관한 대화를 종종 하지요. 카메라의 성능, 저장용량, 속도 등에 대해서 대화를 나눠보세요.",
+            "title": "이 영상은 100만 뷰를 찍었어요!"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "I heard that you bought a new phone.",
+            "mission": "미션 1\n새로운 휴대 전화기가 성능 좋은 카메라나, AI 기능, 또는 큰 액정을 가졌다고 말해 보세요.\n• 필수 사용 문법\n  - 사물주어 + have(has)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 카메라 성능이 정말 좋아요.\n키워드: a good camera\n\n2. 네, 다양한 인공지능 기능이 있어요.\n키워드: various / features\n\n3. 네, 화면이 아주 커요.\n키워드: screen"
+        },
+        "1": {
+            "is_mission": false,
+            "question": "That sounds nice. Does it work fast?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. It has a powerful processor, so it’s very fast.\n프로세서가 강력해서 아주 빨라요.\n\n2. Well, I don’t really have any problems.\n글쎄요… 불편함은 거의 없어요.\n\n3. It feels a bit slow when I use the AI features.\n인공지능 기능을 사용할 때는 조금 느려지는 것 같아요."
+        },
+        "2": {
+            "is_mission": true,
+            "question": "I see. Does it have enough storage?",
+            "mission": "미션 2\n새로운 휴대 전화기 용량이 충분한지, 제한적인지 말해 보세요.\n• 필수 사용 문법\n  - 사물주어 + have(has)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 512기가 바이트나 있어요.\n키워드: as much as / of storage\n\n2. 용량이 제한되어 있어서 so it got full quickly.\n키워드: limited storage"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "I heard that you bought a new phone."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "I heard that you bought a new phone.",
+            "question_index": "0",
+            "next_question": {
+                "1": "That sounds nice. Does it work fast?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, it has a really good camera.",
+                "It has a really good camera.",
+                "It has an excellent camera.",
+                "It has a fantastic camera.",
+                "It has a nice camera.",
+                "It has a great camera.",
+                "It has an amazing camera.",
+                "Yes, it has an excellent camera.",
+                "Yes, it has a fantastic camera.",
+                "Yes, it has a nice camera.",
+                "Yes, it has a great camera.",
+                "Yes, it has an amazing camera."
+            ]
+        },
+        "1": {
+            "question": "I heard that you bought a new phone.",
+            "question_index": "0",
+            "next_question": {
+                "1": "That sounds nice. Does it work fast?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, it has various AI features.",
+                "It has various AI features.",
+                "It has various AI functions.",
+                "It has many AI features.",
+                "It has many AI functions.",
+                "Yes, it has various AI functions.",
+                "Yes, it has many AI features.",
+                "Yes, it has many AI functions."
+            ]
+        },
+        "2": {
+            "question": "I heard that you bought a new phone.",
+            "question_index": "0",
+            "next_question": {
+                "1": "That sounds nice. Does it work fast?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, it has a very large screen.",
+                "It has a very large screen.",
+                "It has a wide screen.",
+                "It has a very wide screen.",
+                "It has a large screen.",
+                "It has a big screen.",
+                "It has a very big screen.",
+                "Yes, it has a wide screen.",
+                "Yes, it has a very wide screen.",
+                "Yes, it has a large screen.",
+                "Yes, it has a big screen.",
+                "Yes, it has a very big screen.",
+                "Yes, it has a wide display.",
+                "Yes, it has a very wide display.",
+                "Yes, it has a large display.",
+                "Yes, it has a very large display.",
+                "Yes, it has a big display.",
+                "Yes, it has a very big display."
+            ]
+        },
+        "3": {
+            "question": "That sounds nice. Does it work fast?",
+            "question_index": "1",
+            "next_question": {
+                "2": "I see. Does it have enough storage?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It has a powerful processor, so it’s very fast.",
+                "It has a fast processor, so it’s very fast.",
+                "It has a quick processor, so it’s very fast.",
+                "It has a speedy processor, so it’s very fast."
+            ]
+        },
+        "4": {
+            "question": "That sounds nice. Does it work fast?",
+            "question_index": "1",
+            "next_question": {
+                "2": "I see. Does it have enough storage?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Well, I don’t really have any problems.",
+                "I don’t really have any problems.",
+                "Well, I don't have any problems.",
+                "Well, I don't have any difficulties.",
+                "Well, I don't really have any difficulties.",
+                "Well, there are no problems.",
+                "Well, there are few problems.",
+                "Well, I use it without any problems."
+            ]
+        },
+        "5": {
+            "question": "That sounds nice. Does it work fast?",
+            "question_index": "1",
+            "next_question": {
+                "2": "I see. Does it have enough storage?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It feels a bit slow when I use the AI features.",
+                "It gets a bit slow when I use the AI features.",
+                "It’s not very fast when I use the AI features.",
+                "It slows down when I use the AI features.",
+                "It’s slow when I use the AI features.",
+                "It feels a bit slow when I use the AI functions.",
+                "It gets a bit slow when I use the AI functions.",
+                "It’s not very fast when I use the AI functions.",
+                "It slows down when I use the AI functions.",
+                "It’s slow when I use the AI functions."
+            ]
+        },
+        "6": {
+            "question": "I see. Does it have enough storage?",
+            "question_index": "2",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It has as much as 512GB of storage.",
+                "It has as much as 512GB of storage space.",
+                "It has a lot of memory.",
+                "It has a lot of storage.",
+                "It has 512GB of storage.",
+                "It has 512GB."
+            ]
+        },
+        "7": {
+            "question": "I see. Does it have enough storage?",
+            "question_index": "2",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It has limited storage, so it got full quickly.",
+                "It has limited storage.",
+                "It has little storage.",
+                "It has minimal storage.",
+                "It has not much storage.",
+                "It has little storage, so it got full quickly.",
+                "It has minimal storage, so it got full quickly.",
+                "It has not much storage, so it got full quickly."
+            ]
+        }
+    }
+}

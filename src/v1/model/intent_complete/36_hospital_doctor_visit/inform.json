@@ -1,0 +1,249 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "몸이 아파서 병원에 왔어요. 의사와 증상과 치료에 대한 대화를 나눠 보세요.",
+            "title": "should vs. have to"
+        },
+        "0": {
+            "is_mission": false,
+            "question": "What brings you in today?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. My nose is stuffy and my throat hurts a lot.\n코가 막히고 목이 많이 아파요.\n\n2. I have a stomachache after meals.\n식사 후에 배가 아파요."
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Let me see.",
+            "mission": "미션 1\n검사 필요성 혹은 상태에 대해 물어 보세요.\n\n1-1\n코가 막히고 목이 아프다 하니 코와 목을 자세히 보셨어요. 코로나 검사를 해야 하는지 물어보세요.\n• 필수 사용 문법\n  - have to\n\n1-2\n복통이 우려할 만한 상태인지 물어 보세요.\n• 필수 사용 문법\n  - should",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 제가 코로나 검사를 받아야 하나요?\n키워드: a COVID test"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Let me see.",
+            "mission": "미션 1\n검사 필요성 혹은 상태에 대해 물어 보세요.\n\n1-1\n코가 막히고 목이 아프다 하니 코와 목을 자세히 보셨어요. 코로나 검사를 해야 하는지 물어보세요.\\6\n• 필수 사용 문법\n  - have to\n\n1-2\n복통이 우려할 만한 상태인지 물어 보세요.\n• 필수 사용 문법\n  - should",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 제가 걱정해야 하나요?\n키워드: be worried"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "I don't think it's needed. It just seems like a light cold.",
+            "mission": "미션 2\n건강 관리를 위해 특정 행동을 해야 하는지 물어 보세요.\n\n2-1\n약을 먹어야 하는지 물어 보세요.\n• 필수 사용 문법\n  - should\n\n2-2\n식단을 바꿔야 하는지 물어 보세요.\n• 필수 사용 문법\n  - have to",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 제가 약을 먹어야 하나요?\n키워드: some medicine"
+        },
+        "4": {
+            "is_mission": true,
+            "question": "It looks like a stomach upset. Avoid heavy or spicy food for now.",
+            "mission": "미션 2\n건강 관리를 위해 특정 행동을 해야 하는지 물어 보세요.\n\n2-1\n약을 먹어야 하는지 물어 보세요.\n• 필수 사용 문법\n  - should\n\n2-2\n식단을 바꿔야 하는지 물어 보세요.\n• 필수 사용 문법\n  - have to",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 제가 식단을 완전히 바꿔야 하나요?\n키워드: my diet / completely"
+        },
+        "5": {
+            "is_mission": false,
+            "question": "Yes. Also, drink warm water and get some rest.",
+            "guide": "아래 문장을 말해 보세요.\n\nOkay, I’ll do that. Thank you.\n네, 그렇게 할게요. 감사합니다."
+        },
+        "6": {
+            "is_mission": false,
+            "question": "Not completely, but you should eat smaller meals more often.",
+            "guide": "아래 문장을 말해 보세요.\n\nOkay, I’ll do that. Thank you.\n네, 그렇게 할게요. 감사합니다."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "What brings you in today?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "What brings you in today?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Let me see."
+            },
+            "next_mission": [
+                "1-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "My nose is stuffy and my throat hurts a lot.",
+                "My nose is stuffy and my throat hurts.",
+                "I have a stuffy nose and a sore throat.",
+                "I have a stuffy nose and my throat hurts a lot.",
+                "I have a blocked nose and sore throat.",
+                "My nose is blocked and my throat hurts a lot.",
+                "I have a blocked nose and my throat hurts a lot."
+            ]
+        },
+        "1": {
+            "question": "What brings you in today?",
+            "question_index": "0",
+            "next_question": {
+                "2": "Let me see."
+            },
+            "next_mission": [
+                "1-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I have a stomachache after meals.",
+                "I have a stomachache.",
+                "I have a stomachache after eating.",
+                "I have a stomachache after I eat.",
+                "My stomach hurts after meals.",
+                "My stomach hurts after eating.",
+                "My stomach hurts after I eat.",
+                "I feel stomach pain after meals.",
+                "I feel stomach pain after eating.",
+                "I feel stomach pain after I eat."
+            ]
+        },
+        "2": {
+            "question": "Let me see.",
+            "question_index": "1",
+            "next_question": {
+                "3": "I don't think it's needed. It just seems like a light cold."
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-1"
+            ],
+            "cleared_mission": [
+                "1-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Do I have to take a COVID test?",
+                "Do I have to get a COVID test?",
+                "Do I have to take a COVID-19 test?",
+                "Do I have to get a COVID-19 test?",
+                "Do I have to take a test for COVID?",
+                "Do I have to take a test for COVID-19?"
+            ]
+        },
+        "3": {
+            "question": "Let me see.",
+            "question_index": "2",
+            "next_question": {
+                "4": "It looks like a stomach upset. Avoid heavy or spicy food for now."
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-2"
+            ],
+            "cleared_mission": [
+                "1-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Should I be worried?",
+                "Should I be worried about it?",
+                "Should I be concerned?",
+                "Should I feel worried?",
+                "Should I be nervous about this?",
+                "Should I feel concerned?",
+                "Should I be worried about my health?"
+            ]
+        },
+        "4": {
+            "question": "I don't think it's needed. It just seems like a light cold.",
+            "question_index": "3",
+            "next_question": {
+                "5": "Yes. Also, drink warm water and get some rest."
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Should I take some medicine?",
+                "Should I take any medicine?",
+                "Should I take a pill?",
+                "Should I take any pills?",
+                "Should I take some tablets?",
+                "Should I take any tablets?",
+                "Should I take something for it?"
+            ]
+        },
+        "5": {
+            "question": "It looks like a stomach upset. Avoid heavy or spicy food for now.",
+            "question_index": "4",
+            "next_question": {
+                "6": "Not completely, but you should eat smaller meals more often."
+            },
+            "mission_result": "success",
+            "cleared_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Do I have to change my diet completely?",
+                "Do I have to change my diet?",
+                "Do I have to change my whole diet?",
+                "Do I have to change my eating habits completely?",
+                "Do I have to completely change my diet?",
+                "Do I have to change everything I eat?",
+                "Do I have to completely change my eating habits?",
+                "Do I have to change all of my meals?"
+            ]
+        },
+        "6": {
+            "question": "Yes. Also, drink warm water and get some rest.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Okay, I’ll do that. Thank you.",
+                "Okay, I’ll do that.",
+                "Okay, I’ll follow your advice. Thank you.",
+                "Okay, I’ll take your advice. Thank you",
+                "Okay, I’ll follow your suggestion. Thank you.",
+                "Okay, I’ll take care of it. Thank you."
+            ]
+        },
+        "7": {
+            "question": "Not completely, but you should eat smaller meals more often.",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Okay, I’ll do that. Thank you.",
+                "Okay, I’ll do that.",
+                "Okay, I’ll follow your advice. Thank you.",
+                "Okay, I’ll take your advice. Thank you",
+                "Okay, I’ll follow your suggestion. Thank you.",
+                "Okay, I’ll take care of it. Thank you."
+            ]
+        }
+    }
+}

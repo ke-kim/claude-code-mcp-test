@@ -1,0 +1,137 @@
+ans1-1
+ans1-2
+
+
+
+
+
+
+
+🟡 User: I can’t decide what to wear.
+(뭘 입을지 못정함.) 유사 답변
+
+I don’t know what to wear.
+I’m not sure what to wear.
+I haven’t decided what to wear.
+I can’t pick what to wear.
+I can’t decide what to wear to the meeting.
+I don’t know what to wear to the meeting.
+I’m not sure what to wear to the meeting.
+I haven’t decided what to wear to the meeting.
+I can’t pick what to wear to the meeting.
+I can’t decide what to wear for the meeting.
+I don’t know what to wear for the meeting.
+I’m not sure what to wear for the meeting.
+I haven’t decided what to wear for the meeting.
+I can’t pick what to wear for the meeting.
+I can’t decide how to dress.
+I don’t know how to dress.
+I’m not sure how to dress.
+I haven’t decided how to dress.
+I can’t pick how to dress.
+I can’t decide how to dress for the meeting.
+I don’t know how to dress for the meeting.
+I’m not sure how to dress for the meeting.
+I haven’t decided how to dress for the meeting.
+I can’t pick how to dress for the meeting.
+
+
+
+
+
+
+
+🟡 User: I’m not sure how to stay calm.
+(침착함을 어떻게 유지하는지 모르겠음.) 유사 답변
+
+I don’t know how to stay calm.
+I’m wondering how to stay calm.
+I’m not sure how to stay calm in the meeting.
+I don’t know how to stay calm in the meeting.
+I’m not sure how to stay calm in the meeting.
+I’m wondering how to stay calm in the meeting.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+
+
+
+🟡 User: Have you decided what to wear?
+(뭐 입을지 정하셨나요?) 유사 답변
+
+Did you decide what to wear?
+Do you know what to wear?
+Can you decide what to wear?
+Can you pick what to wear?
+Did you decide what to wear to the meeting?
+Have you decided what to wear to the meeting?
+Do you know what to wear to the meeting?
+Can you decide what to wear to the meeting?
+Can you pick what to wear to the meeting?
+Did you decide what to wear for the meeting?
+Have you decided what to wear for the meeting?
+Do you know what to wear for the meeting?
+Can you decide what to wear for the meeting?
+Can you pick what to wear for the meeting?
+Have you decided how to dress?
+Did you decide how to dress?
+Do you know how to dress?
+Can you decide how to dress?
+Can you pick how to dress?
+Did you decide how to dress for the meeting?
+Have you decided how to dress for the meeting?
+Do you know how to dress for the meeting?
+Can you decide how to dress for the meeting?
+Can you pick how to dress for the meeting?
+
+
+
+
+
+
+
+🟡 User: Have you decided when to leave?
+(언제 출발할지 정하셨나요?) 유사 답변
+
+Did you decide when to leave?
+Can you decide when to leave?
+Can you tell me when to leave?
+Have you decided when to leave home?
+Did you decide when to leave home?
+Can you decide when to leave home?
+Can you tell me when to leave home?
+Have you decided when to go to the meeting?
+Did you decide when to go to the meeting?
+Can you decide when to go to the meeting?
+Can you tell me when to go to the meeting?
+Have you decided when to go to the meeting?
+Did you decide when to go to the meeting?
+Can you decide when to go to the meeting?
+Can you tell me when to go to the meeting?
+세 번째 턴 유사 답변
+ans3-1
+
+
+
+
+
+
+
+🟡 User: Please let me know when it’s decided.
+(정해지면 알려주세요.) 유사 답변
+
+Please let me know after it’s decided.
+Please let me know once it’s decided.
+Let me know when it’s decided.
+Let me know after it’s decided.
+Let me know once it’s decided.
+Please tell me after it’s decided.
+Please tell me when it’s decided.
+Please tell me once it’s decided.
+Tell me after it’s decided.
+Tell me when it’s decided.
+Tell me once it’s decided.

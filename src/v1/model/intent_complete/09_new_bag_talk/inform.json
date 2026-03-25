@@ -1,0 +1,376 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "친구가 새로 산 가방을 들고 온 상황이에요. 가방을 주제로 이야기를 나눠 보세요.",
+            "title": "a, the는 우리를 헷갈리게 하려고 존재하는 걸까?"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Look at my bag! I bought new one yesterday.",
+            "mission": "미션 1\n친구가 들고 온 가방을 칭찬해 보세요.\n• 필수 사용 문법\n  - 한정사(your + 명사)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 네 가방 정말 마음에 들어.\n키워드: love / bag\n\n2. 네 가방 {긍정적 표현}해 보인다.\n키워드: bag / looks"
+        },
+        "1": {
+            "is_mission": false,
+            "question": "Thank you. I like white bags. What color bags do you like?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. I like {color except white} bags.\n\n2. I like white bags too.\n3. I don’t care about bag colors."
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Oh, really? Then, where did you buy your bag?",
+            "mission": "미션 2\n오늘 들고 나온 가방을 어디서 샀는지 대답해 보세요.\n• 필수 사용 문법\n  - 한정사(a(n)/ the / this + 명사)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 이 가방 {소매점}에서 샀어.\n키워드: bought / bag / at\n\n2. 이 가방 직접 만들었어.\n키워드: made / bag / myself\n\n 3. 이거 선물로 받았어.\n키워드: got / as a present"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "That's nice! Let's go shopping together next time."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "I can't believe it! It looks so nice."
+        },
+        "5": {
+            "is_mission": false,
+            "question": "Wow. It looks nice and comfortable."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Look at my bag! I bought new one yesterday."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Look at my bag! I bought new one yesterday.",
+            "question_index": "0",
+            "next_question": {
+                "1": "Thank you. I like white bags. What color bags do you like?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I love your bag.",
+                "I really like your bag.",
+                "I really love your bag.",
+                "I like your bag.",
+                "Oh. I love your bag.",
+                "Oh. I like your bag.",
+                "I like the color of your bag.",
+                "I love the color of your bag.",
+                "I like the style of your bag.",
+                "I love the style of your bag.",
+                "I like the design of your bag.",
+                "I love the design of your bag.",
+                "I like your new bag a lot.",
+                "I love your new bag a lot.",
+                "I like the shape of your bag.",
+                "I love the shape of your bag.",
+                "I love your bag so much.",
+                "I like your bag so much.",
+                "I love your bag color.",
+                "I like your bag color.",
+                "I love your bag design.",
+                "I like your bag design.",
+                "I love your bag style.",
+                "I like your bag style.",
+                "I really like the color of your bag.",
+                "I really love the color of your bag.",
+                "I really like the style of your bag.",
+                "I really love the style of your bag.",
+                "I really like the design of your bag.",
+                "I really love the design of your bag.",
+                "I really like your new bag a lot.",
+                "I really love your new bag a lot.",
+                "I really like the shape of your bag.",
+                "I really love the shape of your bag.",
+                "I really love your bag color.",
+                "I really like your bag color.",
+                "I really love your bag design.",
+                "I really like your bag design.",
+                "I really love your bag style.",
+                "I really like your bag style."
+            ]
+        },
+        "1": {
+            "question": "Look at my bag! I bought new one yesterday.",
+            "question_index": "0",
+            "next_question": {
+                "1": "Thank you. I like white bags. What color bags do you like?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Your bag looks [positive adjective].",
+                "Your bag looks [positive adjective].",
+                "Your bag is [positive adjective].",
+                "Your bag seems [positive adjective].",
+                "Your bag feels [positive adjective].",
+                "Your bag is really [positive adjective].",
+                "Your bag looks really [positive adjective].",
+                "Your bag seems really [positive adjective].",
+                "Your bag feels really [positive adjective].",
+                "Your bag is so [positive adjective].",
+                "Your bag looks so [positive adjective].",
+                "Your bag seems so [positive adjective].",
+                "Your bag feels so [positive adjective].",
+                "Your bag is very [positive adjective].",
+                "Your bag looks very [positive adjective].",
+                "Your bag seems very [positive adjective].",
+                "Your bag feels very [positive adjective]."
+            ]
+        },
+        "2": {
+            "question": "Thank you. I like white bags. What color bags do you like?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Oh, really? Then, where did you buy your bag?"
+            },
+            "essential_word": [
+                "[color except white]"
+            ],
+            "answers": [
+                "I like [color except white] bags.",
+                "I love [color except white] bags.",
+                "I like [color except white] bags a lot.",
+                "I really like [color except white] bags.",
+                "I really love [color except white] bags.",
+                "I love [color except white] bags a lot.",
+                "I prefer [color except white] bags.",
+                "I always like [color except white] bags.",
+                "I always love [color except white] bags.",
+                "I like [color except white] bags very much.",
+                "I love [color except white] bags very much.",
+                "I like [color except white] bags the most.",
+                "I love [color except white] bags the most.",
+                "I like only [color except white] bags.",
+                "I like every [color except white] bag.",
+                "I like buying [color except white] bags.",
+                "I love [color except white].",
+                "I like [color except white].",
+                "I prefer [color except white].",
+                "I like [color except white] a lot.",
+                "I love [color except white] a lot.",
+                "I really like [color except white].",
+                "I really love [color except white].",
+                "I always choose [color except white].",
+                "I always pick [color except white].",
+                "I look good in [color except white]."
+            ]
+        },
+        "3": {
+            "question": "Thank you. I like white bags. What color bags do you like?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Oh, really? Then, where did you buy your bag?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I like white bags too.",
+                "I also like white bags.",
+                "Me too, I like white bags.",
+                "I like bags in white color as well.",
+                "I like white bags as well.",
+                "White bags are my favorite too.",
+                "I also love white bags.",
+                "I love white bags too.",
+                "White bags are nice, I like them too.",
+                "I also enjoy white bags.",
+                "I enjoy white bags too.",
+                "I’m into white bags too.",
+                "White bags are good, I like them too.",
+                "I also prefer white bags.",
+                "I prefer white bags too.",
+                "I also think white bags are nice."
+            ]
+        },
+        "4": {
+            "question": "Thank you. I like white bags. What color bags do you like?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Oh, really? Then, where did you buy your bag?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I don’t care about bag colors.",
+                "It doesn’t matter to me.",
+                "The color doesn’t matter to me.",
+                "I don’t mind the color.",
+                "I don’t mind the bag color.",
+                "Any color is fine.",
+                "I like all colors.",
+                "I like every color.",
+                "The color is not important.",
+                "All colors are good.",
+                "I’m okay with any color.",
+                "I’m fine with all colors.",
+                "Any color works.",
+                "The color doesn’t matter.",
+                "Any color is okay.",
+                "I don’t care about colors.",
+                "I don’t choose by color.",
+                "Color is not important to me.",
+                "I don’t care about colors."
+            ]
+        },
+        "5": {
+            "question": "Oh, really? Then, where did you buy your bag?",
+            "question_index": "2",
+            "next_question": {
+                "3": "That's nice! Let's go shopping together next time."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                "[retail store]"
+            ],
+            "answers": [
+                "I bought the bag at a [retail store].",
+                "I bought this bag at a [retail store].",
+                "I got this bag at a [retail store].",
+                "I purchased this bag at a [retail store].",
+                "I found this bag at a [retail store].",
+                "I bought this bag at the [retail store].",
+                "I got this bag at the [retail store].",
+                "I purchased this bag at the [retail store].",
+                "I found this bag at the [retail store].",
+                "I bought this at a [retail store].",
+                "I got this at a [retail store].",
+                "I purchased this at a [retail store].",
+                "I found this at a [retail store].",
+                "I bought this at the [retail store].",
+                "I got this at the [retail store].",
+                "I purchased this at the [retail store].",
+                "I found this at the [retail store].",
+                "I got the bag at a [retail store].",
+                "I purchased the bag at a [retail store].",
+                "I found the bag at a [retail store].",
+                "I bought the bag at the [retail store].",
+                "I got the bag at the [retail store].",
+                "I purchased the bag at the [retail store].",
+                "I found the bag at the [retail store]."
+            ]
+        },
+        "6": {
+            "question": "Oh, really? Then, where did you buy your bag?",
+            "question_index": "2",
+            "next_question": {
+                "4": "I can't believe it! It looks so nice."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I made the bag myself.",
+                "I sewed the bag myself.",
+                "I handmade the bag myself.",
+                "I designed the bag myself.",
+                "I stitched the bag myself.",
+                "I knitted the bag myself.",
+                "I made the bag.",
+                "I sewed the bag.",
+                "I handmade the bag.",
+                "I designed the bag.",
+                "I stitched the bag.",
+                "I knitted the bag.",
+                "I made this bag myself.",
+                "I sewed this bag myself.",
+                "I handmade this bag myself.",
+                "I designed this bag myself.",
+                "I stitched this bag myself.",
+                "I knitted this bag myself.",
+                "I made this bag.",
+                "I sewed this bag.",
+                "I handmade this bag.",
+                "I designed this bag.",
+                "I stitched this bag.",
+                "I knitted this bag."
+            ]
+        },
+        "7": {
+            "question": "Oh, really? Then, where did you buy your bag?",
+            "question_index": "2",
+            "next_question": {
+                "5": "Wow. It looks nice and comfortable."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I got this as a present.",
+                "I got the bag as a gift.",
+                "I received the bag as a gift.",
+                "I got this bag as a gift.",
+                "I received this bag as a gift.",
+                "I got this as a gift.",
+                "I received this as a gift.",
+                "I got the bag as a present.",
+                "I received the bag as a present.",
+                "I got this bag as a present.",
+                "I received this bag as a present.",
+                "I received this as a present."
+            ]
+        },
+        "8": {
+            "question": "That's nice! Let's go shopping together next time.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        },
+        "9": {
+            "question": "I can't believe it! It looks so nice.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        },
+        "10": {
+            "question": "Wow. It looks nice and comfortable.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        }
+    }
+}

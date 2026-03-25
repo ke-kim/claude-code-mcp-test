@@ -1,0 +1,91 @@
+
+
+
+
+
+
+🟡 User: This room has large bookshelves.
+(이 방은 책꽂이가 크네) 유사 답변
+
+This room has big bookshelves.
+This room has huge bookshelves.
+This room has wide bookshelves.
+It has large bookshelves.
+It has big bookshelves.
+It has huge bookshelves.
+It has wide bookshelves.
+
+
+
+
+
+
+🟡 User: This room has wooden furniture.
+(이 방은 가구가 목재로 되어 있네) 유사 답변
+
+This room has dark wooden furniture.
+This room has classic wooden furniture.
+This room has solid wood furniture.
+It has wooden furniture.
+It has dark wooden furniture.
+It has classic wooden furniture.
+It has solid wood furniture.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+
+
+🟡 User: It also has big windows.
+(창문도 크네) 유사 답변
+
+It also has large windows.
+It also has huge windows.
+This room also has big windows.
+This room also has large windows.
+This room also has huge windows.
+This room has big windows.
+This room has large windows.
+This room has huge windows.
+
+
+
+
+
+
+🟡 User: It has a big bright window.
+(창문이 크고 밝네) 유사 답변
+
+It has a big and bright window.
+It also has a big bright window.
+This room also has a big bright window.
+This room has a big bright window.
+It has big bright windows.
+It has big and bright windows.
+It also has big bright windows.
+This room also has big bright windows.
+This room has big bright windows.
+세 번째 턴 유사 답변
+ans3-1
+
+
+
+
+
+
+🟡 User: Yeah, this room is really nice.
+(이 방 너무 멋있다) 유사 답변
+
+This room is really nice.
+Yeah, this room is nice.
+Yeah, this room is great.
+Yeah, this room is really great.
+Yeah, this room is so great.
+Yeah, this room is really cool.
+Yeah, this room is so cool.
+Yeah, this room is so nice.
+Yeah, this room is really impressive.
+Yeah, this room is so impressive.

@@ -1,0 +1,73 @@
+첫 번째 턴 유사 답변
+ques1
+
+
+
+
+
+
+
+🟡 User: How long have you been in Korea?
+(한국에 얼마나 머물렀는지, 거주했는지를 묻는 유시표현)
+
+How long have you been here?
+How long have you lived here?
+How long have you been living in Korea?
+How long have you stayed in Korea?
+How long have you been in this country?
+How long have you spent in Korea?
+How long have you been around in Korea?
+두 번째 턴 유사 답변
+ques2
+
+
+
+
+
+
+
+🟡 User: How long have you studied Korean?
+(한국어 공부를 한 건 얼마나 됐어요? 라는 의미의 유사표현)
+
+How long have you been studying Korean?
+How long have you been learning Korean?
+How long have you learned Korean?
+How long have you been taking Korean lessons?
+How long have you taken Korean lessons?
+How long have you been practicing Korean?
+How long have you practiced Korean?
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+
+
+
+🟡 User: That makes sense. You've only studied for 3 months.
+(말이 되네요. 3개월 밖에 공부하지 않았잖아요. 라는 의미의 유사표현)
+
+That makes sense.
+You've only studied for 3 months.
+That makes sense. You only studied for 3 months.
+That makes sense. It’s only been three months.
+That makes sense. It’s only three months.
+
+
+
+
+
+
+
+🟡 User:  That’s a good start. You’ll get better.
+(좋은 출발이네요, 더 나아질 거에요. 라는 의미의 유사표현)
+
+That’s a good start.
+You’ll get better.
+That’s a good start. Your skills will improve.
+That’s a good start. You’ll keep getting better.
+That’s a nice start. You’ll get better.
+That’s a nice start. Your skills will improve.
+That’s a nice start. You’ll keep getting better.

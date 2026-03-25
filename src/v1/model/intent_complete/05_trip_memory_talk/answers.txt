@@ -1,0 +1,162 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+🟡 User: I traveled to {region} {length of time} ago.
+(얼마나 전에 어디를 여행함) 유사 답변
+
+I went to {region} {length of time} ago.
+I visited {region} {length of time} ago.
+I took a trip to {region} {length of time} ago.
+I had a trip to {region} {length of time} ago.
+I went on vacation to {region} {length of time} ago.
+I explored {region} {length of time} ago.
+I spent time in {region} {length of time} ago.
+I traveled around {region} {length of time} ago.
+I spent my holiday in {region} {length of time} ago.
+I had a vacation in {region} {length of time} ago.
+I went sightseeing in {region} {length of time} ago.
+I spent days in {region} {length of time} ago.
+I had a great time in {region} {length of time} ago.
+I enjoyed my trip to {region} {length of time} ago.
+🟡 User: I went on trips only in Korea.
+(국내 여행만 다님) 유사 답변
+
+I traveled only in Korea.
+I visited cities in Korea.
+I went to places in Korea.
+I took trips only in Korea.
+I went on trips within Korea.
+I visited different parts of Korea.
+I traveled within Korea.
+I visited many places within Korea.
+I traveled across Korea.
+I went to several cities in Korea.
+I went to many cities in Korea.
+🟡 User: I know the place, but I forgot the details.
+(장소는 기억 나는데 세부적인 걸 까먹음) 유사 답변
+
+I remember the place, but I forgot the details.
+I know the place, but I forgot the small things.
+I remember the place, but I forgot the small things.
+I remember the place, but I forgot what happened there.
+I know the place, but I forgot what happened there.
+I know the place, but I forgot some details.
+I remember the place, but I forgot some details.
+I know the site, but I forgot the details of it.
+I remember the site, but I forgot the details of it.
+I forgot the details.
+I forgot the small things.
+I forgot what happened there.
+I forgot some details.
+I forgot the details of it.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+🟡 User: I visited {tourist site not in Korea}.
+(방문한 해외 관광지) 유사 답변
+*엔터티엔 관광 명소, 즐겨 찾는 장소, 도시명, 유적지 등이 들어가도 됨
+
+I went to {tourist site not in Korea}.
+I enjoyed {tourist site not in Korea}.
+I spent time at {tourist site not in Korea}.
+I had fun at {tourist site not in Korea}.
+I took photos at {tourist site not in Korea}.
+I joined a tour to {tourist site not in Korea}.
+I learned about {tourist site not in Korea}.
+I walked around {tourist site not in Korea}.
+I explored {tourist site not in Korea}.
+I spent a day at {tourist site not in Korea}.
+I enjoyed a tour of {tourist site not in Korea}.
+🟡 User: I went to {name of city in Korea}.
+(방문한 국내 여행지) 유사 답변
+
+I visited {name of city in Korea}.
+I spent time in {name of city in Korea}.
+I had fun in {name of city in Korea}.
+I explored {name of city in Korea}.
+I spent some days in {name of city in Korea}.
+I traveled {name of city in Korea}.
+🟡 User: I visited {name of country except Korea}.
+(방문한 해외 국가) 유사 답변
+
+I went to {name of country except Korea}.
+I spent time in {name of country except Korea}.
+I had fun in {name of country except Korea}.
+I explored {name of country except Korea}.
+I spent some days in {name of country except Korea}.
+I traveled {name of country except Korea}.
+세 번째 턴 유사 답변
+ans3-1
+🟡 User: It was a {positive adjective} trip.
+(감정, 느낀점 등) 유사 답변
+
+The trip was {positive adjective}.
+My trip was {positive adjective}.
+I had a {positive adjective} trip.
+It was very {positive adjective}.
+The travel was {positive adjective}.
+My travel was {positive adjective}.
+The journey was {positive adjective}.
+It felt like a {positive adjective} trip.
+The trip was really {positive adjective}.
+The trip was so {positive adjective}.
+It was such a {positive adjective} trip.
+My travel was really {positive adjective}.
+I thought the trip was {positive adjective}.
+It was a very {positive adjective} trip.
+I enjoyed a {positive adjective} trip.
+The journey was really {positive adjective}.
+The travel was really {positive adjective}.
+네 번째 턴 유사 답변
+ans4-1
+ans4-2
+ans4-3
+🟡 User: Yes, I have some plans.
+(다음 여행 계획 있음) 유사 답변
+
+Yes, I have plans.
+Yes, I have a plan.
+Yes, I have a plan to travel.
+Yes, I have a trip soon.
+Yes, I have a travel plan.
+Yes, I have plans to travel.
+Yes, I have some travel plans.
+Yes, I have plans for a trip.
+Yes, I have plans for travel.
+Yes, I have a trip in mind.
+Yes, I am planning a trip.
+Yes, I am thinking about travel.
+Yes, I will go on a trip.
+Yes, I will travel abroad.
+Yes, I plan to travel soon.
+Yes, I will take a trip.
+Yes, I am ready to travel.
+Yes, I am thinking of traveling.
+🟡 User: It depends on my schedule. (상황에 따라 다름) 유사 답변
+
+It depends on my work.
+It depends on my health.
+It depends on my budget.
+It depends on my money.
+It depends on the situation.
+It depends on my study.
+It depends on what happens.
+🟡 User: No, I have no plans. (다음 여행 계획 없음) 유사 답변
+
+No, I don’t have any plans.
+No, I don’t have plans.
+No, I don’t want to travel.
+No, I am not planning a trip.
+No, I have nothing planned.
+No, I am not going anywhere.
+No, I have no travel plans.
+No, I am not ready to travel.
+No, I don’t plan another trip.
+No, I don’t want to go anywhere.
+No, I have no trip in mind.
+No, I am not going abroad.
+No, I don’t plan any trips.
+No, I am not thinking about travel.
+No, I have no plans for travel.

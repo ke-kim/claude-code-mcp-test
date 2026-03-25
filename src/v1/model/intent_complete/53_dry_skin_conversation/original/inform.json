@@ -1,0 +1,193 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "요즘 피부가 건조해진 게 체감되고 있어요. 피부가 건조해졌다고 친구에게 하소연하며 피부와 관련된 얘기를 나눠보세요.",
+            "title": "나 오늘 아침에 바나나 하나 먹고 지금까지 아무것도 안 먹었어."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "How's your skin these days?",
+            "mission": "미션 1\n언제부터 피부가 건조해졌는지 말해 보세요.\n• 필수 사용 문법\n  - 현재완료(has/have + p.p.)\n  - since + 주어 + 동사",
+            "guide": "아래 문장 중 하나를 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I’ve had dry skin 날씨가 추워진 이후로.\n키워드: got colder\n\n2. I’ve had dry skin 충분히 물을 마시지 않게 된 이후로.\n키워드: stopped drinking / enough"
+        },
+        "1": {
+            "is_mission": false,
+            "question": "So, what are you going to do about it?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I’m going to make my room more humid.\n내 방을 좀 더 습하게 만들 거야."
+        },
+        "2": {
+            "is_mission": false,
+            "question": "So, what are you going to do about it?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I’m going to drink more water.\n물을 더 마실 거야."
+        },
+        "3": {
+            "is_mission": true,
+            "question": "Oh, I see. Why didn’t you do so earlier?",
+            "mission": "미션 2\n미리 예방하지 못한 이유를 말해 보세요.\n• 필수 사용 문법\n  - 현재완료(has/have + p.p.)\n  - since + 주어 + 동사",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I’ve had skin trouble 날씨가 갑자기 추워진 이후로.\n키워드: suddenly / turned cold"
+        },
+        "4": {
+            "is_mission": true,
+            "question": "Oh, I see. Why didn't you do so earlier?",
+            "mission": "미션 2\n미리 예방하지 못한 이유를 말해 보세요.\n• 필수 사용 문법\n  - 현재완료(has/have + p.p.)\n  - since + 주어 + 동사",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. I’ve been careless 일이 바빠진 이후로.\n키워드: got busy / with work"
+        },
+        "5": {
+            "is_mission": false,
+            "question": "Oh, then it should get better soon."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "How's your skin these days?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "How's your skin these days?",
+            "question_index": "0",
+            "next_question": {
+                "1": "So, what are you going to do about it?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’ve had dry skin since the weather got colder.",
+                "Since the weather got colder, I’ve had dry skin.",
+                "I’ve had dry skin since it got colder.",
+                "I’ve had dry skin since the weather got cold.",
+                "I’ve had dry skin since it became cold.",
+                "I’ve had dry skin since it got cold outside.",
+                "I’ve had dry skin since the weather became cold.",
+                "I’ve had dry skin since it became colder.",
+                "I’ve had dry skin since it got colder outside.",
+                "I’ve had dry skin since the weather became colder."
+            ]
+        },
+        "1": {
+            "question": "How's your skin these days?",
+            "question_index": "0",
+            "next_question": {
+                "2": "So, what are you going to do about it?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’ve had dry skin since I stopped drinking enough water.",
+                "Since I stopped drinking enough water, I’ve had dry skin.",
+                "I’ve had dry skin since I drank less water.",
+                "I’ve had dry skin since I didn’t drink enough water.",
+                "I’ve had dry skin since I drank only a little water.",
+                "I’ve had dry skin since I didn’t drink much water."
+            ]
+        },
+        "2": {
+            "question": "So, what are you going to do about it?",
+            "question_index": "1",
+            "next_question": {
+                "3": "Oh, I see. Why didn't you do so earlier?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m going to make my room more humid.",
+                "I’m going to make my room less dry.",
+                "I’m going to make my room less dry for my skin."
+            ]
+        },
+        "3": {
+            "question": "So, what are you going to do about it?",
+            "question_index": "2",
+            "next_question": {
+                "4": "Oh, I see. Why didn't you do so earlier?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m going to drink more water.",
+                "I’m going to drink plenty of water.",
+                "I’m going to drink a lot of water.",
+                "I’m going to drink water often.",
+                "I’m going to drink water regularly.",
+                "I’m going to drink more water than before.",
+                "I’m going to drink enough water.",
+                "I’m going to drink water more often.",
+                "I’m going to drink more water for my skin."
+            ]
+        },
+        "4": {
+            "question": "Oh, I see. Why didn't you do so earlier?",
+            "question_index": "3",
+            "next_question": {
+                "5": "Oh, then it should get better soon."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’ve had skin trouble since the weather suddenly turned cold.",
+                "Since the weather suddenly turned cold, I’ve had skin trouble.",
+                "I’ve had skin trouble since the weather got cold suddenly.",
+                "I’ve had skin trouble since the weather suddenly got cold.",
+                "I’ve had skin trouble since the weather turned cold suddenly.",
+                "I’ve had skin trouble since it suddenly turned cold.",
+                "I’ve had skin trouble since it got cold suddenly.",
+                "I’ve had skin trouble since it suddenly got cold.",
+                "I’ve had skin trouble since it turned cold suddenly.",
+                "I’ve had skin trouble since the cold weather started suddenly.",
+                "I’ve had skin trouble since the cold weather suddenly started."
+            ]
+        },
+        "5": {
+            "question": "Oh, I see. Why didn't you do so earlier?",
+            "question_index": "4",
+            "next_question": {
+                "5": "Oh, then it should get better soon."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’ve been careless since I got busy with work.",
+                "Since I got busy with work, I’ve been careless.",
+                "I’ve been careless since I became busy with work.",
+                "I’ve been careless since I got a lot of work.",
+                "I’ve been careless since I had a lot of work.",
+                "I’ve been careless since I got busy."
+            ]
+        },
+        "6": {
+            "question": "Oh, then it should get better soon.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        }
+    }
+}

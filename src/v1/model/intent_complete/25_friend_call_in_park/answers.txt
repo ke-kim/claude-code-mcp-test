@@ -1,0 +1,90 @@
+첫 번째 턴 유사 답변
+ans1-1
+
+
+
+
+🟡 User: I saw you at the park.
+(공원에서 봄) 유사 답변
+
+I just saw you at the park.
+I saw you with someone at the park.
+I saw you on a bench at the park.
+I saw you having fun at the park.
+두 번째 턴 유사 답변
+ans2-1
+
+
+
+
+🟡 User: Who are you hanging out with?
+(누구랑 어울리고 있어?) 유사 답변
+
+Who are you sitting with now?
+Who are you sitting next to?
+Who are you sitting together with?
+Who are you sharing the bench with?
+Who are you sitting along with?
+Who are you sitting with right now?
+Who are you sitting with on the bench?
+Who are you sitting next to on the bench?
+Who are you sitting together with on the bench?
+Who are you sitting along with on the bench?
+Who are you sitting with right now on the bench?
+Who are you hanging out with?
+Who are you hanging out with now?
+Who are you meeting with?
+Who are you having fun with?
+Who are you enjoying time with?
+Who are you relaxing with?
+Who are you spending time with?
+Who are you spending the day with?
+Who are you spending some time with?
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+🟡 User: What are you doing there?
+(뭐하고 있어?) 유사 답변
+
+What are you doing right now?
+What are you doing at the park?
+What are you doing with him?
+What are you doing together?
+What are you doing over there?
+What are you doing with him right now?
+
+
+
+
+🟡 User: What are you guys talking about?
+(무슨 얘기 하고 있어?) 유사 답변
+
+What are you guys talking about at the park?
+What are you two talking about at the park?
+What are you two talking about?
+What are you talking about with him?
+What are you sharing with him?
+네 번째 턴 유사 답변
+ans4-1
+
+
+
+
+🟡 User: Okay, have fun with him!
+(그와 좋은 시간 보내) 유사 답변
+
+Have a good time with him!
+Have fun with him!
+Have a great time with him!
+Have a nice time with him!
+Enjoy your time with him!
+Hope you have fun with him!
+Hope you have a great time with him!
+Enjoy your day with him!
+Hope you have a nice time with him!
+Hope you enjoy your day with him!
+Have a good one with him!

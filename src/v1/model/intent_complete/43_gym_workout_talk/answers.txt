@@ -1,0 +1,120 @@
+첫 번째 턴 유사 답변
+ans1-1
+
+
+
+
+🟡 User: Yes, I went to the gym.
+(어제 헬스장 감) 유사 답변
+
+Yes, I went to the gym yesterday.
+Yes, I hit the gym yesterday.
+Yes, I went to the gym to work out yesterday.
+Yes, I exercised at the gym yesterday.
+Yes, I worked out at the gym yesterday.
+Yes, I hit the gym.
+Yes, I went to the gym to work out.
+Yes, I exercised at the gym.
+Yes, I worked out at the gym.
+Yes, I worked out.
+I went to the gym.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+🟡 User: I work out to keep in shape.
+(몸매 유지하려고) 유사 답변
+
+I exercise to keep in shape.
+I exercise to stay in shape.
+I work out to stay in shape.
+I exercise to stay fit.
+I work out to stay fit.
+I exercise to keep fit.
+I work out to keep fit.
+I exercise to keep my body in shape.
+I work out to keep my body in shape.
+I exercise to stay in good shape.
+I work out to stay in good shape.
+I work out so hard to keep in shape.
+
+
+
+
+🟡 User: I work out to relieve stress.
+(스트레스 해소하려고) 유사 답변
+
+I exercise to relieve stress.
+I exercise to reduce stress.
+I work out to reduce stress.
+I exercise to get rid of stress.
+I work out to get rid of stress.
+I exercise to lower my stress.
+I work out to lower my stress.
+I exercise to manage stress.
+I work out to manage stress.
+I work out so hard to relieve stress.
+
+
+
+
+🟡 User: I work out to build muscle.
+(근육 만들려고) 유사 답변
+
+I exercise to build muscle.
+I exercise to gain muscle.
+I work out to gain muscle.
+I work out to get stronger.
+I exercise to get stronger.
+I work out so hard to build muscle.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+🟡 User: I usually work out listening to music.
+(노래 들으면서 운동함) 유사 답변
+
+I usually exercise listening to music.
+I exercise listening to music.
+I work out listening to music.
+I do my workout listening to music.
+I usually do my workout listening to music.
+
+
+
+
+🟡 User: I usually work out watching baseball games.
+(야구 보면서 운동함) 유사 답변
+
+I usually exercise watching baseball games.
+I exercise watching baseball games.
+I work out watching baseball games.
+I do my workout watching baseball games.
+I usually do my workout watching baseball games.
+I usually exercise watching baseball.
+I usually work out watching baseball.
+I exercise watching baseball.
+I work out watching baseball.
+I do my workout watching baseball.
+I usually do my workout watching baseball.
+
+
+
+
+🟡 User: I usually work out focusing only on my exercises.
+(운동에만 집중하면서 운동함) 유사 답변
+
+I usually work out focusing only on the exercises.
+I usually exercise focusing only on my exercises.
+I exercise focusing only on my exercises.
+I work out focusing only on my exercises.
+I do my workout focusing only on my exercises.
+I usually do my workout focusing only on my exercises.

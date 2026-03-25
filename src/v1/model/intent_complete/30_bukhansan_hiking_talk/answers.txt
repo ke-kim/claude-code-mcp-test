@@ -1,0 +1,191 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+
+
+
+
+🟡 User:  No, I haven’t tried hiking there before.
+(아니, 거기 등산 해본 적 없어. 라는 의미의 유사표현)
+
+No, I haven’t hiked there.
+No, I haven’t hiked there before.
+No, I haven’t tried hiking there.
+No, I haven’t tried hiking Bukhansan.
+No, I haven’t tried hiking Bukhansan before.
+No, I haven’t tried there before.
+No, I haven’t tried there.
+No, I haven’t tried Bukhansan.
+No, I haven’t tried Bukhansan before.
+No, I haven’t hiked Bukhansan.
+No, I haven’t hiked Bukhansan before.
+No, I have never hiked there.
+No, I have never hiked there before.
+No, I have never tried hiking there.
+No, I have never tried hiking there before.
+No, I have never tried hiking Bukhansan.
+No, I have never tried hiking Bukhansan before.
+No, I have never hiked Bukhansan.
+No, I have never hiked Bukhansan before.
+No, I have never tried there before.
+No, I have never tried there.
+No, I have never tried Bukhansan.
+No, I have never tried Bukhansan before.
+
+
+
+
+🟡 User:  I’ve been there once.
+(한 번 가본 적 있어. 라는 의미의 유사표현)
+
+I have hiked there once.
+I have hiked Bukhansan once.
+I have tried hiking there once.
+I have tried hiking Bukhansan once.
+I have been Bukhansan once.
+
+
+
+
+🟡 User:  I’ve been there several times.
+(여러 번 가본 적 있어. 라는 의미의 유사표현)
+
+I have hiked there several times.
+I have hiked Bukhansan several times.
+I have tried hiking there several times.
+I have tried hiking Bukhansan several times.
+I have been Bukhansan several times.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+ans2-4
+
+
+
+
+🟡 User:  No, I haven’t tried hiking before.
+(아니, 등산을 해본 적 없어. 라는 의미의 유사표현)
+
+No, I haven’t tried before.
+No, I haven’t hiked before.
+No, I haven’t tried yet.
+No, I haven’t hiked yet.
+No, I’ve never tried before.
+No, I’ve never hiked before.
+No, I’ve never tried yet.
+No, I’ve never hiked yet.
+
+
+
+
+🟡 User:  I do like hiking, but I haven’t tried Bukhansan yet.
+(등산은 좋아하는데, 북한산은 아직 안 가봤어. 라는 의미의 유사표현)
+
+I haven’t tried Bukhansan yet.
+I haven’t climbed Bukhansan yet.
+I do like hiking, but I haven’t tried there yet.
+I do like hiking, but I haven’t hiked there yet.
+I do like hiking, but I haven’t hiked Bukhansan yet.
+I do like hiking, but I haven’t tried hiking there yet.
+I do like hiking, but I haven’t tried hiking Bukhansan yet.
+I do like hiking, but I have never tried Bukhansan yet.
+I do like hiking, but I have never tried there yet.
+I do like hiking, but I have never hiked there yet.
+I do like hiking, but I have never hiked Bukhansan yet.
+I do like hiking, but I have never tried hiking there yet.
+I do like hiking, but I have never tried hiking Bukhansan yet.
+I like hiking, but I haven’t tried Bukhansan yet.
+I like hiking, but I haven’t tried there yet.
+I like hiking, but I haven’t hiked there yet.
+I like hiking, but I haven’t hiked Bukhansan yet.
+I like hiking, but I haven’t tried hiking there yet.
+I like hiking, but I haven’t tried hiking Bukhansan yet.
+I like hiking, but I have never tried Bukhansan yet.
+I like hiking, but I have never tried there yet.
+I like hiking, but I have never hiked there yet.
+I like hiking, but I have never hiked Bukhansan yet.
+I like hiking, but I have never tried hiking there yet.
+I like hiking, but I have never tried hiking Bukhansan yet.
+
+
+
+
+🟡 User:  No, I haven’t been there in winter. It’s dangerous, isn’t it?
+(겨울에는 안 가봤어. 위험하잖아? 라는 의미의 유사표현)
+
+No, I haven’t been there in winter. Isn’t it dangerous?
+No, I haven’t been Bukhansan in winter. It’s dangerous, isn’t it?
+No, I haven’t been Bukhansan in winter. Isn’t it dangerous?
+No, I have never been there in winter. It’s dangerous, isn’t it?
+No, I have never been there in winter. Isn’t it dangerous?
+No, I have never been Bukhansan in winter. It’s dangerous, isn’t it?
+No, I have never been Bukhansan in winter. Isn’t it dangerous?
+
+
+
+
+🟡 User: Yes, I have been there in winter. The scenery was incredible.
+( 겨울에 가본 적 있어. 풍경이 정말 멋졌어. 라는 의미의 유사표현)
+
+Yes, I have been there in winter.
+Yes, I have been there in winter. The scenery was amazing.
+Yes, I have been Bukhansan in winter. The scenery was incredible.
+Yes, I have been Bukhansan in winter. The scenery was amazing.
+Yes, I have been there in winter. The scenery was nice.
+Yes, I have been Bukhansan in winter. The scenery was nice.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+ans3-4
+
+
+
+
+🟡 User: Sorry, I’ll pass.
+( 미안, 패스할게. 라는 의미의 유사표현)
+
+Sorry, I can’t.
+Sorry, I can’t go.
+Sorry, I’m not ready.
+Sorry, I don’t want to hike.
+Sorry, I don’t think I can.
+Sorry, I don’t like hiking.
+
+
+
+
+🟡 User: That sounds great. 
+( 좋아. 라는 의미의 유사표현)
+
+That's a good idea!
+That's a nice idea!
+That's a great idea!
+That sounds good!
+That sounds nice!
+
+
+
+
+🟡 User: Then, I’ll give it a try this winter.
+(그러면 이번 겨울에 한 번 시도해 볼게. 라는 의미의 유사표현)
+
+Then, I’ll try it this winter.
+Then, I’ll go hiking this winter.
+Then, I’ll try hiking this winter.
+Then, I’ll go there this winter.
+Then, I’ll go to Bukhansan this winter.
+
+
+
+
+🟡 User: That sounds great. 
+(좋아! 라는 의미의 유사표현)
+
+That's a good idea!
+That's a nice idea!
+That's a great idea!
+That sounds good!
+That sounds nice!

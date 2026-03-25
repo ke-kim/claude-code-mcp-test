@@ -1,0 +1,193 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "해외 여행 중 바(bar)에 방문한 상황이에요. 바텐더와 함께 스몰토크를 해보세요.",
+            "title": "숨은 주어 찾기 대모험"
+        },
+        "0": {
+            "is_mission": false,
+            "question": "First time here?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Yes, it’s my first time here.\n네, 여기 처음이에요.\n\n2. No, I was here a few days ago.\n아니요, 며칠 전에 왔어요."
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Oh nice, welcome then!",
+            "mission": "미션 1\n가게 이용 시간에 대해 물어보세요.\n• 필수 사용 문법\n  - 숨은 주어를 찾아 완전한 문장으로 질문하기",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 여기 몇 시에 열고 닫나요?\n키워드: what time / open / close"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Oh, welcome back!",
+            "mission": "미션 1\n가게 이용 시간에 대해 물어보세요.\n• 필수 사용 문법\n  - 숨은 주어를 찾아 완전한 문장으로 질문하기",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 여기 몇 시에 열고 닫나요?\n키워드: what time / open / close"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "We're open from 6 PM to 3 AM.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Oh, you stay open late!\n오, 늦게까지 영업하시네요!"
+        },
+        "4": {
+            "is_mission": true,
+            "question": "Yeah! By the way, how do you speak English so well?",
+            "mission": "미션 2\n영어를 어떻게 그렇게 잘하는지에 대한 질문에 독학했다고 답변해 보세요.\n• 필수 사용 문법\n  - 숨은 목적어를 찾아 답변하기",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 영어 독학했어요.\n키워드: taught myself"
+        },
+        "5": {
+            "is_mission": false,
+            "question": "That's interesting! I thought you're good at English."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "First time here?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "First time here?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Oh nice, welcome then!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, it’s my first time here.",
+                "It’s my first time here.",
+                "It’s my first time.",
+                "Yes, it’s my first time.",
+                "Yes, I’m new here.",
+                "I’m new here.",
+                "It’s my first visit.",
+                "Yes, It’s my first visit."
+            ]
+        },
+        "1": {
+            "question": "First time here?",
+            "question_index": "0",
+            "next_question": {
+                "2": "Oh, welcome back!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, I was here a few days ago.",
+                "I was here a few days ago.",
+                "I came here a few days ago.",
+                "I came a few days ago.",
+                "I visited a few days ago.",
+                "No, I came here a few days ago.",
+                "No, I came a few days ago.",
+                "No, I visited a few days ago."
+            ]
+        },
+        "2": {
+            "question": "Oh nice, welcome then!",
+            "question_index": "1",
+            "next_question": {
+                "3": "We're open from 6 PM to 3 AM."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "What time do you open and close?",
+                "What time do you guys open and close?",
+                "What time do you open and close each day?"
+            ]
+        },
+        "3": {
+            "question": "Oh, welcome back!",
+            "question_index": "2",
+            "next_question": {
+                "3": "We're open from 6 PM to 3 AM."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "What time do you open and close?",
+                "What time do you guys open and close?",
+                "What time do you open and close each day?"
+            ]
+        },
+        "4": {
+            "question": "We're open from 6 PM to 3 AM.",
+            "question_index": "3",
+            "next_question": {
+                "4": "Yeah! By the way, how do you speak English so well?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh, you stay open late!",
+                "Oh, you’re open late!",
+                "Oh, you stay open so late!",
+                "Oh, you’re open so late!",
+                "Oh, you’re open so late at night!",
+                "Oh, you’re open until late at night!",
+                "Oh, you’re open pretty late!",
+                "Oh, you’re open pretty late at night!",
+                "Oh, you’re open longer than I thought!",
+                "You stay open late!",
+                "You’re open late!",
+                "You stay open so late!",
+                "You’re open so late!",
+                "You’re open so late at night!",
+                "You’re open until late at night!",
+                "You’re open pretty late!",
+                "You’re open pretty late at night!",
+                "You’re open longer than I thought!"
+            ]
+        },
+        "5": {
+            "question": "Yeah! By the way, how do you speak English so well?",
+            "question_index": "4",
+            "next_question": {
+                "5": "That's interesting! I thought you're good at English."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I taught myself English.",
+                "I taught myself.",
+                "I taught myself how to speak English.",
+                "I taught myself English speaking.",
+                "I taught myself English at home.",
+                "I taught myself English without a teacher."
+            ]
+        },
+        "6": {
+            "question": "That's interesting! I thought you're good at English.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        }
+    }
+}

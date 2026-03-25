@@ -1,0 +1,114 @@
+첫 번째 턴 유사 답변
+ans1-1
+ 
+
+
+
+
+
+
+🟡 User: Yes, why?
+(응, 왜?) 유사 답변
+
+Yeah, why?
+Sure, why?
+Yes, what’s up?
+Yeah, what’s up?
+Sure, what’s up?
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+
+
+
+🟡 User: That is why I like it.
+(그래서 내가 그거 좋아하는 거야.) 유사 답변
+
+That is why I love it.
+That is why I enjoy it.
+That is why I like it so much.
+This is why I like it a lot.
+That is why I really like it.
+That is why I like this.
+That is why I love this.
+That is why I enjoy this.
+That is why I like this so much.
+This is why I like this a lot.
+That is why I really like this.
+That is why I like this pickle.
+That is why I love this pickle.
+That is why I enjoy this pickle.
+That is why I like this pickle so much.
+This is why I like this pickle a lot.
+That is why I really like this pickle.
+
+
+
+
+
+
+
+🟡 User: That is why I don’t like it, too.
+(그래서 나도 그 피클 안 좋아해.) 유사 답변
+
+That is why I really don’t like it, too.
+That is why I hate it, too.
+That is why I don’t enjoy it, too.
+That is why I don’t like this, too.
+That is why I really don’t like this, too.
+That is why I hate this, too.
+That is why I don’t enjoy this, too.
+That is why I don’t like this pickle, too.
+That is why I really don’t like this pickle, too.
+That is why I hate this pickle, too.
+That is why I don’t enjoy this pickle, too.
+That is why I don’t like it.
+That is why I really don’t like it.
+That is why I hate it.
+That is why I don’t enjoy it.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+
+
+
+🟡 User: I’ve felt the same. That is when I started enjoying cucumbers.
+(나도 그렇게 느낀 적 있어. 그때가 오이를 즐겨 먹기 시작한 때야.) 유사 답변
+
+That is when I started enjoying cucumbers.
+I’ve felt the same. That is when I began enjoying cucumbers.
+I’ve felt the same. That is when I started liking cucumbers.
+I’ve felt the same. That is when I began liking cucumbers.
+I’ve felt the same. That is when I started eating cucumbers.
+I’ve felt the same. That is when I began eating cucumbers.
+I’ve felt the same. That is when I started to enjoy cucumbers.
+I’ve felt the same. That is when I began to enjoy cucumbers.
+I’ve felt the same. That is when I started to like cucumbers.
+I’ve felt the same. That is when I began to like cucumbers.
+I’ve felt the same. That is when I started to eat cucumbers.
+I’ve felt the same. That is when I began to eat cucumbers.
+
+
+
+
+
+
+
+🟡 User: I’ve felt the same. That is when I stopped eating fresh cucumbers.
+(나도 그렇게 느낀 적 있어. 그때가 생오이를 안 먹기 시작한 때야.) 유사 답변
+
+That is when I stopped eating fresh cucumbers.
+I’ve felt the same. That is when I began avoiding fresh cucumbers.
+I’ve felt the same. That is when I began to avoid fresh cucumbers.
+I’ve felt the same. That is when I started avoiding fresh cucumbers.
+I’ve felt the same. That is when I started to avoid fresh cucumbers.
+I’ve felt the same. That is when I decided not to eat fresh cucumbers.
+I’ve felt the same. That is when I stopped enjoying fresh cucumbers.

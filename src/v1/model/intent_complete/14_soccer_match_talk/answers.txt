@@ -1,0 +1,165 @@
+첫 번째 턴 유사 답변
+ques1
+
+
+
+
+🟡 User: 1. Did you watch the match in the middle of the night?
+(새벽에 경기를 봤나요? 라는 의미의 유사표현)
+
+Did you watch the game in the middle of the night?
+Did you see the match in the middle of the night?
+Did you see the game in the middle of the night?
+Did you watch the match last night?
+Did you watch the game last night?
+Did you see the match last night?
+Did you see the game last night?
+Did you watch the match late last night?
+Did you watch the game late last night?
+Did you see the match late last night?
+Did you see the game late last night?
+Did you stay up to watch the match?
+Did you stay up to watch the game?
+Did you stay up to see the match?
+Did you stay up to see the game?
+두 번째 턴 유사 답변
+ques2
+
+
+
+
+🟡 User:  Did your team win? (당신이 응원한 팀이 경기에서 이겼나요? 라는 의미의 유사표현)
+
+Did your team get the win?
+Did your team win last night?
+Did your team win the match?
+Did your team win the game?
+Did your team beat the other team?
+Did your favorite team win?
+Did LA FC win?
+Did LA FC get the win?
+Did LA FC win last night?
+Did LA FC win the match?
+Did LA FC win the game?
+세 번째 턴 유사 답변
+ques3-1
+ques3-2
+
+
+
+
+🟡 User: Did Son Heungmin score any of the goals?
+(손흥민이 골을 넣었나요? 라는 의미의 유사표현)
+
+Did Son Heungmin score?
+Did Son Heungmin score a goal?
+Did Son Heungmin score in the game?
+Did Son Heungmin score a goal in the game?
+Did Son Heungmin score in the match?
+Did Son Heungmin score a goal in the match?
+Did Son Heungmin get any goals?
+Did Heungmin Son score any of the goals?
+Did Heungmin Son score?
+Did Heungmin Son score a goal?
+Did Heungmin Son score in the game?
+Did Heungmin Son score a goal in the game?
+Did Heungmin Son score in the match?
+Did Heungmin Son score a goal in the match?
+Did Heungmin Son get any goals?
+Did Sonny score any of the goals?
+Did Sonny score?
+Did Sonny score a goal?
+Did Sonny score in the game?
+Did Sonny score a goal in the game?
+Did Sonny score in the match?
+Did Sonny score a goal in the match?
+Did Sonny get any goals?
+
+
+
+
+🟡 User: Did Son Heungmin play well?
+(손흥민이 경기를 잘 했나요? 라는 의미의 유사표현)
+
+Did Son Heung-min do well?
+Did Son Heung-min play a good game?
+Did Son Heung-min have a good match?
+Did Son Heung-min play a good match?
+Did Son Heung-min do a good job?
+Did Son Heung-min do well in the game?
+Did Son Heung-min do well in the match?
+Did Son Heung-min play well in the game?
+Did Son Heung-min play well in the match?
+Did Son Heung-min do well on the field?
+Did Son Heung-min play well yesterday?
+Did Son Heung-min do well this time?
+Did Heungmin Son play well?
+Did Heung-min Son do well?
+Did Heung-min Son play a good game?
+Did Heung-min Son have a good match?
+Did Heung-min Son play a good match?
+Did Heung-min Son do a good job?
+Did Heung-min Son do well in the game?
+Did Heung-min Son do well in the match?
+Did Heung-min Son play well in the game?
+Did Heung-min Son play well in the match?
+Did Heung-min Son do well on the field?
+Did Heung-min Son play well yesterday?
+Did Heung-min Son do well this time?
+Did Sonny play well?
+Did Sonny do well?
+Did Sonny play a good game?
+Did Sonny have a good match?
+Did Sonny play a good match?
+Did Sonny do a good job?
+Did Sonny do well in the game?
+Did Sonny do well in the match?
+Did Sonny play well in the game?
+Did Sonny play well in the match?
+Did Sonny do well on the field?
+Did Sonny play well yesterday?
+Did Sonny do well this time?
+네 번째 턴 유사 답변
+ans4-1
+ans4-2
+
+
+
+
+🟡 User: Wow, that's amazing. I’m sad that I missed it.
+(와, 대단하네. 나도 그 경기를 봤어야 했는데 라는 의미의 유사표현)
+
+I’m sad that I missed it.
+Wow, that’s amazing. I’m sad that I missed the game.
+Wow, that’s amazing. I’m sad that I missed the match.
+Wow, that’s amazing. I’m upset I missed it.
+Wow, that’s amazing. I’m upset I missed the game.
+Wow, that’s amazing. I’m upset I missed the match.
+That's amazing. I’m sad that I missed it.
+That’s amazing. I’m sad that I missed the game.
+That’s amazing. I’m sad that I missed the match.
+That’s amazing. I’m upset I missed it.
+That’s amazing. I’m upset I missed the game.
+That’s amazing. I’m upset I missed the match.
+
+
+
+
+🟡 User: Oh, that's too bad. I'm glad that I went to bed early.
+(아, 아쉽네. 일찍 자길 잘했네요. 라는 의미의 유사표현)
+
+I’m glad that I went to bed early.
+Oh, that's too bad. I’m happy I went to bed early.
+Oh, that's too bad. I’m happy that I went to bed early.
+Oh, that's too bad. I’m glad I went to bed early.
+Oh, that's too bad. I’m glad I slept early.
+Oh, that's too bad. I’m happy I slept early.
+Oh, that's too bad. I’m glad that I slept early.
+Oh, that's too bad. I’m happy that I slept early.
+That's too bad. I’m happy I went to bed early.
+That's too bad. I’m happy that I went to bed early.
+That's too bad. I’m glad I went to bed early.
+That's too bad. I’m glad I slept early.
+That's too bad. I’m happy I slept early.
+That's too bad. I’m glad that I slept early.
+That's too bad. I’m happy that I slept early.

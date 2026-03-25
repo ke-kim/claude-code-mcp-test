@@ -1,0 +1,174 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "쇼핑몰을 돌아다니고 있는데 전화가 걸려온 상황이에요. 사진에 근거하여 질문에 대해 답해 보세요.",
+            "title": "디저트 배는 항상 있죠! ^^"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "I heard you went to a shopping mall. Which shopping mall is it?",
+            "mission": "미션 1\n어디에 있는 쇼핑몰인지 말해 보세요.\n• 필수 사용 문법\n  - There is/are + 명사",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 사무실 근처에 쇼핑몰이 있어.\n키워드: near my office\n\n2. 우리 동네에 새로 생긴 쇼핑몰이 있어.\n키워드: new / in my neighborhood"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Ah, I see. How many people are there?",
+            "mission": "미션 2\n쇼핑몰에 사람이 얼마나 많은지 말해 보세요.\n• 필수 사용 문법\n  - There is/are + 명사",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 사람이 거의 없어.\n키워드: almost no"
+        },
+        "2": {
+            "is_mission": false,
+            "question": "Then, can I go there now?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Sure, you can come now.\n당연하지, 지금 와도 돼.\n\n2. Sorry, I’m busy shopping.\n미안해, 나 쇼핑하느라 바빠."
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Perfect, I'm coming to you now."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Oh... Okay, have fun. See you next time!"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "I heard you went to a shopping mall. Which shopping mall is it?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "I heard you went to a shopping mall. Which shopping mall is it?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Ah, I see. How many people are there?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "There’s a shopping mall near my office.",
+                "There is a shopping mall close to my office.",
+                "There is a shopping mall not far from my office.",
+                "There is a shopping mall nearby my office.",
+                "There is a shopping mall a few minutes from my office."
+            ]
+        },
+        "1": {
+            "question": "I heard you went to a shopping mall. Which shopping mall is it?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Ah, I see. How many people are there?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "There’ a new shopping mall in my neighborhood.",
+                "There is a new shopping mall nearby my neighborhood.",
+                "There is a new shopping mall close to my house.",
+                "There is a new shopping mall not far from my neighborhood.",
+                "There is a new shopping mall in our neighborhood.",
+                "There is a new shopping mall just a few minutes from my neighborhood."
+            ]
+        },
+        "2": {
+            "question": "Ah, I see. How many people are there?",
+            "question_index": "1",
+            "next_question": {
+                "2": "Then, can I go there now?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "There are almost no people.",
+                "There are hardly any people.",
+                "There are just a small number of people.",
+                "There are nearly no people here.",
+                "There are few people.",
+                "There are almost no people here.",
+                "There are very few people.",
+                "There are few people around.",
+                "There are almost no people inside.",
+                "There are almost no people in this place."
+            ]
+        },
+        "3": {
+            "question": "Then, can I go there now?",
+            "question_index": "2",
+            "next_question": {
+                "3": "Perfect, I'm coming to you now."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Sure, you can come now.",
+                "Sure, you can come.",
+                "Sure, you can come here.",
+                "Sure, you can come over.",
+                "Sure, you can come here now.",
+                "Sure, you can come anytime.",
+                "Sure, come now."
+            ]
+        },
+        "4": {
+            "question": "Then, can I go there now?",
+            "question_index": "2",
+            "next_question": {
+                "4": "Oh... Okay, have fun. See you next time!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Sorry, I’m busy shopping.",
+                "Sorry, I’m busy now.",
+                "Sorry, I’m shopping now.",
+                "Sorry, I can’t meet now.",
+                "Sorry, I’m not free now.",
+                "Sorry, I’m tired now.",
+                "Sorry, I can’t see you now."
+            ]
+        },
+        "5": {
+            "question": "Perfect, I'm coming to you now.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        },
+        "6": {
+            "question": "Oh... Okay, have fun. See you next time!",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        }
+    }
+}

@@ -1,0 +1,223 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "친구와 가족사진을 보면서 내가 부모님의 어떤 모습을 닮았는지 얘기하고 있어요. 엄마로부터는 어떤 부분을 아빠로부터는 어떤 부분을 닮았는지 대화를 나눠 보세요.",
+            "title": "나 다리에 쥐 났어... ㅠㅠ"
+        },
+        "0": {
+            "is_mission": false,
+            "question": "What a lovely family photo! You all look so happy.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Oh, it’s a picture from my high school days.\n아, 내 고등학교 시절 사진이야."
+        },
+        "1": {
+            "is_mission": true,
+            "question": "You really look like your parents.",
+            "mission": "미션 1\n엄마 아빠의 어떤 외모를 닮았는지 답해 보세요.\n• 필수 사용 문법\n  - have/has",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Right. 나는 엄마처럼 눈이 커.\n키워드: big / eyes\n\n2. Right. 나는 엄마처럼 코가 오똑해.\n키워드: sharp / nose\n\n3. Right. 나는 아빠처럼 상체가 길어.\n키워드: long / torso\n\n4. Right. 나는 아빠처럼 다리가 길어.\n키워드: long / legs"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "What about your dad? What personality traits did you get from him?",
+            "mission": "미션 2\n엄마 아빠의 어떤 면모를 닮았는지 답해 보세요.\n\n2-1\n아빠의 유머 감각을 닮았다고 답해 보세요.\n• 필수 사용 문법\n  - have/has\n\n2-2\n엄마의 유머 감각을 닮았다고 답해 보세요.\n• 필수 사용 문법\n  - have/has",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 나는 아빠처럼 유머 감각이 좋아.\n키워드: good / sense of humor"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "What about your mom? What personality traits did you get from her?",
+            "mission": "미션 2\n엄마 아빠의 어떤 면모를 닮았는지 답해 보세요.\n\n2-1\n아빠의 유머 감각을 닮았다고 답해 보세요.\n• 필수 사용 문법\n  - have/has\n\n2-2\n엄마의 유머 감각을 닮았다고 답해 보세요.\n• 필수 사용 문법\n  - have/has",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 나는 엄마처럼 유머 감각이 좋아.\n키워드: good / sense of humor"
+        },
+        "4": {
+            "is_mission": false,
+            "question": "That makes sense. You're such a funny person."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "What a lovely family photo! You all look so happy."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "What a lovely family photo! You all look so happy.",
+            "question_index": "0",
+            "next_question": {
+                "1": "You really look like your parents."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh, it’s a picture from my high school days.",
+                "Oh, it’s a photo from my high school days.",
+                "Oh, it’s a photo from when I was in high school.",
+                "Oh, it’s a picture from when I was in high school.",
+                "Oh, it’s a photo from back in high school.",
+                "Oh, it’s a picture from back in high school.",
+                "Oh, it’s a photo from back in my high school days.",
+                "Oh, it’s a picture from back in my high school days."
+            ]
+        },
+        "1": {
+            "question": "You really look like your parents.",
+            "question_index": "1",
+            "next_question": {
+                "2": "What about your dad? What personality traits did you get from him?"
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Right. I have big eyes like my mom.",
+                "I have big eyes like my mom.",
+                "Right. Like my mom, I have big eyes.",
+                "Like my mom, I have big eyes.",
+                "Right. I have big eyes just like my mom’s.",
+                "Right. I have large eyes like my mom.",
+                "Right. I have large eyes just like my mom’s.",
+                "Right. I have round eyes like my mom.",
+                "Right. I have round eyes just like my mom’s."
+            ]
+        },
+        "2": {
+            "question": "You really look like your parents.",
+            "question_index": "1",
+            "next_question": {
+                "2": "What about your dad? What personality traits did you get from him?"
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Right. I have a sharp nose like my mom.",
+                "I have a sharp nose like my mom.",
+                "Right. Like my mom, I have a sharp nose.",
+                "Like my mom, I have a sharp nose.",
+                "Right. I have a sharp nose just like my mom’s.",
+                "Right. I have a straight nose like my mom.",
+                "Right. I have a straight nose just like my mom’s.",
+                "Right. I have a pointed nose like my mom.",
+                "Right. I have a pointed nose just like my mom’s.",
+                "Right. I have a slim nose like my mom.",
+                "Right. I have a slim nose just like my mom’s."
+            ]
+        },
+        "3": {
+            "question": "You really look like your parents.",
+            "question_index": "1",
+            "next_question": {
+                "3": "What about your mom? What personality traits did you get from her?"
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Right. I have a long torso like my dad.",
+                "I have a long torso like my dad.",
+                "Right. Like my dad, I have a long torso.",
+                "Like my dad, I have a long torso.",
+                "Right. I have a long torso just like my dad’s."
+            ]
+        },
+        "4": {
+            "question": "You really look like your parents.",
+            "question_index": "1",
+            "next_question": {
+                "3": "What about your mom? What personality traits did you get from her?"
+            },
+            "mission_result": "success",
+            "next_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Right. I have long legs like my dad.",
+                "I have long legs like my dad.",
+                "Right. Like my dad, I have long legs.",
+                "Like my dad, I have long legs.",
+                "Right. I have long legs just like my dad’s.",
+                "Right. I have slender legs like my dad.",
+                "Right. I have slender legs just like my dad’s."
+            ]
+        },
+        "5": {
+            "question": "What about your dad? What personality traits did you get from him?",
+            "question_index": "2",
+            "next_question": {
+                "4": "That makes sense. You're such a funny person."
+            },
+            "cleared_mission": [
+                "2-1"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I have a good sense of humor like my dad.",
+                "Like my dad, I have a good sense of humor.",
+                "I have a great sense of humor like my dad.",
+                "I have a good sense of humor just like my dad.",
+                "I have a great sense of humor just like my dad."
+            ]
+        },
+        "6": {
+            "question": "What about your mom? What personality traits did you get from her?",
+            "question_index": "3",
+            "next_question": {
+                "4": "That makes sense. You're such a funny person."
+            },
+            "cleared_mission": [
+                "2-2"
+            ],
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I have a good sense of humor like my mom.",
+                "Like my mom, I have a good sense of humor.",
+                "I have a great sense of humor like my mom.",
+                "I have a good sense of humor just like my mom.",
+                "I have a great sense of humor just like my mom."
+            ]
+        },
+        "7": {
+            "question": "That makes sense. You're such a funny person.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        }
+    }
+}

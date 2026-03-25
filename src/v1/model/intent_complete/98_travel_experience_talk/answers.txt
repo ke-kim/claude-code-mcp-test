@@ -1,0 +1,155 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+
+
+
+
+
+
+
+🟡 User:  Me too. I’ll go abroad on my next vacation.
+(나도. 나는 다음 휴가 때 외국 여행을 갈거야. 라는 의미의 유사표현)
+
+I’ll go abroad on my next vacation.
+Me too. I’ll go abroad on my next holiday.
+Me too. I’ll go abroad during my next vacation.
+Me too. I’ll go abroad during my next holiday.
+
+
+
+
+
+
+
+🟡 User: Me too. I’ll travel on this vacation, in Korea or abroad.
+(나도. 나는 이번 휴가에 한국이든 외국이든 여행을 갈거야. 라는 의미의 유사표현)
+
+I’ll travel on this vacation, in Korea or abroad.
+Me too. I’ll travel on this holiday, in Korea or abroad.
+Me too. I’ll travel on my vacation, in Korea or abroad.
+Me too. I’ll travel during this vacation, in Korea or abroad.
+Me too. I’ll travel during this holiday, in Korea or abroad.
+Me too. I’ll travel on this vacation, maybe in Korea or abroad.
+Me too. I’ll travel on this holiday, maybe in Korea or abroad.
+Me too. I’ll travel on my vacation, maybe in Korea or abroad.
+Me too. I’ll travel during this vacation, maybe in Korea or abroad.
+Me too. I’ll travel during this holiday, maybe in Korea or abroad.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+
+
+
+🟡 User:  Where in the U.S. did you say you went?
+(미국 어디로 갔었다고 했지? 라는 의미의 유사표현)
+
+Which city in the U.S. did you say you went to?
+What part of the U.S. did you say you went to?
+What part of the U.S. did you say you visited?
+Where in the U.S.A. did you say you went?
+Which city in the U.S.A. did you say you went to?
+What part of the U.S.A. did you say you went to?
+What part of the U.S.A. did you say you visited?
+Where in America did you say you went?
+Which city in America did you say you went to?
+What part of America did you say you went to?
+What part of America did you say you visited?
+
+
+
+
+
+
+
+🟡 User:  Where in the East Sea did you say you went?
+(동해 어디로 갔었다고 했지? 라는 의미의 유사표현)
+
+What part of the East Sea did you say you traveled to?
+What part of the East Sea did you say you went to?
+What part of the East Sea did you say you visited?
+Which area in the East Sea did you say you traveled to?
+Which area in the East Sea did you say you went to?
+Which area in the East Sea did you say you visited?
+Where in the East Sea did you say you traveled?
+Where in the East Sea did you say you visited?
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+
+
+
+🟡 User: Who did you say you went there with?
+(누구랑 같이 갔었다고 했지? 라는 의미의 유사표현)
+
+Who did you say you went with?
+Who did you say you traveled with?
+Who did you say you went on the trip with?
+Who did you say you stayed there with?
+Who did you say you spent time there with?
+Who did you say you went on vacation with?
+
+
+
+
+
+
+
+🟡 User: Who did you say you went there with?
+(누구랑 같이 갔었다고 했지? 라는 의미의 유사표현)
+
+Who did you say you went with?
+Who did you say you traveled with?
+Who did you say you went on the trip with?
+Who did you say you stayed there with?
+Who did you say you spent time there with?
+Who did you say you went on vacation with?
+세 번째 턴 유사 답변
+ans4-1
+ans4-2
+
+
+
+
+
+
+
+🟡 User: That sounds great. I’ll ask my friend to go with me.
+(멋지네. 내 친구에게 같이 가자고 얘기해야겠어. 라는 의미의 유사표현)
+
+That sounds great. I’ll ask my friend to travel with me.
+That sounds great. I’ll invite my friend to go with me.
+That sounds great. I’ll invite my friend to travel with me.
+That sounds good. I’ll ask my friend to go with me.
+That sounds good. I’ll ask my friend to travel with me.
+That sounds good. I’ll invite my friend to go with me.
+That sounds good. I’ll invite my friend to travel with me.
+
+
+
+
+
+
+
+🟡 User:  You’re so kind. I should take my parents on a trip, too.
+(너 참 착하다. 나도 우리 부모님 모시고 여행 가야겠네. 라는 의미의 유사표현)
+
+You’re so kind. I should go on a trip with my parents, too.
+You’re so kind. I should take my parents on vacation, too.
+You’re so kind. I should travel with my parents, too.
+You’re very kind. I should take my parents on a trip, too.
+You’re very kind. I should go on a trip with my parents, too.
+You’re very kind. I should take my parents on vacation, too.
+You’re very kind. I should travel with my parents, too.
+You’re kind. I should take my parents on a trip, too.
+You’re kind. I should go on a trip with my parents, too.
+You’re kind. I should take my parents on vacation, too.
+You’re kind. I should travel with my parents, too.

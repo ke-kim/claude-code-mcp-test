@@ -1,0 +1,352 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "호주 여행 중 만난 현지인과 함께 한국과 호주의 비행시간, 관광 명소까지의 소요 시간을 묻고 답하는 대화를 나눠 보세요.",
+            "title": "아침에 머리하는 데 얼마나 걸려?"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Oh, you're from Korea! How long did it take from Korea to Australia?",
+            "mission": "미션 1\n한국에서 호주까지 11시간이 걸렸다고 말해 보세요.\n• 필수 사용 문법\n  - It takes/took + 기간",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 약 11시간 걸렸어요.\n키워드: about / hours"
+        },
+        "1": {
+            "is_mission": false,
+            "question": "That really took a long time.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. I was really tired.\n너무 피곤했어요.\n\n2. But I was okay.\n근데 괜찮았어요."
+        },
+        "2": {
+            "is_mission": true,
+            "question": "You had a tough trip. Where are you going now?",
+            "mission": "미션 2\n지금 있는 공원에서 Opera House/Bondi Beach/Harbour Bridge 등과 같은 관광지까지 얼마나 걸리는지 질문해 보세요.\n• 필수 사용 문법\n  - How long does/would it take ~?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 여기서 오페라 하우스까지 가는 데 얼마나 걸려요?\n키워드: from here / the Opera House\n\n2. 본다이 비치까지 가는 데 얼마나 걸려요?\n키워드: get to Bondi Beach\n\n3. 하버 브릿지까지 가는 데 얼마나 걸려려나요?\n키워드: would / get to the Harbour Bridge"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "That's good. Where are you going now?",
+            "mission": "미션 2\n지금 있는 공원에서 Opera House/Bondi Beach/Harbour Bridge 등과 같은 관광지까지 얼마나 걸리는지 질문해 보세요.\n• 필수 사용 문법\n  - How long does/would it take ~?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 여기서 오페라 하우스까지 가는 데 얼마나 걸려요?\n키워드: from here / the Opera House\n\n2. 본다이 비치까지 가는 데 얼마나 걸려요?\n키워드: get to Bondi Beach\n\n3. 하버 브릿지까지 가는 데 얼마나 걸려려나요?\n키워드: would / get to the Harbour Bridge"
+        },
+        "4": {
+            "is_mission": false,
+            "question": "It takes about 15 to 20 minutes on foot.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Oh, then I’ll go there.\n오, 그럼 거기 갈래요.\n\n2. Oh, then I’ll stay here a bit longer.\n오, 그럼 여기 좀 더 있을래요."
+        },
+        "5": {
+            "is_mission": false,
+            "question": "It takes about 35 minutes by public transport.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Oh, then I’ll go there.\n오, 그럼 거기 갈래요.\n\n2. Oh, then I’ll stay here a bit longer.\n오, 그럼 여기 좀 더 있을래요."
+        },
+        "6": {
+            "is_mission": false,
+            "question": "It takes about 25 minutes on foot.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Oh, then I’ll go there.\n오, 그럼 거기 갈래요.\n\n2. Oh, then I’ll stay here a bit longer.\n오, 그럼 여기 좀 더 있을래요."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Oh, you're from Korea! How long did it take from Korea to Australia?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Oh, you're from Korea! How long did it take from Korea to Australia?",
+            "question_index": "0",
+            "next_question": {
+                "1": "That really took a long time."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It took about 11 hours.",
+                "It took 11 hours.",
+                "It took around 11 hours.",
+                "It took almost 11 hours.",
+                "It took nearly 11 hours.",
+                "It took 11 hours to get here.",
+                "It took 11 hours to arrive."
+            ]
+        },
+        "1": {
+            "question": "That really took a long time.",
+            "question_index": "1",
+            "next_question": {
+                "2": "You had a tough trip. Where are you going now?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I was really tired.",
+                "I was tired.",
+                "I was very tired.",
+                "I was so tired.",
+                "I was exhausted.",
+                "I was really exhausted.",
+                "I was very exhausted.",
+                "I was so exhausted."
+            ]
+        },
+        "2": {
+            "question": "That really took a long time.",
+            "question_index": "1",
+            "next_question": {
+                "3": "That's good. Where are you going now?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "But I was okay.",
+                "But I was fine.",
+                "But I felt okay.",
+                "But it was okay.",
+                "But I felt fine.",
+                "But I was alright.",
+                "But everything was okay.",
+                "But I was good.",
+                "But I felt good.",
+                "But I managed.",
+                "But it was all right."
+            ]
+        },
+        "3": {
+            "question": "You had a tough trip. Where are you going now?",
+            "question_index": "2",
+            "next_question": {
+                "4": "It takes about 15 to 20 minutes on foot."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How long does it take from here to the Opera House?",
+                "How long does it take to the Opera House?",
+                "How long does it take to get to the Opera House?",
+                "How long does it take to go to the Opera House?"
+            ]
+        },
+        "4": {
+            "question": "You had a tough trip. Where are you going now?",
+            "question_index": "2",
+            "next_question": {
+                "5": "It takes about 35 minutes by public transport."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How long does it take to get to Bondi Beach?",
+                "How long does it take from here to Bondi Beach?",
+                "How long does it take to Bondi Beach?",
+                "How long does it take to go to Bondi Beach?"
+            ]
+        },
+        "5": {
+            "question": "You had a tough trip. Where are you going now?",
+            "question_index": "2",
+            "next_question": {
+                "6": "It takes about 25 minutes on foot."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How long would it take to get to the Harbour Bridge?",
+                "How long would it take from here to the Harbour Bridge?",
+                "How long would it take to the Harbour Bridge?",
+                "How long would it take to go to the Harbour Bridge?"
+            ]
+        },
+        "6": {
+            "question": "That's good. Where are you going now?",
+            "question_index": "3",
+            "next_question": {
+                "4": "It takes about 15 to 20 minutes on foot."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How long does it take from here to the Opera House?",
+                "How long does it take to the Opera House?",
+                "How long does it take to get to the Opera House?",
+                "How long does it take to go to the Opera House?"
+            ]
+        },
+        "7": {
+            "question": "That's good. Where are you going now?",
+            "question_index": "3",
+            "next_question": {
+                "5": "It takes about 35 minutes by public transport."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How long does it take to get to Bondi Beach?",
+                "How long does it take from here to Bondi Beach?",
+                "How long does it take to Bondi Beach?",
+                "How long does it take to go to Bondi Beach?"
+            ]
+        },
+        "8": {
+            "question": "That's good. Where are you going now?",
+            "question_index": "3",
+            "next_question": {
+                "6": "It takes about 25 minutes on foot."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How long would it take to get to the Harbour Bridge?",
+                "How long would it take from here to the Harbour Bridge?",
+                "How long would it take to the Harbour Bridge?",
+                "How long would it take to go to the Harbour Bridge?"
+            ]
+        },
+        "9": {
+            "question": "It takes about 15 to 20 minutes on foot.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh, then I’ll go there.",
+                "Then I’ll go there.",
+                "Oh, then I want to go there.",
+                "Oh, then I can go there.",
+                "Oh, then I should go there.",
+                "Oh, then I will go there now.",
+                "Oh, then I will go there soon.",
+                "Oh, then I really want to go there."
+            ]
+        },
+        "10": {
+            "question": "It takes about 15 to 20 minutes on foot.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh, then I’ll stay here a bit longer.",
+                "Then I’ll stay here a bit longer.",
+                "Oh, then I’ll stay here longer.",
+                "Oh, then I’ll stay in this park a bit longer.",
+                "Oh, then I will stay in this park longer.",
+                "Oh, then I will stay in the park a bit more.",
+                "Oh, then I will stay here a bit more.",
+                "Oh, then I will stay longer in this park."
+            ]
+        },
+        "11": {
+            "question": "It takes about 35 minutes by public transport.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh, then I’ll go there.",
+                "Then I’ll go there.",
+                "Oh, then I want to go there.",
+                "Oh, then I can go there.",
+                "Oh, then I should go there.",
+                "Oh, then I will go there now.",
+                "Oh, then I will go there soon.",
+                "Oh, then I really want to go there."
+            ]
+        },
+        "12": {
+            "question": "It takes about 35 minutes by public transport.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh, then I’ll stay here a bit longer.",
+                "Then I’ll stay here a bit longer.",
+                "Oh, then I’ll stay here longer.",
+                "Oh, then I’ll stay in this park a bit longer.",
+                "Oh, then I will stay in this park longer.",
+                "Oh, then I will stay in the park a bit more.",
+                "Oh, then I will stay here a bit more.",
+                "Oh, then I will stay longer in this park."
+            ]
+        },
+        "13": {
+            "question": "It takes about 25 minutes on foot.",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh, then I’ll go there.",
+                "Then I’ll go there.",
+                "Oh, then I want to go there.",
+                "Oh, then I can go there.",
+                "Oh, then I should go there.",
+                "Oh, then I will go there now.",
+                "Oh, then I will go there soon.",
+                "Oh, then I really want to go there."
+            ]
+        },
+        "14": {
+            "question": "It takes about 25 minutes on foot.",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh, then I’ll stay here a bit longer.",
+                "Then I’ll stay here a bit longer.",
+                "Oh, then I’ll stay here longer.",
+                "Oh, then I’ll stay in this park a bit longer.",
+                "Oh, then I will stay in this park longer.",
+                "Oh, then I will stay in the park a bit more.",
+                "Oh, then I will stay here a bit more.",
+                "Oh, then I will stay longer in this park."
+            ]
+        }
+    }
+}

@@ -1,0 +1,222 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "요즘 식비 절약을 위해 직접 요리를 해 먹고 있어요. 룸메이트와 외식에 관한 이야기를 나눠 보세요.",
+            "title": "걔... 전 여친이랑 헤어진 지 일주일밖에 안 됐잖아."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "How long has it been since we ate out?",
+            "mission": "미션 1\n마지막으로 외식한 지 얼마나 됐는지 말해 보세요.\n• 필수 사용 문법\n  - It’s been + 시간\n  - since + 주어 + 동사",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 우리 외식한 지 4일 됐어.\n키워드: four days / ate out\n\n2. 우리 외식한 지 오래됐어.\n키워드: a long time / ate out"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "It hasn't been that long.",
+            "mission": "미션 2\n특정 음식을 마지막으로 먹은 게 얼마나 됐는지 물어 보세요.\n• 필수 사용 문법\n  - How long has it been ~?\n  - since + 주어 + 동사",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 우리 중식 먹은 지 얼마나 됐어?\n키워드: How long / ate Chinese food\n\n2. 우리 햄버거 먹은 지 얼마나 됐어?\n키워드: How long / ate hamburgers"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Ah, that explains why it felt so long.",
+            "mission": "미션 2\n특정 음식을 마지막으로 먹은 게 얼마나 됐는지 물어 보세요.\n• 필수 사용 문법\n  - How long has it been ~?\n  - since + 주어 + 동사",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 우리 중식 먹은 지 얼마나 됐어?\n키워드: How long / ate Chinese food\n\n2. 우리 햄버거 먹은 지 얼마나 됐어?\n키워드: How long / ate hamburgers"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "It's been almost two months. Why? Do you want to eat it?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Yeah, I feel like having it.\n응, 먹고 싶다.\n\n2. No, I just asked because I suddenly thought of it.\n아니, 갑자기 생각나서 물어본 거야."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "How long has it been since we ate out?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "How long has it been since we ate out?",
+            "question_index": "0",
+            "next_question": {
+                "1": "It hasn't been that long."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It’s been four days since we ate out.",
+                "It’s been four days since we had dinner out.",
+                "It’s been four days since we had lunch out.",
+                "It’s been four days since we ate dinner out.",
+                "It’s been four days since we ate lunch out.",
+                "It’s been four days since we went out to eat.",
+                "It’s been four days since we had a meal outside.",
+                "It’s been four days since we went out for lunch.",
+                "It’s been four days since we went out for dinner.",
+                "It’s been four days since we ate out together.",
+                "It’s been four days since we went to eat out.",
+                "It’s been four days since we ate at a restaurant.",
+                "It’s been four days since we went to a restaurant."
+            ]
+        },
+        "1": {
+            "question": "How long has it been since we ate out?",
+            "question_index": "0",
+            "next_question": {
+                "2": "Ah, that explains why it felt so long."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It’s been a long time since we ate out.",
+                "It’s been a long time since we had dinner out.",
+                "It’s been a long time since we had lunch out.",
+                "It’s been a long time since we ate dinner out.",
+                "It’s been a long time since we ate lunch out.",
+                "It’s been a long time since we went out to eat.",
+                "It’s been a long time since we had a meal outside.",
+                "It’s been a long time since we went out for lunch.",
+                "It’s been a long time since we went out for dinner.",
+                "It’s been a long time since we ate out together.",
+                "It’s been a long time since we went to eat out.",
+                "It’s been a long time since we ate at a restaurant.",
+                "It’s been a long time since we went to a restaurant."
+            ]
+        },
+        "2": {
+            "question": "It hasn't been that long.",
+            "question_index": "1",
+            "next_question": {
+                "3": "It's been almost two months. Why? Do you want to eat it?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How long has it been since we ate Chinese food?",
+                "How long has it been since we had Chinese food?",
+                "How long has it been since we went out for Chinese food?",
+                "How long has it been since we went to eat Chinese food?",
+                "How long has it been since we had some Chinese food?",
+                "How long has it been since we ate some Chinese food?",
+                "How long has it been since we went to a Chinese restaurant?"
+            ]
+        },
+        "3": {
+            "question": "It hasn't been that long.",
+            "question_index": "1",
+            "next_question": {
+                "3": "It's been almost two months. Why? Do you want to eat it?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How long has it been since we ate hamburgers?",
+                "How long has it been since we had hamburgers?",
+                "How long has it been since we went out for hamburgers?",
+                "How long has it been since we went to eat hamburgers?",
+                "How long has it been since we had some hamburgers?",
+                "How long has it been since we ate some hamburgers?"
+            ]
+        },
+        "4": {
+            "question": "Ah, that explains why it felt so long.",
+            "question_index": "2",
+            "next_question": {
+                "3": "It's been almost two months. Why? Do you want to eat it?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How long has it been since we ate Chinese food?",
+                "How long has it been since we had Chinese food?",
+                "How long has it been since we went out for Chinese food?",
+                "How long has it been since we went to eat Chinese food?",
+                "How long has it been since we had some Chinese food?",
+                "How long has it been since we ate some Chinese food?",
+                "How long has it been since we went to a Chinese restaurant?"
+            ]
+        },
+        "5": {
+            "question": "Ah, that explains why it felt so long.",
+            "question_index": "2",
+            "next_question": {
+                "3": "It's been almost two months. Why? Do you want to eat it?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How long has it been since we ate hamburgers?",
+                "How long has it been since we had hamburgers?",
+                "How long has it been since we went out for hamburgers?",
+                "How long has it been since we went to eat hamburgers?",
+                "How long has it been since we had some hamburgers?",
+                "How long has it been since we ate some hamburgers?"
+            ]
+        },
+        "6": {
+            "question": "It's been almost two months. Why? Do you want to eat it?",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yeah, I feel like having it.",
+                "I feel like having it.",
+                "Yeah, I want to eat it.",
+                "Yeah, I want it.",
+                "Yeah, I’d like to eat it.",
+                "Yeah, I’d like it.",
+                "Yeah, I really want it.",
+                "Yeah, I really want to eat it.",
+                "Yeah, I’d love to eat it.",
+                "Yeah, I’d love it.",
+                "Yeah, I feel like eating it.",
+                "Yeah, I really feel like eating it."
+            ]
+        },
+        "7": {
+            "question": "It's been almost two months. Why? Do you want to eat it?",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, I just asked because I suddenly thought of it.",
+                "No, I just asked.",
+                "No, I just asked because it came to mind.",
+                "No, I just asked because it suddenly came to mind."
+            ]
+        }
+    }
+}

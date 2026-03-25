@@ -1,0 +1,157 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ 
+
+
+
+
+
+
+🟡 User: I was wondering if you like pasta.
+(파스타를 좋아하실지 궁금했어요.) 유사 답변
+
+I wonder if you like pasta.
+I’m curious if you like pasta.
+I’m just wondering if you like pasta.
+I was just wondering if you like pasta.
+I was wondering if you enjoy pasta.
+I wonder if you enjoy pasta.
+I’m curious if you enjoy pasta.
+I’m just wondering if you enjoy pasta.
+I was just wondering if you enjoy pasta.
+ 
+
+
+
+
+
+
+🟡 User: I was wondering if you like Japanese food.
+(일식을 좋아하실지 궁금했어요.) 유사 답변
+
+I wonder if you like Japanese food.
+I’m curious if you like Japanese food.
+I’m just wondering if you like Japanese food.
+I was just wondering if you like Japanese food.
+I was wondering if you enjoy Japanese food.
+I wonder if you enjoy Japanese food.
+I’m curious if you enjoy Japanese food.
+I’m just wondering if you enjoy Japanese food.
+I was just wondering if you enjoy Japanese food.
+두 번째 턴 유사 답변
+ans2-1
+
+
+
+
+
+
+
+🟡 User: Oh, sorry. You remember all about me?
+(아, 미안해요. 저에 대해선 다 기억하세요?) 유사 답변
+
+You remember all about me?
+Oh, sorry. Do you remember everything about me?
+Oh, sorry. Do you remember all about me?
+Oh, sorry. Do you remember things about me?
+Oh, sorry. Do you remember me clearly?
+Oh, sorry. Do you remember what I like?
+Oh, sorry. You remember everything about me?
+Oh, sorry. You remember things about me?
+Oh, sorry. You remember me clearly?
+Oh, sorry. You remember what I like?
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+
+
+
+🟡 User: Do you remember when my birthday is?
+(제 생일이 언제인지 기억나세요?) 유사 답변
+
+Can you remember when my birthday is?
+Do you still remember when my birthday is?
+Do you know when my birthday is?
+Do you remember when I was born?
+Can you remember when I was born?
+Do you still remember when I was born?
+Do you know when I was born?
+
+
+
+
+
+
+
+🟡 User: Do you remember where my hometown is?
+(제 고향이 어디인지 기억나세요?) 유사 답변
+
+Can you remember where my hometown is?
+Do you still remember where my hometown is?
+Do you know where my hometown is?
+Do you remember where I was born?
+Can you remember where I was born?
+Do you still remember where I was born?
+Do you know where I was born?
+Do you remember where I’m from?
+Can you remember where I’m from?
+Do you still remember where I’m from?
+Do you know where I’m from?
+
+
+
+
+
+
+
+🟡 User: Do you remember what my favorite food is?
+(제가 좋아하는 음식이 뭔지 기억나세요?) 유사 답변
+
+Can you remember what my favorite food is?
+Do you still remember what my favorite food is?
+Do you know what my favorite food is?
+네 번째 턴 유사 답변
+ans4-1
+ans4-2
+
+
+
+
+
+
+
+🟡 User: Yes! You actually remember!
+(맞아요! 진짜 기억하시네요!) 유사 답변
+
+Yes! You remember!
+Yes! You really remember!
+Yes! I can’t believe you remember!
+Yes! You remember that!
+Yes! You do remember!
+You actually remember!
+You remember!
+You really remember!
+I can’t believe you remember!
+You remember that!
+You do remember!
+
+
+
+
+
+
+
+🟡 User: Nope! That’s not right!
+(땡! 틀렸어요!) 유사 답변
+
+Nope! You’re wrong!
+Nope! That’s wrong!
+That’s not right!
+You’re wrong!
+That’s wrong!

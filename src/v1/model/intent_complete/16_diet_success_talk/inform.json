@@ -1,0 +1,282 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "매번 시도하는 다이어트 성공하기 너무 힘들어요. 다이어트에 성공하기 위해 어떻게 해야 하는지 대화를 나눠 보세요.",
+            "title": "우리 컵 몇 개 필요해?"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "I fail every time I try to go on a diet.",
+            "mission": "미션\n다이어트에 몇 번이나 실패했는지 또는 왜 계속 다이어트에 실패하는지 물어 보세요.\n• 필수 사용 문법\n  - How many times did you ~? 또는 Why do you think ~?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 몇 번이나 실패했나요?\n키워드: many times / fail\n2. 왜 계속 실패한다고 생각하나요?\n키워드: why / keep failing"
+        },
+        "1": {
+            "is_mission": false,
+            "question": "I think I failed five times.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Don’t worry. You can try again.\n걱정하지 마세요. 다시 시도할 수 있어요.\n\n2. Was it hard every time?\n매번 어려웠나요?"
+        },
+        "2": {
+            "is_mission": false,
+            "question": "It's because I don't plan well and give up too quickly.",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Maybe you need a friend to help you.\n아마 도와줄 친구가 필요할지도 모르겠네요.\n\n2. You should try to make a simple diet plan first.\n단순한 다이어트 계획부터 먼저 세우려고 해봐요."
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Thanks, I will not give up.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. That’s great. Good luck!\n좋았어요. 행운을 빌게요!"
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Yes, it was always hard for me.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I understand. It is hard for me too.\n이해해요. 저도 힘들어요."
+        },
+        "5": {
+            "is_mission": false,
+            "question": "That's a good idea. I will ask my friend.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. It’s easier to go on a diet with friends.\n친구와 함께 다이어트 하면 더 쉬워요."
+        },
+        "6": {
+            "is_mission": false,
+            "question": "That sounds like good advice. I'll try to plan better.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. It’s important to be patient.\n인내심을 갖는 것이 중요해요."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "I fail every time I try to go on a diet."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "I fail every time I try to go on a diet.",
+            "question_index": "0",
+            "next_question": {
+                "1": "I think I failed five times."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "How many times did you fail?",
+                "How many times did you try and fail?",
+                "How often did you fail?",
+                "How many times did you attempt and fail?",
+                "How many times did you fail to do it?",
+                "How many times did you fail at dieting?"
+            ]
+        },
+        "1": {
+            "question": "I fail every time I try to go on a diet.",
+            "question_index": "0",
+            "next_question": {
+                "2": "It's because I don't plan well and give up too quickly."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Why do you think you keep failing?",
+                "Why do you keep failing?",
+                "Why do you keep failing at dieting?",
+                "Why do you fail so often?",
+                "Why do you always fail?",
+                "Why do you fail every time?",
+                "Why do you fail again and again?",
+                "Why do you think you keep failing at dieting?",
+                "Why do you think you fail so often?",
+                "Why do you think you always fail?",
+                "Why do you think you fail every time?",
+                "Why do you think you fail again and again?"
+            ]
+        },
+        "2": {
+            "question": "I think I failed five times.",
+            "question_index": "1",
+            "next_question": {
+                "3": "Thanks, I will not give up."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Don’t worry. You can try again.",
+                "Don’t give up. You can try again.",
+                "Don’t feel stressed. You can try again.",
+                "It’s okay. You can try again.",
+                "Don’t worry. You can do it again.",
+                "Don’t give up. You can do it again.",
+                "Don’t feel stressed. You can do it again.",
+                "It’s okay. You can do it again."
+            ]
+        },
+        "3": {
+            "question": "I think I failed five times.",
+            "question_index": "1",
+            "next_question": {
+                "4": "Yes, it was always hard for me."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Was it hard every time?",
+                "Was it difficult every time?",
+                "Was it tough every time?",
+                "Was it hard all the time?",
+                "Was it difficult all the time?",
+                "Was it tough all the time?",
+                "Was it hard every time you tried?",
+                "Was it difficult every time you tried?",
+                "Was it tough every time you tried?",
+                "Was it always hard?",
+                "Was it always difficult?",
+                "Was it always tough?"
+            ]
+        },
+        "4": {
+            "question": "It's because I don't plan well and give up too quickly.",
+            "question_index": "2",
+            "next_question": {
+                "5": "That's a good idea. I will ask my friend."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Maybe you need a friend to help you.",
+                "Maybe you need someone to help you.",
+                "Maybe you need a friend for help.",
+                "Maybe you need someone for help.",
+                "Maybe you need a friend to give you help.",
+                "Maybe you need someone to give you help.",
+                "Maybe you need help from a friend.",
+                "Maybe you need help from someone.",
+                "Maybe you need some help from a friend."
+            ]
+        },
+        "5": {
+            "question": "It's because I don't plan well and give up too quickly.",
+            "question_index": "2",
+            "next_question": {
+                "6": "That sounds like good advice. I'll try to plan better."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "You should try to make a simple diet plan first.",
+                "You should make a simple plan first.",
+                "You should make an easy plan first.",
+                "You should try to make a simple plan first.",
+                "You should try to make an easy plan first.",
+                "You should try to make an easy diet plan first.",
+                "You should start with a simple plan.",
+                "You should start with an easy plan.",
+                "You should start with a simple diet plan.",
+                "You should start with an easy diet plan.",
+                "You should make a simple diet plan first.",
+                "You should make an easy diet plan first.",
+                "You should begin with a simple plan.",
+                "You should begin with an easy plan.",
+                "You should begin with a simple diet plan.",
+                "You should begin with an easy diet plan."
+            ]
+        },
+        "6": {
+            "question": "Thanks, I will not give up.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "That’s great. Good luck!",
+                "That’s awesome. Good luck!",
+                "That’s amazing. Good luck!",
+                "That’s good. Good luck!",
+                "That’s nice. Good luck!",
+                "That’s excellent. Good luck!",
+                "That’s fine. Good luck!"
+            ]
+        },
+        "7": {
+            "question": "Yes, it was always hard for me.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I understand. It is hard for me too.",
+                "It is hard for me too.",
+                "I understand. It is difficult for me too.",
+                "I understand. It is tough for me too.",
+                "I understand. It is also hard for me.",
+                "I understand. It is also difficult for me.",
+                "I understand. It is also tough for me.",
+                "I understand. I feel the same.",
+                "I understand. It’s hard for me as well.",
+                "I understand. It’s difficult for me as well.",
+                "I understand. It’s tough for me as well."
+            ]
+        },
+        "8": {
+            "question": "That's a good idea. I will ask my friend.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It’s easier to go on a diet with friends.",
+                "It’s easier and more fun to go on a diet with friends.",
+                "It’s better and more fun to go on a diet with friends.",
+                "It’s better to go on a diet with friends.",
+                "It’s easier to go on a diet when you’re with friends.",
+                "It’s better to go on a diet when you’re with friends.",
+                "It’s easier when you diet with friends.",
+                "It’s better when you diet with friends.",
+                "Going on a diet with friends is easier."
+            ]
+        },
+        "9": {
+            "question": "That sounds like good advice. I'll try to plan better.",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It’s important to be patient.",
+                "You need to be patient.",
+                "Being patient is important.",
+                "It is good to be patient.",
+                "You should be patient."
+            ]
+        }
+    }
+}

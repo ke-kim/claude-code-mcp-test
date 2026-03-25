@@ -1,0 +1,165 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+ans1-4
+
+
+
+
+🟡 User: Do you know what she is like?
+(성격 묻기. 성별: 여) 유사 답변
+
+Do you know what kind of person she is?
+Do you know her character?
+Do you know her personality?
+
+
+
+
+🟡 User: Do you know what he is like? (성격 묻기. 성별: 남) 유사 답변
+
+Do you know what kind of person he is?
+Do you know his character?
+Do you know his personality?
+
+
+
+
+🟡 User: Do you know her interests? (관심사 묻기. 성별: 여) 유사 답변
+
+Do you know what she likes?
+Do you know her hobbies?
+Do you know what she enjoys?
+Do you know what she does for fun?
+Do you know what she is interested in?
+Do you know her favorite things?
+Do you know what she likes to do?
+
+
+
+
+🟡 User: Do you know his interests? (관심사 묻기. 성별: 남) 유사 답변
+
+Do you know what he likes?
+Do you know his hobbies?
+Do you know what he enjoys?
+Do you know what he does for fun?
+Do you know what he is interested in?
+Do you know his favorite things?
+Do you know what he likes to do?
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+ans2-4
+
+
+
+
+🟡 User: Does she like seafood?
+(해산물 좋아하는지 묻기. 성별: 여) 유사 답변
+
+Does she enjoy seafood?
+Does she eat seafood often?
+Does she like to eat seafood?
+Does she usually eat seafood?
+Does she enjoy eating seafood?
+Does she prefer seafood?
+Does she like seafood dishes?
+Does she enjoy seafood dishes?
+Does she eat seafood dishes often?
+Does she like to eat seafood dishes?
+Does she usually eat seafood dishes?
+Does she enjoy eating seafood dishes?
+Does she prefer seafood dishes?
+Does she order seafood at restaurants?
+Does she order seafood dishes at restaurants?
+Does she like seafood meals?
+
+
+
+
+🟡 User: Does he like seafood?
+(해산물 좋아하는지 묻기. 성별: 남) 유사 답변
+
+Does he enjoy seafood?
+Does he eat seafood often?
+Does he like to eat seafood?
+Does he usually eat seafood?
+Does he enjoy eating seafood?
+Does he prefer seafood?
+Does he like seafood dishes?
+Does he enjoy seafood dishes?
+Does he eat seafood  dishes often?
+Does he like to eat seafood dishes?
+Does he usually eat seafood dishes?
+Does he enjoy eating seafood dishes?
+Does he prefer seafood dishes?
+Does he order seafood at restaurants?
+Does he order seafood dishes at restaurants?
+Does he like seafood meals?
+
+
+
+
+🟡 User: Does she live in Seoul? (서울에 사는지 묻기. 성별: 여 ) 유사 답변
+
+Does she stay in Seoul?
+Does she live somewhere in Seoul?
+Does she currently live in Seoul?
+
+
+
+
+🟡 User: Does he live in Seoul? (서울에 사는지 묻기. 성별: 남) 유사 답변
+
+Does he stay in Seoul?
+Does he live somewhere in Seoul?
+Does he currently live in Seoul?
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+🟡 User: Yes, I’m nervous.
+(새로운 친구를 만나는 자리가 긴장됨) 유사 답변
+
+Yes, I feel nervous.
+Yes, I am nervous.
+Yes, I feel a bit nervous.
+Yes, I am a bit nervous.
+Yes, I feel very nervous.
+Yes, I am very nervous.
+Yes, I feel a little nervous.
+Yes, I am a little nervous.
+
+
+
+
+🟡 User: I’m a bit nervous, but it’s okay.
+(새로운 친구를 만나는 자리가 약간 긴장되지만 괜찮은 정도임) 유사 답변
+
+I’m a bit nervous, but I’m fine.
+I’m a little nervous, but I’m fine.
+I’m a little nervous, but it’s okay.
+I feel a bit nervous, but it’s okay.
+I feel a little nervous, but it’s okay.
+I feel a bit nervous, but it’s fine.
+I feel a little nervous, but it’s fine.
+
+
+
+
+🟡 User: No, I’m not nervous.
+(새로운 친구를 만나는 자리가 긴장되지 않음) 유사 답변
+
+No, I don’t feel nervous.
+No, I am not nervous at all.
+No, I’m fine.
+No, I’m okay.
+No, I’m not worried.
+No, I’m ready.

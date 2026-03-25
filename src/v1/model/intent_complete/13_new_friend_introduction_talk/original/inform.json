@@ -1,0 +1,617 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "친한 친구가 나에게 새로운 친구를 소개해 주기로 한 상황이에요. 소개받기로 한 친구에 대해 궁금한 것들을 물어보세요.",
+            "title": "그녀가 해산물을 좋아하니?"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Do you want to ask anything before the meeting?",
+            "mission": "미션 1\n그/그녀의 성격 또는 관심사를 아는지 물어보세요.\n• 필수 사용 문법\n  - Do you know ~? ",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 그녀가 어떤 사람인지 아니?\n키워드: what / is like\n\n2. 그가 어떤 사람인지 아니?\n키워드: 키워드: what / is like\n\n3. 그녀의 관심사를 아니?\n키워드: her interests\n\n4. 그의 관심사를 아니?\n키워드: his interests"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "She's really kind and patient. Anything else you want to know?",
+            "mission": "미션 2\n그/그녀가 해산물을 좋아하는지 또는 서울에 사는지 물어보세요.\n• 필수 사용 문법\n  - Does he ~? 또는 Does she ~?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 그녀는 해산물을 좋아해?\n키워드: seafood\n\n2. 그녀는 서울에 살아?\n키워드: in Seoul"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "He's really friendly and active. Anything else you want to know?",
+            "mission": "미션 2\n그/그녀가 해산물을 좋아하는지 또는 서울에 사는지 물어보세요.\n• 필수 사용 문법\n  - Does he ~? 또는 Does she ~?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 그는 해산물을 좋아해?\n키워드: seafood\n\n2. 그는 서울에 살아?\n키워드: in Seoul"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "She's interested in cooking and fashion. Anything else you want to know?",
+            "mission": "미션 2\n그/그녀가 해산물을 좋아하는지 또는 서울에 사는지 물어보세요.\n• 필수 사용 문법\n  - Does he ~? 또는 Does she ~?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 그녀는 해산물을 좋아해?\n키워드: seafood\n\n2. 그녀는 서울에 살아?\n키워드: in Seoul"
+        },
+        "4": {
+            "is_mission": true,
+            "question": "He's interested in art and swimming. Anything else you want to know?",
+            "mission": "미션 2\n그/그녀가 해산물을 좋아하는지 또는 서울에 사는지 물어보세요.\n• 필수 사용 문법\n  - Does he ~? 또는 Does she ~?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 그는 해산물을 좋아해?\n키워드: seafood\n\n2. 그는 서울에 살아?\n키워드: in Seoul"
+        },
+        "5": {
+            "is_mission": false,
+            "question": "Yes, she loves seafood! Are you nervous about the meeting?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Yes, I’m nervous.\n응, 나 긴장돼.\n\n2. I’m a bit nervous, but it’s okay.\n약간 긴장되는데 괜찮아.\n\n3. No, I’m not nervous.\n아니, 나 긴장 되지 않아."
+        },
+        "6": {
+            "is_mission": false,
+            "question": "No... He doesn't like seafood. Are you nervous about the meeting?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Yes, I’m nervous.\n응, 나 긴장돼.\n\n2. I’m a bit nervous, but it’s okay.\n약간 긴장되는데 괜찮아.\n\n3. No, I’m not nervous.\n아니, 나 긴장 되지 않아."
+        },
+        "7": {
+            "is_mission": false,
+            "question": "Yes, she lives in Seoul. Are you nervous about the meeting?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Yes, I’m nervous.\n응, 나 긴장돼.\n\n2. I’m a bit nervous, but it’s okay.\n약간 긴장되는데 괜찮아.\n\n3. No, I’m not nervous.\n아니, 나 긴장 되지 않아."
+        },
+        "8": {
+            "is_mission": false,
+            "question": "No, he lives in Incheon. Are you nervous about the meeting?",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. Yes, I’m nervous.\n응, 나 긴장돼.\n\n 2. I’m a bit nervous, but it’s okay.\n약간 긴장되는데 괜찮아.\n\n3. No, I’m not nervous.\n아니, 나 긴장 되지 않아."
+        },
+        "9": {
+            "is_mission": false,
+            "question": "Don't be nervous. It'll be fun!"
+        },
+        "10": {
+            "is_mission": false,
+            "question": "Sounds good. Let's have a good time."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Do you want to ask anything before the meeting?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Do you want to ask anything before the meeting?",
+            "question_index": "0",
+            "next_question": {
+                "1": "She's really kind and patient. Anything else you want to know?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Do you know what she is like?",
+                "Do you know what kind of person she is?",
+                "Do you know her character?",
+                "Do you know her personality?"
+            ]
+        },
+        "1": {
+            "question": "Do you want to ask anything before the meeting?",
+            "question_index": "0",
+            "next_question": {
+                "2": "He's really friendly and active. Anything else you want to know?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Do you know what he is like?",
+                "Do you know what kind of person he is?",
+                "Do you know his character?",
+                "Do you know his personality?"
+            ]
+        },
+        "2": {
+            "question": "Do you want to ask anything before the meeting?",
+            "question_index": "0",
+            "next_question": {
+                "3": "She's interested in cooking and fashion. Anything else you want to know?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Do you know her interests?",
+                "Do you know what she likes?",
+                "Do you know her hobbies?",
+                "Do you know what she enjoys?",
+                "Do you know what she does for fun?",
+                "Do you know what she is interested in?",
+                "Do you know her favorite things?",
+                "Do you know what she likes to do?"
+            ]
+        },
+        "3": {
+            "question": "Do you want to ask anything before the meeting?",
+            "question_index": "0",
+            "next_question": {
+                "4": "He's interested in art and swimming. Anything else you want to know?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Do you know his interests?",
+                "Do you know what he likes?",
+                "Do you know his hobbies?",
+                "Do you know what he enjoys?",
+                "Do you know what he does for fun?",
+                "Do you know what he is interested in?",
+                "Do you know his favorite things?",
+                "Do you know what he likes to do?"
+            ]
+        },
+        "4": {
+            "question": "She's really kind and patient. Anything else you want to know?",
+            "question_index": "1",
+            "next_question": {
+                "5": "Yes, she loves seafood! Are you nervous about the meeting?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Does she like seafood?",
+                "Does she enjoy seafood?",
+                "Does she eat seafood often?",
+                "Does she like to eat seafood?",
+                "Does she usually eat seafood?",
+                "Does she enjoy eating seafood?",
+                "Does she prefer seafood?",
+                "Does she like seafood dishes?",
+                "Does she enjoy seafood dishes?",
+                "Does she eat seafood dishes often?",
+                "Does she like to eat seafood dishes?",
+                "Does she usually eat seafood dishes?",
+                "Does she enjoy eating seafood dishes?",
+                "Does she prefer seafood dishes?",
+                "Does she order seafood at restaurants?",
+                "Does she order seafood dishes at restaurants?",
+                "Does she like seafood meals?"
+            ]
+        },
+        "5": {
+            "question": "She's really kind and patient. Anything else you want to know?",
+            "question_index": "1",
+            "next_question": {
+                "7": "Yes, she lives in Seoul. Are you nervous about the meeting?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Does she live in Seoul?",
+                "Does she stay in Seoul?",
+                "Does she live somewhere in Seoul?",
+                "Does she currently live in Seoul?"
+            ]
+        },
+        "6": {
+            "question": "He's really friendly and active. Anything else you want to know?",
+            "question_index": "2",
+            "next_question": {
+                "6": "No... He doesn't like seafood. Are you nervous about the meeting?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Does he like seafood?",
+                "Does he enjoy seafood?",
+                "Does he eat seafood often?",
+                "Does he like to eat seafood?",
+                "Does he usually eat seafood?",
+                "Does he enjoy eating seafood?",
+                "Does he prefer seafood?",
+                "Does he like seafood dishes?",
+                "Does he enjoy seafood dishes?",
+                "Does he eat seafood  dishes often?",
+                "Does he like to eat seafood dishes?",
+                "Does he usually eat seafood dishes?",
+                "Does he enjoy eating seafood dishes?",
+                "Does he prefer seafood dishes?",
+                "Does he order seafood at restaurants?",
+                "Does he order seafood dishes at restaurants?",
+                "Does he like seafood meals?"
+            ]
+        },
+        "7": {
+            "question": "He's really friendly and active. Anything else you want to know?",
+            "question_index": "2",
+            "next_question": {
+                "8": "No, he lives in Incheon. Are you nervous about the meeting?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Does he live in Seoul?",
+                "Does he stay in Seoul?",
+                "Does he live somewhere in Seoul?",
+                "Does he currently live in Seoul?"
+            ]
+        },
+        "8": {
+            "question": "She's interested in cooking and fashion. Anything else you want to know?",
+            "question_index": "3",
+            "next_question": {
+                "5": "Yes, she loves seafood! Are you nervous about the meeting?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Does she like seafood?",
+                "Does she enjoy seafood?",
+                "Does she eat seafood often?",
+                "Does she like to eat seafood?",
+                "Does she usually eat seafood?",
+                "Does she enjoy eating seafood?",
+                "Does she prefer seafood?",
+                "Does she like seafood dishes?",
+                "Does she enjoy seafood dishes?",
+                "Does she eat seafood dishes often?",
+                "Does she like to eat seafood dishes?",
+                "Does she usually eat seafood dishes?",
+                "Does she enjoy eating seafood dishes?",
+                "Does she prefer seafood dishes?",
+                "Does she order seafood at restaurants?",
+                "Does she order seafood dishes at restaurants?",
+                "Does she like seafood meals?"
+            ]
+        },
+        "9": {
+            "question": "She's interested in cooking and fashion. Anything else you want to know?",
+            "question_index": "3",
+            "next_question": {
+                "7": "Yes, she lives in Seoul. Are you nervous about the meeting?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Does she live in Seoul?",
+                "Does she stay in Seoul?",
+                "Does she live somewhere in Seoul?",
+                "Does she currently live in Seoul?"
+            ]
+        },
+        "10": {
+            "question": "He's interested in art and swimming. Anything else you want to know?",
+            "question_index": "4",
+            "next_question": {
+                "6": "No... He doesn't like seafood. Are you nervous about the meeting?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Does he like seafood?",
+                "Does he enjoy seafood?",
+                "Does he eat seafood often?",
+                "Does he like to eat seafood?",
+                "Does he usually eat seafood?",
+                "Does he enjoy eating seafood?",
+                "Does he prefer seafood?",
+                "Does he like seafood dishes?",
+                "Does he enjoy seafood dishes?",
+                "Does he eat seafood  dishes often?",
+                "Does he like to eat seafood dishes?",
+                "Does he usually eat seafood dishes?",
+                "Does he enjoy eating seafood dishes?",
+                "Does he prefer seafood dishes?",
+                "Does he order seafood at restaurants?",
+                "Does he order seafood dishes at restaurants?",
+                "Does he like seafood meals?"
+            ]
+        },
+        "11": {
+            "question": "He's interested in art and swimming. Anything else you want to know?",
+            "question_index": "4",
+            "next_question": {
+                "8": "No, he lives in Incheon. Are you nervous about the meeting?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Does he live in Seoul?",
+                "Does he stay in Seoul?",
+                "Does he live somewhere in Seoul?",
+                "Does he currently live in Seoul?"
+            ]
+        },
+        "12": {
+            "question": "Yes, she loves seafood! Are you nervous about the meeting?",
+            "question_index": "5",
+            "next_question": {
+                "9": "Don't be nervous. It'll be fun!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, I’m nervous.",
+                "Yes, I feel nervous.",
+                "Yes, I am nervous.",
+                "Yes, I feel a bit nervous.",
+                "Yes, I am a bit nervous.",
+                "Yes, I feel very nervous.",
+                "Yes, I am very nervous.",
+                "Yes, I feel a little nervous.",
+                "Yes, I am a little nervous."
+            ]
+        },
+        "13": {
+            "question": "Yes, she loves seafood! Are you nervous about the meeting?",
+            "question_index": "5",
+            "next_question": {
+                "10": "Sounds good. Let's have a good time."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m a bit nervous, but it’s okay.",
+                "I’m a bit nervous, but I’m fine.",
+                "I’m a little nervous, but I’m fine.",
+                "I’m a little nervous, but it’s okay.",
+                "I feel a bit nervous, but it’s okay.",
+                "I feel a little nervous, but it’s okay.",
+                "I feel a bit nervous, but it’s fine.",
+                "I feel a little nervous, but it’s fine."
+            ]
+        },
+        "14": {
+            "question": "Yes, she loves seafood! Are you nervous about the meeting?",
+            "question_index": "5",
+            "next_question": {
+                "10": "Sounds good. Let's have a good time."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, I’m not nervous.",
+                "No, I don’t feel nervous.",
+                "No, I am not nervous at all.",
+                "No, I’m fine.",
+                "No, I’m okay.",
+                "No, I’m not worried.",
+                "No, I’m ready."
+            ]
+        },
+        "15": {
+            "question": "No... He doesn't like seafood. Are you nervous about the meeting?",
+            "question_index": "6",
+            "next_question": {
+                "9": "Don't be nervous. It'll be fun!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, I’m nervous.",
+                "Yes, I feel nervous.",
+                "Yes, I am nervous.",
+                "Yes, I feel a bit nervous.",
+                "Yes, I am a bit nervous.",
+                "Yes, I feel very nervous.",
+                "Yes, I am very nervous.",
+                "Yes, I feel a little nervous.",
+                "Yes, I am a little nervous."
+            ]
+        },
+        "16": {
+            "question": "No... He doesn't like seafood. Are you nervous about the meeting?",
+            "question_index": "6",
+            "next_question": {
+                "10": "Sounds good. Let's have a good time."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m a bit nervous, but it’s okay.",
+                "I’m a bit nervous, but I’m fine.",
+                "I’m a little nervous, but I’m fine.",
+                "I’m a little nervous, but it’s okay.",
+                "I feel a bit nervous, but it’s okay.",
+                "I feel a little nervous, but it’s okay.",
+                "I feel a bit nervous, but it’s fine.",
+                "I feel a little nervous, but it’s fine."
+            ]
+        },
+        "17": {
+            "question": "No... He doesn't like seafood. Are you nervous about the meeting?",
+            "question_index": "6",
+            "next_question": {
+                "10": "Sounds good. Let's have a good time."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, I’m not nervous.",
+                "No, I don’t feel nervous.",
+                "No, I am not nervous at all.",
+                "No, I’m fine.",
+                "No, I’m okay.",
+                "No, I’m not worried.",
+                "No, I’m ready."
+            ]
+        },
+        "18": {
+            "question": "Yes, she lives in Seoul. Are you nervous about the meeting?",
+            "question_index": "7",
+            "next_question": {
+                "9": "Don't be nervous. It'll be fun!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, I’m nervous.",
+                "Yes, I feel nervous.",
+                "Yes, I am nervous.",
+                "Yes, I feel a bit nervous.",
+                "Yes, I am a bit nervous.",
+                "Yes, I feel very nervous.",
+                "Yes, I am very nervous.",
+                "Yes, I feel a little nervous.",
+                "Yes, I am a little nervous."
+            ]
+        },
+        "19": {
+            "question": "Yes, she lives in Seoul. Are you nervous about the meeting?",
+            "question_index": "7",
+            "next_question": {
+                "10": "Sounds good. Let's have a good time."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m a bit nervous, but it’s okay.",
+                "I’m a bit nervous, but I’m fine.",
+                "I’m a little nervous, but I’m fine.",
+                "I’m a little nervous, but it’s okay.",
+                "I feel a bit nervous, but it’s okay.",
+                "I feel a little nervous, but it’s okay.",
+                "I feel a bit nervous, but it’s fine.",
+                "I feel a little nervous, but it’s fine."
+            ]
+        },
+        "20": {
+            "question": "Yes, she lives in Seoul. Are you nervous about the meeting?",
+            "question_index": "7",
+            "next_question": {
+                "10": "Sounds good. Let's have a good time."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, I’m not nervous.",
+                "No, I don’t feel nervous.",
+                "No, I am not nervous at all.",
+                "No, I’m fine.",
+                "No, I’m okay.",
+                "No, I’m not worried.",
+                "No, I’m ready."
+            ]
+        },
+        "21": {
+            "question": "No, he lives in Incheon. Are you nervous about the meeting?",
+            "question_index": "8",
+            "next_question": {
+                "9": "Don't be nervous. It'll be fun!"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, I’m nervous.",
+                "Yes, I feel nervous.",
+                "Yes, I am nervous.",
+                "Yes, I feel a bit nervous.",
+                "Yes, I am a bit nervous.",
+                "Yes, I feel very nervous.",
+                "Yes, I am very nervous.",
+                "Yes, I feel a little nervous.",
+                "Yes, I am a little nervous."
+            ]
+        },
+        "22": {
+            "question": "No, he lives in Incheon. Are you nervous about the meeting?",
+            "question_index": "8",
+            "next_question": {
+                "10": "Sounds good. Let's have a good time."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I’m a bit nervous, but it’s okay.",
+                "I’m a bit nervous, but I’m fine.",
+                "I’m a little nervous, but I’m fine.",
+                "I’m a little nervous, but it’s okay.",
+                "I feel a bit nervous, but it’s okay.",
+                "I feel a little nervous, but it’s okay.",
+                "I feel a bit nervous, but it’s fine.",
+                "I feel a little nervous, but it’s fine."
+            ]
+        },
+        "23": {
+            "question": "No, he lives in Incheon. Are you nervous about the meeting?",
+            "question_index": "8",
+            "next_question": {
+                "10": "Sounds good. Let's have a good time."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "No, I’m not nervous.",
+                "No, I don’t feel nervous.",
+                "No, I am not nervous at all.",
+                "No, I’m fine.",
+                "No, I’m okay.",
+                "No, I’m not worried.",
+                "No, I’m ready."
+            ]
+        },
+        "24": {
+            "question": "Don't be nervous. It'll be fun!",
+            "question_index": "9",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        },
+        "25": {
+            "question": "Sounds good. Let's have a good time.",
+            "question_index": "10",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "END"
+            ]
+        }
+    }
+}

@@ -1,0 +1,108 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+
+
+
+
+
+
+
+🟡 User: I’ve had dry skin since the weather got colder.
+(날이 추워진 후로 건조해짐.) 유사 답변
+
+Since the weather got colder, I’ve had dry skin.
+I’ve had dry skin since it got colder.
+I’ve had dry skin since the weather got cold.
+I’ve had dry skin since it became cold.
+I’ve had dry skin since it got cold outside.
+I’ve had dry skin since the weather became cold.
+I’ve had dry skin since it became colder.
+I’ve had dry skin since it got colder outside.
+I’ve had dry skin since the weather became colder.
+
+
+
+
+
+
+
+🟡 User: I’ve had dry skin since I stopped drinking enough water.
+(충분한 물 안 마신 후로 건조해짐.) 유사 답변
+
+Since I stopped drinking enough water, I’ve had dry skin.
+I’ve had dry skin since I drank less water.
+I’ve had dry skin since I didn’t drink enough water.
+I’ve had dry skin since I drank only a little water.
+I’ve had dry skin since I didn’t drink much water.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+
+
+
+🟡 User: I’m going to make my room more humid.
+(방을 습하게 만들 예정임) 유사 답변
+
+I’m going to make my room less dry.
+I’m going to make my room less dry for my skin.
+
+
+
+
+
+
+
+🟡 User: I’m going to drink more water.
+(물을 더 마실 예정임) 유사 답변
+
+I’m going to drink plenty of water.
+I’m going to drink a lot of water.
+I’m going to drink water often.
+I’m going to drink water regularly.
+I’m going to drink more water than before.
+I’m going to drink enough water.
+I’m going to drink water more often.
+I’m going to drink more water for my skin.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+
+
+
+🟡 User: I’ve had skin trouble since the weather suddenly turned cold.
+(날씨가 갑자기 추워진 후로 피부에 문제가 생김) 유사 답변
+
+Since the weather suddenly turned cold, I’ve had skin trouble.
+I’ve had skin trouble since the weather got cold suddenly.
+I’ve had skin trouble since the weather suddenly got cold.
+I’ve had skin trouble since the weather turned cold suddenly.
+I’ve had skin trouble since it suddenly turned cold.
+I’ve had skin trouble since it got cold suddenly.
+I’ve had skin trouble since it suddenly got cold.
+I’ve had skin trouble since it turned cold suddenly.
+I’ve had skin trouble since the cold weather started suddenly.
+I’ve had skin trouble since the cold weather suddenly started.
+
+
+
+
+
+
+
+🟡 User: I’ve been careless since I got busy with work.
+(일이 바빠진 이후로 소홀했음) 유사 답변
+
+Since I got busy with work, I’ve been careless.
+I’ve been careless since I became busy with work.
+I’ve been careless since I got a lot of work.
+I’ve been careless since I had a lot of work.
+I’ve been careless since I got busy.

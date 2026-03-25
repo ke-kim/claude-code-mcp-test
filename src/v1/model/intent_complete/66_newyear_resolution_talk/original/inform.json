@@ -1,0 +1,335 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "새해 결심을 실천하고 목표를 달성하려면 인내와 끈기가 필요해요. 새해 결심으로 어떤 계획을 세우고 어떻게 실천할지 대화해 보세요.",
+            "title": "안 웃으려고 노력 중이야."
+        },
+        "0": {
+            "is_mission": true,
+            "question": "Do you have any New Year's goals?",
+            "mission": "미션 1\n새해 결심을 말해 보세요.\n• 필수 사용 문법\n  - want + to 동사",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 네, 운동을 더 하고 싶어요.\n키워드: exercise / more\n\n2. 네, 돈을 저축하고 싶어요.\n키워드: save / money\n\n3. 네, 책을 더 읽고 싶어요.\n키워드: read / more books"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "That's good. How often?",
+            "mission": "미션 2\n새해 결심을 달성하기 위해 어떤 결심을 했는지 말해 보세요.\n• 필수 사용 문법\n  - decide + to 동사",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 일주일에 세 번 운동하기로 결심했어요.\n키워드: work out / three times"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "That's smart. What for?",
+            "mission": "미션 2\n새해 결심을 달성하기 위해 어떤 결심을 했는지 말해 보세요.\n• 필수 사용 문법\n  - decide + to 동사",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 새 휴대폰을 사기로 결심했어요.\n키워드: buy / cell phone"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "Sounds good. What kind of books?",
+            "mission": "미션 2\n새해 결심을 달성하기 위해 어떤 결심을 했는지 말해 보세요.\n• 필수 사용 문법\n  - decide + to 동사",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 과학책을 읽기로 결심했어요.\n키워드: read / science books"
+        },
+        "4": {
+            "is_mission": true,
+            "question": "Sounds healthy!",
+            "mission": "미션 3\n새해 결심을 달성하기 위해 무엇을 해야 하는지 말해 보세요.\n• 필수 사용 문법\n  - need + to 동사",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 패스트푸드와 커피를 덜 먹을 필요도 있어요.\n키워드: also / eat less / drink less"
+        },
+        "5": {
+            "is_mission": true,
+            "question": "Cool goal!",
+            "mission": "미션 3\n새해 결심을 달성하기 위해 무엇을 해야 하는지 말해 보세요.\n• 필수 사용 문법\n  - need + to 동사",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 디저트에 돈을 덜 쓸 필요도 있어요.\n키워드: also / spend / less on"
+        },
+        "6": {
+            "is_mission": true,
+            "question": "Why science books?",
+            "mission": "미션 3\n새해 결심을 달성하기 위해 무엇을 해야 하는지 말해 보세요.\n• 필수 사용 문법\n  - need + to 동사",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. It’s because 새롭고 유용한 걸 배울 필요가 있어요.\n키워드: learn / something / new / useful"
+        },
+        "7": {
+            "is_mission": true,
+            "question": "Nice plan!",
+            "mission": "미션 4\n새해 결심을 달성하기 위해 어떤 노력을 할지 말해 보세요.\n• 필수 사용 문법\n  - try + to 동사",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Right, 포기하지 않으려고 노력할 거예요 after just a few days.\n키워드: will / not to give up"
+        },
+        "8": {
+            "is_mission": true,
+            "question": "That will help.",
+            "mission": "미션 4\n새해 결심을 달성하기 위해 어떤 노력을 할지 말해 보세요.\n• 필수 사용 문법\n  - try + to 동사",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Thanks, 계속 노력해 볼 거예요.\n키워드: will / keep it up"
+        },
+        "9": {
+            "is_mission": true,
+            "question": "That's great!",
+            "mission": "미션 4\n새해 결심을 달성하기 위해 어떤 노력을 할지 말해 보세요.\n• 필수 사용 문법\n  - try + to 동사",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. Thanks, 매일 조금씩 읽으려고 노력할 거예요.\n키워드: will / read / a little"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Do you have any New Year's goals?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Do you have any New Year's goals?",
+            "question_index": "0",
+            "next_question": {
+                "1": "That's good. How often?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, I want to exercise more.",
+                "I want to exercise more.",
+                "Yes, I hope to exercise more.",
+                "Yes, I plan to exercise more.",
+                "Yes, I’d like to exercise more.",
+                "Yes, I want  to work out more.",
+                "Yes, I hope to work out more.",
+                "Yes, I plan to work out more.",
+                "Yes, I’d like to work out more."
+            ]
+        },
+        "1": {
+            "question": "Do you have any New Year's goals?",
+            "question_index": "0",
+            "next_question": {
+                "2": "That's smart. What for?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, I want to save money.",
+                "I want to save money.",
+                "Yes, I hope to save money.",
+                "Yes, I plan to save money",
+                "Yes, I’d like to save money.",
+                "Yes, I want to spend less.",
+                "Yes, I hope to spend less.",
+                "Yes, I plan to spend less.",
+                "Yes, I’d like to spend less."
+            ]
+        },
+        "2": {
+            "question": "Do you have any New Year's goals?",
+            "question_index": "0",
+            "next_question": {
+                "3": "Sounds good. What kind of books?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Yes, I want to read more books.",
+                "I want to read more books.",
+                "Yes, I hope to read more books.",
+                "Yes, I plan to read more books.",
+                "Yes, I’d like to read more books.",
+                "Yes, I want to read many books.",
+                "Yes, I hope to read many books.",
+                "Yes, I plan to read many books.",
+                "Yes, I’d like to read many books."
+            ]
+        },
+        "3": {
+            "question": "That's good. How often?",
+            "question_index": "1",
+            "next_question": {
+                "4": "Sounds healthy!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I decided to work out three times a week.",
+                "I planned to work out three times a week.",
+                "I decided to exercise three times a week.",
+                "I planned to exercise three times a week."
+            ]
+        },
+        "4": {
+            "question": "That's smart. What for?",
+            "question_index": "2",
+            "next_question": {
+                "5": "Cool goal!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I decided to buy a new cell phone.",
+                "I planned to buy a new cell phone.",
+                "I decided to buy a new phone.",
+                "I planned to buy a new phone.",
+                "I decided to buy a new smartphone.",
+                "I planned to buy a new smartphone.",
+                "I decided to buy a new iPhone.",
+                "I planned to buy a new iPhone."
+            ]
+        },
+        "5": {
+            "question": "Sounds good. What kind of books?",
+            "question_index": "3",
+            "next_question": {
+                "6": "Why science books?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I decided to read science books.",
+                "I planned to read science books.",
+                "I decided to read books about science.",
+                "I planned to read books about science.",
+                "I decided to read more science books.",
+                "I planned to read more science books."
+            ]
+        },
+        "6": {
+            "question": "Sounds healthy!",
+            "question_index": "4",
+            "next_question": {
+                "7": "Nice plan!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I also need to eat less fast food and drink less coffee.",
+                "I also need to eat less fast food.",
+                "I need to eat less fast food.",
+                "I need to eat less fast food and drink less coffee.",
+                "I also have to eat less fast food and drink less coffee.",
+                "I also need to eat less fast food and coffee.",
+                "I also have to eat less fast food and coffee."
+            ]
+        },
+        "7": {
+            "question": "Cool goal!",
+            "question_index": "5",
+            "next_question": {
+                "8": "That will help."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I also need to spend less on dessert.",
+                "I need to spend less on dessert.",
+                "I also have to spend less on dessert.",
+                "I also need to spend less money on dessert.",
+                "I also have to spend less money on dessert.",
+                "I also need to spend less on sweets.",
+                "I also have to spend less on sweets.",
+                "I also need to spend less money on sweets.",
+                "I also have to spend less money on sweets.",
+                "I also need to spend less on snacks.",
+                "I also have to spend less on snacks.",
+                "I also need to spend less money on snacks.",
+                "I also have to spend less money on snacks."
+            ]
+        },
+        "8": {
+            "question": "Why science books?",
+            "question_index": "6",
+            "next_question": {
+                "9": "That's great!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It’s because I need to learn something new and useful.",
+                "It’s because I have to learn something new and useful.",
+                "It’s because I need to learn something new.",
+                "It’s because I have to learn something new.",
+                "It’s because I need to learn something useful.",
+                "It’s because I have to learn something useful.",
+                "It’s because I need to know something new and useful.",
+                "It’s because I have to know something new and useful."
+            ]
+        },
+        "9": {
+            "question": "Nice plan!",
+            "question_index": "7",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Right, I’ll try not to give up after just a few days.)",
+                "I’ll try not to give up after just a few days.",
+                "Right, I’ll try not to give up after a few days.",
+                "Right, I’ll try not to stop after just a few days.",
+                "Right, I’ll try not to quit after just a few days.",
+                "Right, I’ll try to continue for many days.",
+                "Right, I’ll try not to give up easily."
+            ]
+        },
+        "10": {
+            "question": "That will help.",
+            "question_index": "8",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Thanks, I’ll try to keep it up.",
+                "I’ll try to keep it up.",
+                "Thanks, I’ll try to do my best.",
+                "Thanks, I’ll try to keep saving."
+            ]
+        },
+        "11": {
+            "question": "That's great!",
+            "question_index": "9",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Thanks, I’ll try to read a little every day.",
+                "I’ll try to read a little every day.",
+                "Thanks, I’ll try to read a little of a book every day.",
+                "Thanks, I’ll try to read a bit every day.",
+                "Thanks, I’ll try to read a little bit each day.",
+                "Thanks, I’ll try to read a few pages every day."
+            ]
+        }
+    }
+}

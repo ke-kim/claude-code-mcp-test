@@ -1,0 +1,238 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "사소한 것들이 쉽게 기억나지 않는 요즘이에요. 예전에 만났던 추억을 떠올리며, 요즘 안 좋아진 기억력에 관한 대화를 나눠보세요.",
+            "title": "그게 언제였는지 기억나?"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "It was so fun when we went to Itaewon together, right?",
+            "mission": "미션 1\n때와 장소 등 잘 기억나지 않는다고 말해 보세요.\n• 필수 사용 문법\n  - 명사 덩어리 (의문사 + 주어 + 동사)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 그게 언제였는지 기억나?\n키워드: remember / it\n\n2. 이태원에서 우리가 어디를 갔는지 기억이 잘 안 나.\n키워드: don’t remember / went / in Itaewon"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Actually, my memory got bad too. I only remember how I felt then.",
+            "mission": "미션 2\n심지어 어떤 것까지 기억 못 하는지 말해 보세요.\n• 필수 사용 문법\n  - 명사 덩어리 (의문사 + 주어 + 동사)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 내가 어제 뭘 먹었는지 기억조차 안 나.\n키워드: even remember / ate / yesterday\n\n2. 우리가 언제 마지막으로 만났는지 기억조차 안 나.\n키워드: even remember / last met"
+        },
+        "2": {
+            "is_mission": false,
+            "question": "I forg  et those small things too.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Let’s try to write a diary every day.\n매일 일기를 쓰려고 해보자."
+        },
+        "3": {
+            "is_mission": false,
+            "question": "Oh, I remember this. We met three months ago.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Oh, right! Let’s try to write a diary every day.\n오 맞다! 매일 일기를 쓰려고 해보자."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Great idea! Let's do that."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "It was so fun when we went to Itaewon together, right?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "It was so fun when we went to Itaewon together, right?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Actually, my memory got bad too. I only remember how I felt then."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Do you remember when it was?",
+                "Do you know when it was?",
+                "Can you tell me when it was?",
+                "Are you sure when it was?",
+                "Can you remember when it was?",
+                "Do you still remember when it was?",
+                "Do you remember when the hangout was?",
+                "Do you know when the hangout was?",
+                "Can you tell me when the hangout was?",
+                "Are you sure when the hangout was?",
+                "Can you remember when the hangout was?",
+                "Do you still remember when the hangout was?"
+            ]
+        },
+        "1": {
+            "question": "It was so fun when we went to Itaewon together, right?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Actually, my memory got bad too. I only remember how I felt then."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I don’t remember where we went in Itaewon.",
+                "I can’t remember where we went in Itaewon.",
+                "I can’t remember where we went.",
+                "I don’t remember where we went.",
+                "I can’t even remember where we went.",
+                "I’m not sure where we went.",
+                "I have no idea where we went.",
+                "I forget where we went.",
+                "I don’t know where we went.",
+                "I don’t remember exactly where we went.",
+                "I still can’t remember where we went.",
+                "I don’t remember where we went in Itaewon.",
+                "I can’t even remember where we went in Itaewon.",
+                "I’m not sure where we went in Itaewon.",
+                "I have no idea where we went in Itaewon.",
+                "I forget where we went in Itaewon.",
+                "I don’t know where we went in Itaewon.",
+                "I don’t remember exactly where we went in Itaewon.",
+                "I still can’t remember where we went in Itaewon.",
+                "I can’t remember where we visited in Itaewon.",
+                "I don’t remember where we visited in Itaewon.",
+                "I can’t even remember where we visited in Itaewon.",
+                "I’m not sure where we visited in Itaewon.",
+                "I have no idea where we visited in Itaewon.",
+                "I forget where we visited in Itaewon.",
+                "I don’t know where we visited in Itaewon.",
+                "I don’t remember exactly where we visited in Itaewon.",
+                "I still can’t remember where we visited in Itaewon."
+            ]
+        },
+        "2": {
+            "question": "Actually, my memory got bad too. I only remember how I felt then.",
+            "question_index": "1",
+            "next_question": {
+                "2": "I forget those small things too."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I don’t even remember what I ate yesterday.",
+                "I can’t even remember what I ate yesterday.",
+                "I’m not even sure what I ate yesterday.",
+                "I don’t even have any idea what I ate yesterday.",
+                "I even forgot what I ate yesterday.",
+                "I don’t even know what I ate yesterday.",
+                "I don’t even remember what I had yesterday.",
+                "I can’t even remember what I had yesterday.",
+                "I’m not even sure what I had yesterday.",
+                "I don’t even have any idea what I had yesterday.",
+                "I even forgot what I had yesterday.",
+                "I don’t even know what I had yesterday."
+            ]
+        },
+        "3": {
+            "question": "Actually, my memory got bad too. I only remember how I felt then.",
+            "question_index": "1",
+            "next_question": {
+                "3": "Oh, I remember this. We met three months ago."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I don’t even remember when we last met.",
+                "I can’t even remember when we last met.",
+                "I’m not even sure when we last met.",
+                "I don’t even have any idea when we last met.",
+                "I even forgot when we last met.",
+                "I don’t even know when we last met.",
+                "I don’t even remember when I last saw you.",
+                "I can’t even remember when I last saw you.",
+                "I’m not even sure when I last saw you.",
+                "I don’t even have any idea when I last saw you.",
+                "I even forgot when I last saw you.",
+                "I don’t even know when I last saw you."
+            ]
+        },
+        "4": {
+            "question": "I forget those small things too.",
+            "question_index": "2",
+            "next_question": {
+                "4": "Great idea! Let's do that."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Let’s try to write a diary every day.",
+                "Let’s try to write a diary.",
+                "Let’s write a diary every day.",
+                "Let’s start writing a diary every day.",
+                "Let’s try writing a diary every day.",
+                "Let’s write what we did every day.",
+                "Let’s make time to write a diary every day.",
+                "Let’s write a short diary every day."
+            ]
+        },
+        "5": {
+            "question": "Oh, I remember this. We met three months ago.",
+            "question_index": "3",
+            "next_question": {
+                "4": "Great idea! Let's do that."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh, right! Let’s try to write a diary every day.",
+                "Oh, right! Let’s try to write a diary.",
+                "Oh, right! Let’s write a diary every day.",
+                "Oh, right! Let’s start writing a diary every day.",
+                "Oh, right! Let’s try writing a diary every day.",
+                "Oh, right! Let’s write what we did every day.",
+                "Oh, right! Let’s make time to write a diary every day.",
+                "Oh, right! Let’s write a short diary every day.",
+                "Let’s try to write a diary every day.",
+                "Let’s try to write a diary.",
+                "Let’s write a diary every day.",
+                "Let’s start writing a diary every day.",
+                "Let’s try writing a diary every day.",
+                "Let’s write what we did every day.",
+                "Let’s make time to write a diary every day.",
+                "Let’s write a short diary every day.",
+                "Right! Let’s try to write a diary every day.",
+                "Right! Let’s try to write a diary.",
+                "Right! Let’s write a diary every day.",
+                "Right! Let’s start writing a diary every day.",
+                "Right! Let’s try writing a diary every day.",
+                "Right! Let’s write what we did every day.",
+                "Right! Let’s make time to write a diary every day.",
+                "Right! Let’s write a short diary every day."
+            ]
+        },
+        "6": {
+            "question": "Great idea! Let's do that.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": []
+        }
+    }
+}

@@ -1,0 +1,242 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "주말을 포함하여 긴 휴가를 보내고 오는 게 가능할 때가 있어요. 휴가를 즐기고 출근한 상황에서 긴 휴가를 다녀올 수 있었던 이유에 대해 말해 보세요.",
+            "title": "to부정사 & 동명사 짬뽕 파티 (1)"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "How could you take such a long vacation?",
+            "mission": "미션 1\n긴 휴가를 다녀올 수 있었던 이유에 대해 말해 보세요.\n• 필수 사용 문법\n  - try + (not) to 동사",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 휴가 일수를 낭비하지 않으려고 노력했어요.\n키워드: not to waste / vacation days\n\n2. 마감 기한보다 일찍 일을 끝내려고 노력했어요.\n키워드: finish / before the deadline\n\n3. 업무 일정을 조정하려고 노력했어요.\n키워드: adjust / work schedule"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Oh, is that possible?",
+            "mission": "미션 2\n긴 휴가를 쓰기 위해 주말 근무나 야근 등 (무엇)을 하는 것을 개의치 않는다고 말해 보세요.\n• 필수 사용 문법\n  - mind + 동사ing",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 저는 한 달 내내 일하는 걸 꺼리지 않아요.\n키워드: working / all month"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Oh, is that possible?",
+            "mission": "미션 2\n긴 휴가를 쓰기 위해 주말 근무나 야근 등 (무엇)을 하는 것을 개의치 않는다고 말해 보세요.\n• 필수 사용 문법\n  - mind + 동사ing",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 저는 주말에 일하는 걸 꺼리지 않아요.\n키워드: working / on weekends\n\n2. 저는 밤새우는 걸 꺼리지 않아요.\n키워드: staying up / all night"
+        },
+        "3": {
+            "is_mission": true,
+            "question": "Oh, is that possible?",
+            "mission": "미션 2\n긴 휴가를 쓰기 위해 주말 근무나 야근 등 (무엇)을 하는 것을 개의치 않는다고 말해 보세요.\n• 필수 사용 문법\n  - mind + 동사ing",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 제 동료들은 일정을 바꾸는 걸 꺼리지 않아요.\n키워드: changing / schedule"
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Oh, I see. That's amazing!",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. I can go on a trip during a long vacation.\n긴 휴가 동안 여행을 다녀올 수 있어요.\n\n2. I can get energy back during a long vacation.\n긴 휴가 동안 에너지를 회복할 수 있어요."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "How could you take such a long vacation?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "How could you take such a long vacation?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Oh, is that possible?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I tried not to waste my vacation days.",
+                "I tried not to waste vacation days.",
+                "I tried to save my vacation days.",
+                "I tried not to take my vacation days too often.",
+                "I tried to keep my vacation days.",
+                "I tried not to take my vacation days for small reasons.",
+                "I tried to use my vacation days carefully.",
+                "I tried not to take my vacation days without a good reason."
+            ]
+        },
+        "1": {
+            "question": "How could you take such a long vacation?",
+            "question_index": "0",
+            "next_question": {
+                "2": "Oh, is that possible?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I tried to finish the work before the deadline.",
+                "I tried to complete the work before the deadline.",
+                "I tried to complete everything before the deadline.",
+                "I tried to finish everything before the deadline.",
+                "I tried to finish the task before the deadline.",
+                "I tried to complete the task before the deadline.",
+                "I tried to finish my work before the deadline.",
+                "I tried to complete my work before the deadline.",
+                "I tried to finish my task before the deadline.",
+                "I tried to complete my task before the deadline.",
+                "I tried to finish the work early."
+            ]
+        },
+        "2": {
+            "question": "How could you take such a long vacation?",
+            "question_index": "0",
+            "next_question": {
+                "3": "Oh, is that possible?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I tried to adjust the work schedule.",
+                "I tried to change the work schedule.",
+                "I tried to change the schedule.",
+                "I tried to adjust the schedule.",
+                "I tried to change the team schedule.",
+                "I tried to adjust the team schedule."
+            ]
+        },
+        "3": {
+            "question": "Oh, is that possible?",
+            "question_index": "1",
+            "next_question": {
+                "4": "Oh, I see. That's amazing!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I don’t mind working all month.",
+                "I don’t mind working for the whole month.",
+                "I don’t mind working all month long.",
+                "I don’t mind working the entire month.",
+                "I don’t mind working the full month."
+            ]
+        },
+        "4": {
+            "question": "Oh, is that possible?",
+            "question_index": "2",
+            "next_question": {
+                "4": "Oh, I see. That's amazing!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I don’t mind working on weekends.",
+                "I don’t mind working on Saturday and Sunday.",
+                "I don’t mind working on both Saturday and Sunday.",
+                "I don’t mind going to the office on weekends.",
+                "I don’t mind staying at work on weekends.",
+                "I don’t mind working through the weekend."
+            ]
+        },
+        "5": {
+            "question": "Oh, is that possible?",
+            "question_index": "2",
+            "next_question": {
+                "4": "Oh, I see. That's amazing!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I don’t mind staying up all night.",
+                "I don’t mind staying awake all night.",
+                "I don’t mind working all night.",
+                "I don’t mind staying up late at night.",
+                "I don’t mind staying up very late.",
+                "I don’t mind doing my work all night.",
+                "I don’t mind working through the night.",
+                "I don’t mind staying awake for work."
+            ]
+        },
+        "6": {
+            "question": "Oh, is that possible?",
+            "question_index": "3",
+            "next_question": {
+                "4": "Oh, I see. That's amazing!"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "My coworkers don’t mind changing the schedule.",
+                "My coworkers don’t mind adjusting the schedule.",
+                "My coworkers don’t mind changing the work schedule.",
+                "My coworkers don’t mind adjusting the work schedule.",
+                "My coworkers don’t mind changing the plan.",
+                "My coworkers don’t mind adjusting the plan.",
+                "My teammates don’t mind changing the schedule.",
+                "My teammates don’t mind adjusting the schedule.",
+                "My teammates don’t mind changing the work schedule.",
+                "My teammates don’t mind adjusting the work schedule.",
+                "My teammates don’t mind changing the plan.",
+                "My teammates don’t mind adjusting the plan."
+            ]
+        },
+        "7": {
+            "question": "Oh, I see. That's amazing!",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I can go on a trip during a long vacation.",
+                "During a long vacation, I can go on a trip.",
+                "I can go on a trip during a vacation.",
+                "I can travel during a long vacation.",
+                "I can take a trip during a long vacation.",
+                "I can enjoy a trip during a long vacation."
+            ]
+        },
+        "8": {
+            "question": "Oh, I see. That's amazing!",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I can get energy back during a long vacation.",
+                "During a long vacation, I can get energy back.",
+                "I can get energy back during a vacation.",
+                "I can rest during a long vacation.",
+                "I can relax during a long vacation.",
+                "I can feel better during a long vacation.",
+                "I can recharge during a long vacation."
+            ]
+        }
+    }
+}

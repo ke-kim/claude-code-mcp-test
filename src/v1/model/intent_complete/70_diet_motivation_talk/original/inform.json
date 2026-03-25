@@ -1,0 +1,293 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "다이어트하는 방법은 여러 가지가 있지요. 어떤 방법으로 다이어트하는지, 그리고 여러 유혹을 어떻게 극복하고 있는지 대화를 나눠 보세요.",
+            "title": "to부정사 & 동명사 짬뽕 파티 (2)"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "You look different. What's happening to you?",
+            "mission": "미션 1\n다이어트 하기로 결심했다고 말해 보세요.\n• 필수 사용 문법\n  - decide + to 동사",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 나 다이어트 하기로 결심했어.\n 키워드: go on a diet"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Interesting. What changes are you trying?",
+            "mission": "미션 2\n다이어트를 위해 어떤 노력을 하고 있는지 말해 보세요.\n• 필수 사용 문법\n  - try + to 동사",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 탄수화물을 줄이려고 노력 중이야.\n키워드: trying / avoid eating / carbs\n\n2. 채소를 더 많이 먹으려고 노력 중이야.\n키워드: trying / more vegetables\n\n3. 매일 운동하려고 노력 중이야.\n키워드: trying / exercise"
+        },
+        "2": {
+            "is_mission": false,
+            "question": "That must be tough. When is it the hardest?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. It’s hard when I see ramen on TV at night.\n밤에 TV로 라면을 볼 때가 힘들어."
+        },
+        "3": {
+            "is_mission": false,
+            "question": "That must be tough. When is it the hardest?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. It’s hard when I see my friends eating fried chicken.\n친구들이 치킨 먹는 거 볼 때가 힘들어."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "That must be tough. When is it the hardest?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. It’s hard when someone offers me chocolate or cake.\n누가 초콜릿이나 케이크를 주면 힘들어."
+        },
+        "5": {
+            "is_mission": true,
+            "question": "Yeah, it's really hard not to eat ramen at night.",
+            "mission": "미션 3\n이번엔 다이어트를 본격적으로 시작했다고 말해 보세요.\n• 필수 사용 문법\n  - start + to 동사/동사ing",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. True, but I’ve been doing well so far. 나 이번엔 진짜로 다이어트 시작했거든.\n키워드: dieting / for real"
+        },
+        "6": {
+            "is_mission": true,
+            "question": "Yeah, avoiding fried chicken is really hard.",
+            "mission": "미션 3\n이번엔 다이어트를 본격적으로 시작했다고 말해 보세요.\n• 필수 사용 문법\n  - start + to 동사/동사ing",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. True, but I’ve been doing well so far. 나 이번엔 진짜로 다이어트 시작했거든.\n키워드: dieting / for real"
+        },
+        "7": {
+            "is_mission": true,
+            "question": "Yeah, I also find it hard to stop eating sweets.",
+            "mission": "미션 3\n이번엔 다이어트를 본격적으로 시작했다고 말해 보세요.\n• 필수 사용 문법\n  - start + to 동사/동사ing",
+            "guide": "아래 문장을 말해 보세요. 한글 부분은 영어로 바꿔 말해 보세요.\n\n1. True, but I’ve been doing well so far. 나 이번엔 진짜로 다이어트 시작했거든.\n키워드: dieting / for real"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "You look different. What's happening to you?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "You look different. What's happening to you?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Interesting. What changes are you trying?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I decided to go on a diet.",
+                "I decided to start a diet.",
+                "I decided to begin a diet.",
+                "I decided to lose weight."
+            ]
+        },
+        "1": {
+            "question": "Interesting. What changes are you trying?",
+            "question_index": "1",
+            "next_question": {
+                "2": "That must be tough. When is it the hardest?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I'm trying to avoid eating carbs.",
+                "I'm trying to eat fewer carbs.",
+                "I'm trying to eat less carbs.",
+                "I’m trying to limit my carbs.",
+                "I’m trying to avoid too many carbs."
+            ]
+        },
+        "2": {
+            "question": "Interesting. What changes are you trying?",
+            "question_index": "1",
+            "next_question": {
+                "3": "That must be tough. When is it the hardest?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I'm trying to eat more vegetables.:",
+                "I'm trying to eat more vegetables than before.",
+                "I'm trying to have more vegetables.",
+                "I'm trying to eat lots of vegetables.",
+                "I'm trying to have lots of vegetables.",
+                "I'm trying to eat a lot of vegetables.",
+                "I'm trying to have a lot of vegetables."
+            ]
+        },
+        "3": {
+            "question": "Interesting. What changes are you trying?",
+            "question_index": "1",
+            "next_question": {
+                "4": "That must be tough. When is it the hardest?"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I'm trying to exercise every day.",
+                "I'm trying to work out every day.",
+                "I’m trying to stay active every day.",
+                "I’m trying to go to the gym every day.",
+                "I'm trying to exercise regularly.",
+                "I'm trying to exercise often."
+            ]
+        },
+        "4": {
+            "question": "That must be tough. When is it the hardest?",
+            "question_index": "2",
+            "next_question": {
+                "5": "Yeah, it's really hard not to eat ramen at night."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It’s hard when I see ramen on TV at night.",
+                "It’s hard when I watch ramen on TV at night.",
+                "It’s hard when I see ramen on TV late at night.",
+                "It’s hard when I see ramen on TV.",
+                "It’s hard when I watch ramen ads late at night.",
+                "It’s hard when I watch ramen commercials late at night.",
+                "It’s hard when I watch ramen ads at night.",
+                "It’s hard when I watch ramen commercials at night.",
+                "It’s hard when I see ramen ads at night.",
+                "It’s hard when I see ramen commercials at night.",
+                "It’s hard when I see ramen ads late at night.",
+                "It’s hard when I see ramen commercials late at night."
+            ]
+        },
+        "5": {
+            "question": "That must be tough. When is it the hardest?",
+            "question_index": "3",
+            "next_question": {
+                "6": "Yeah, avoiding fried chicken is really hard."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It’s hard when I see my friends eating fried chicken.",
+                "It's hard when I see my friends having fried chicken.",
+                "It's hard when I watch my friends eating fried chicken.",
+                "It's hard when I watch my friends having fried chicken.",
+                "It's hard when my friends are eating fried chicken.",
+                "It's hard when my friends are having fried chicken."
+            ]
+        },
+        "6": {
+            "question": "That must be tough. When is it the hardest?",
+            "question_index": "4",
+            "next_question": {
+                "7": "Yeah, I also find it hard to stop eating sweets."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "It’s hard when someone offers me chocolate or cake.",
+                "It's hard when my friend offers me chocolate or cake.",
+                "It's hard when people offer me chocolate or cake.",
+                "It’s hard when someone gives me chocolate or cake.",
+                "It’s hard when people give me chocolate or cake.",
+                "It’s hard when my friend gives me chocolate or cake.",
+                "It’s hard when I get chocolate or cake from someone."
+            ]
+        },
+        "7": {
+            "question": "Yeah, it's really hard not to eat ramen at night.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "True, but I've been doing well so far. I started dieting for real this time.:",
+                "I've been doing well so far. I started dieting for real this time.",
+                "I started dieting for real this time.",
+                "I started dieting for real.",
+                "True, but I've been doing well so far. I started to diet for real this time.",
+                "True, but I've been doing well so far. I started dieting for real.",
+                "True, but I've been doing well so far. I started to diet for real.",
+                "True, but I've been doing well so far. I really started dieting this time.",
+                "True, but I've been doing well so far. I really started dieting.",
+                "True, but I've been doing well so far. I finally started dieting this time.",
+                "True, but I've been doing well so far. I finally started dieting.",
+                "True, but I've been doing well so far. I really started to diet this time.",
+                "True, but I've been doing well so far. I really started to diet.",
+                "True, but I've been doing well so far. I finally started to diet this time.",
+                "True, but I've been doing well so far. I finally started to diet."
+            ]
+        },
+        "8": {
+            "question": "Yeah, avoiding fried chicken is really hard.",
+            "question_index": "6",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "True, but I've been doing well so far. I started dieting for real this time.:",
+                "I've been doing well so far. I started dieting for real this time.",
+                "I started dieting for real this time.",
+                "I started dieting for real.",
+                "True, but I've been doing well so far. I started to diet for real this time.",
+                "True, but I've been doing well so far. I started dieting for real.",
+                "True, but I've been doing well so far. I started to diet for real.",
+                "True, but I've been doing well so far. I really started dieting this time.",
+                "True, but I've been doing well so far. I really started dieting.",
+                "True, but I've been doing well so far. I finally started dieting this time.",
+                "True, but I've been doing well so far. I finally started dieting.",
+                "True, but I've been doing well so far. I really started to diet this time.",
+                "True, but I've been doing well so far. I really started to diet.",
+                "True, but I've been doing well so far. I finally started to diet this time.",
+                "True, but I've been doing well so far. I finally started to diet."
+            ]
+        },
+        "9": {
+            "question": "Yeah, I also find it hard to stop eating sweets.",
+            "question_index": "7",
+            "next_question": {
+                "-2": "END"
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "True, but I've been doing well so far. I started dieting for real this time.:",
+                "I've been doing well so far. I started dieting for real this time.",
+                "I started dieting for real this time.",
+                "I started dieting for real.",
+                "True, but I've been doing well so far. I started to diet for real this time.",
+                "True, but I've been doing well so far. I started dieting for real.",
+                "True, but I've been doing well so far. I started to diet for real.",
+                "True, but I've been doing well so far. I really started dieting this time.",
+                "True, but I've been doing well so far. I really started dieting.",
+                "True, but I've been doing well so far. I finally started dieting this time.",
+                "True, but I've been doing well so far. I finally started dieting.",
+                "True, but I've been doing well so far. I really started to diet this time.",
+                "True, but I've been doing well so far. I really started to diet.",
+                "True, but I've been doing well so far. I finally started to diet this time.",
+                "True, but I've been doing well so far. I finally started to diet."
+            ]
+        }
+    }
+}

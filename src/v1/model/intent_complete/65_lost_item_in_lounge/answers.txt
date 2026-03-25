@@ -1,0 +1,76 @@
+첫 번째 턴 유사 답변
+ans1-1
+
+
+
+
+
+
+
+🟡 User: Tell me more about what you lost.
+(너가 잃어버린 것에 대해 좀 더 말해봐.) 유사 답변
+
+Tell me more about the thing that you lost.
+Tell me more about the thing which you lost.
+Please tell me more about what you lost.
+Please explain more about what you lost.
+Explain more about what you lost.
+Can you tell me more about what you lost?
+I want to know more about what you lost.
+두 번째 턴 유사 답변
+ans2-1
+
+
+
+
+
+
+
+🟡 User: Oh, you mean the dark orange one.
+(아, 그 진한 주황색 말하는 거구나.) 유사 답변
+
+You mean the dark orange one.
+Oh, you mean the dark orange pen.
+You mean the dark orange pen.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+
+
+
+🟡 User: Is this what you were looking for?
+(이게 너가 찾고 있었던 거야?) 유사 답변
+
+Is this the thing that you were looking for?
+Is this the thing which you were looking for?
+Is this what you were trying to find?
+Is this what you wanted to find?
+Is this what you are trying to find?
+Is this pen what you were looking for?
+Is this pen what you were trying to find?
+Is this pen what you wanted to find?
+Is this pen what you are trying to find?
+Is it what you were looking for?
+Is it what you were trying to find?
+Is it what you wanted to find?
+Is it what you are trying to find?
+Is this what we were looking for?
+Is this pen what we were looking for?
+Is it what we were looking for?
+
+
+
+
+
+
+
+🟡 User: I can’t find what you lost.
+(너가 잃어버린 거 못 찾겠어.) 유사 답변
+
+I can’t find the thing that you lost.
+I can’t find the thing which you lost.
+I can’t see what you lost.

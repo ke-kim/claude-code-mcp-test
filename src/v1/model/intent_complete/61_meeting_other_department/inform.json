@@ -1,0 +1,217 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "타 부서 직원과 지나가다 회의실에 있는 사람들을 보았습니다. 왼쪽에 서 있는 여자도 보이고, 화면을 가리키는 남자도 보이며, 남자 앞에 한 여자가 앉아 있습니다. 이 낯선 직원들에 대해 대화해 보세요.",
+            "title": "저기 앉아 있는 저 잘생긴 사람 누구야?"
+        },
+        "0": {
+            "is_mission": true,
+            "question": "They are in the same team as me.",
+            "mission": "미션 1\n특정 직원을 가리키며 누구인지 물어보세요.\n• 필수 사용 문법\n  - 명사 + 현재분사(ing)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 왼쪽에 서 있는 저 여자분은 누구예요?\n키워드: standing / on the left\n\n2. 화면을 가리키고 있는 저 남자분은 누구예요?\n키워드: pointing at / screen"
+        },
+        "1": {
+            "is_mission": true,
+            "question": "She is Jennifer who I mentioned before.",
+            "mission": "미션 2\n특정 직원을 가리키며 팀장인지 물어보세요.\n• 필수 사용 문법\n  - 명사 + 현재분사(ing)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 화면을 가리키고 있는 저 남자분이 팀장님인가요?\n키워드: pointing at / screen / team leader\n\n2. 앞에 앉아 있는 저 여자분이 팀장님인가요?\n키워드: sitting in front / team leader"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "He is Daniel who I mentioned before.",
+            "mission": "미션 2\n특정 직원을 가리키며 팀장인지 물어보세요.\n• 필수 사용 문법\n  - 명사 + 현재분사(ing)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 앞에 서 있는 저 여자분이 팀장님인가요?\n키워드: standing in front / team leader\n\n2. 그의 옆에 앉아 있는 저 여자분이 팀장님인가요?\n키워드: sitting next to / team leader"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "No. Jennifer is the team leader.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Oh, it looks like they have good teamwork.\n그렇군요. 팀워크가 좋아 보여요."
+        },
+        "4": {
+            "is_mission": false,
+            "question": "Yeah, she's Jennifer.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Oh, it looks like they have good teamwork.\n그렇군요. 팀워크가 좋아 보여요."
+        },
+        "5": {
+            "is_mission": false,
+            "question": "No. Jennifer standing in front of him is the team leader.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Oh, it looks like they have good teamwork.\n그렇군요. 팀워크가 좋아 보여요."
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "They are in the same team as me."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "They are in the same team as me.",
+            "question_index": "0",
+            "next_question": {
+                "1": "She is Jennifer who I mentioned before."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Who is the woman standing on the left?",
+                "Who is the woman standing?",
+                "Who is the lady standing?",
+                "Who is the lady standing on the left?"
+            ]
+        },
+        "1": {
+            "question": "They are in the same team as me.",
+            "question_index": "0",
+            "next_question": {
+                "2": "He is Daniel who I mentioned before."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Who is the man pointing at the screen?",
+                "Who is the man pointing at the laptop?",
+                "Who is the man pointing at the laptop screen?",
+                "Who is the man pointing at the display?",
+                "Who is the man pointing at the monitor?"
+            ]
+        },
+        "2": {
+            "question": "She is Jennifer who I mentioned before.",
+            "question_index": "1",
+            "next_question": {
+                "3": "No. Jennifer is the team leader."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Is the man pointing at the screen the team leader?",
+                "Is the man pointing at the laptop the team leader?",
+                "Is the man pointing at the laptop screen the team leader?",
+                "Is the man pointing at the display the team leader?",
+                "Is the man pointing at the monitor the team leader?"
+            ]
+        },
+        "3": {
+            "question": "She is Jennifer who I mentioned before.",
+            "question_index": "1",
+            "next_question": {
+                "3": "No. Jennifer is the team leader."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Is the woman sitting in front the team leader?",
+                "Is the lady sitting in front the team leader?",
+                "Is the woman sitting across from her the team leader?",
+                "Is the lady sitting across from her the team leader?"
+            ]
+        },
+        "4": {
+            "question": "He is Daniel who I mentioned before.",
+            "question_index": "2",
+            "next_question": {
+                "4": "Yeah, she's Jennifer."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Is the woman standing in front the team leader?",
+                "Is the lady standing in front the team leader?",
+                "Is the woman standing across from him the team leader?",
+                "Is the lady standing across from him the team leader?"
+            ]
+        },
+        "5": {
+            "question": "He is Daniel who I mentioned before.",
+            "question_index": "2",
+            "next_question": {
+                "5": "No. Jennifer standing in front of him is the team leader."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Is the woman sitting next to him the team leader?",
+                "Is the lady sitting next to him the team leader?",
+                "Is the woman sitting beside him the team leader?",
+                "Is the lady sitting beside him the team leader?"
+            ]
+        },
+        "6 ": {
+            "question": "No. Jennifer is the team leader.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh, it looks like they have good teamwork.",
+                "It looks like they have good teamwork.",
+                "They have good teamwork.",
+                "Oh, it looks like they have great teamwork.",
+                "Oh, it looks like they have nice teamwork."
+            ]
+        },
+        "7": {
+            "question": "Yeah, she's Jennifer.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh, it looks like they have good teamwork.",
+                "It looks like they have good teamwork.",
+                "They have good teamwork.",
+                "Oh, it looks like they have great teamwork.",
+                "Oh, it looks like they have nice teamwork."
+            ]
+        },
+        "8": {
+            "question": "No. Jennifer standing in front of him is the team leader.",
+            "question_index": "5",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Oh, it looks like they have good teamwork.",
+                "It looks like they have good teamwork.",
+                "They have good teamwork.",
+                "Oh, it looks like they have great teamwork.",
+                "Oh, it looks like they have nice teamwork."
+            ]
+        }
+    }
+}

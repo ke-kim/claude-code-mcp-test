@@ -1,0 +1,97 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ 
+
+
+
+
+
+
+🟡 User: It still hurts a little. I should’ve been more careful.
+(아직도 좀 아파. 더 조심 좀 할 걸 그랬어.) 유사 답변
+
+I should’ve been more careful.
+It still hurts a little. I should’ve been more careful with my hand.
+It still hurts a little. I should’ve been careful with my hand.
+It still hurts a little. I should’ve been careful.
+It still hurts a little. I should’ve used my hand more carefully.
+It still hurts a little. I should’ve used my hand carefully.
+It still hurts. I should’ve been more careful.
+It still hurts. I should’ve been more careful with my hand.
+It still hurts.I should’ve been careful with my hand.
+It still hurts.I should’ve been careful.
+It still hurts.I should’ve used my hand more carefully.
+It still hurts.I should’ve used my hand carefully.
+ 
+
+
+
+
+
+
+🟡 User: It still hurts a little. I should’ve seen a doctor earlier.
+(아직도 좀 아파. 병원 좀 일찍 갈 걸 그랬어.) 유사 답변
+
+I should’ve seen a doctor earlier.
+It still hurts a little. I should’ve gone to the doctor earlier.
+It still hurts a little. I should’ve seen a doctor sooner.
+It still hurts a little. I should’ve seen a doctor right away.
+It still hurts. I should’ve seen a doctor earlier.
+It still hurts. I should’ve gone to the doctor earlier.
+It still hurts. I should’ve seen a doctor sooner.
+It still hurts. I should’ve seen a doctor right away.
+두 번째 턴 유사 답변
+ans2-1
+
+
+
+
+
+
+
+🟡 User: Do you think so?
+(그럴 것 같아?) 유사 답변
+
+Do you really think so?
+Is it true?
+You think so?
+You really think so?
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+
+
+
+
+
+
+
+🟡 User: You should’ve taken good care of it.
+(더 잘 관리하지 그랬어. (상처/흉터를)) 유사 답변
+
+You should’ve taken better care of it.
+You should’ve taken more care of it.
+You should’ve taken care of it properly.
+You should’ve taken good care of the scar.
+You should’ve taken better care of the scar.
+You should’ve taken more care of the scar.
+You should’ve taken care of the scar properly.
+You should’ve taken good care of the wound.
+You should’ve taken better care of the wound.
+You should’ve taken more care of the wound.
+You should’ve taken care of the wound properly.
+
+
+
+
+
+
+
+🟡 User: You should’ve been careful.
+(조심 좀 하지 그랬어.(다치지 않게)) 유사 답변
+
+You should’ve been more careful.
+You should’ve watched out.
+You should’ve been more careful about it.
+You should’ve been careful not to hurt yourself.

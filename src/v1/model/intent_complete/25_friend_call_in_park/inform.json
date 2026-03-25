@@ -1,0 +1,194 @@
+{
+    "question_info": {
+        "-1": {
+            "is_mission": false,
+            "question": "start",
+            "situation": "공원 벤치에 나의 친구가 다른 누군가와 함께 앉아 있는 모습을 봤어요. 친구를 이미 지나친 상황에서 전화를 걸어 누구와, 무엇을 하고 있는지 물어 보세요.",
+            "title": "너 뭐 찾아?"
+        },
+        "0": {
+            "is_mission": false,
+            "question": "Hi, what' up?",
+            "guide": "아래 문장을 말해 보세요.\n\n1. I saw you at the park.\n나 공원에서 너 봤어."
+        },
+        "1": {
+            "is_mission": true,
+            "question": "Oh, you saw me? Yes, I'm at the park right now.",
+            "mission": "미션 1\n누구와 어울리고 있는지 또는 만나고 있는지 질문해 보세요.\n• 필수 사용 문법\n  - Who ~?\n  - 현재진행 (am/are/is + 동사ing)",
+            "guide": "아래 문장을 말해 보세요.\n\n1. 누구랑 어울리고 있어?\n키워드: hanging out with"
+        },
+        "2": {
+            "is_mission": true,
+            "question": "Haha. I'm with my boyfriend.",
+            "mission": "미션 2\n무엇을 또는 무슨 얘기를 하는지 질문해 보세요.\n• 필수 사용 문법\n  - What ~?\n  - 현재진행 (am/are/is + 동사ing)",
+            "guide": "아래 문장 중 하나를 말해 보세요.\n\n1. 거기서 뭐 하고 있어?\n키워드: doing / there\n\n2. 너희 무슨 얘기 하고 있어?\n키워드: you guys / talking about"
+        },
+        "3": {
+            "is_mission": false,
+            "question": "We're eating sandwiches together.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Okay, have fun with him!\n그래, 그와 좋은 시간 보내!"
+        },
+        "4": {
+            "is_mission": false,
+            "question": "We're talking about last weekend.",
+            "guide": "아래 문장을 말해 보세요.\n\n1. Okay, have fun with him!\n그래, 그와 좋은 시간 보내!"
+        },
+        "-2": {
+            "is_mission": false,
+            "question": "END"
+        }
+    },
+    "intent_num": {
+        "-1": {
+            "question": "start",
+            "question_index": "-1",
+            "next_question": {
+                "0": "Hi, what' up?"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "start"
+            ]
+        },
+        "0": {
+            "question": "Hi, what' up?",
+            "question_index": "0",
+            "next_question": {
+                "1": "Oh, you saw me? Yes, I'm at the park right now."
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "I saw you at the park.",
+                "I just saw you at the park.",
+                "I saw you with someone at the park.",
+                "I saw you on a bench at the park.",
+                "I saw you having fun at the park."
+            ]
+        },
+        "1": {
+            "question": "Oh, you saw me? Yes, I'm at the park right now.",
+            "question_index": "1",
+            "next_question": {
+                "2": "Haha. I'm with my boyfriend."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Who are you hanging out with?",
+                "Who are you sitting with now?",
+                "Who are you sitting next to?",
+                "Who are you sitting together with?",
+                "Who are you sharing the bench with?",
+                "Who are you sitting along with?",
+                "Who are you sitting with right now?",
+                "Who are you sitting with on the bench?",
+                "Who are you sitting next to on the bench?",
+                "Who are you sitting together with on the bench?",
+                "Who are you sitting along with on the bench?",
+                "Who are you sitting with right now on the bench?",
+                "Who are you hanging out with?",
+                "Who are you hanging out with now?",
+                "Who are you meeting with?",
+                "Who are you having fun with?",
+                "Who are you enjoying time with?",
+                "Who are you relaxing with?",
+                "Who are you spending time with?",
+                "Who are you spending the day with?",
+                "Who are you spending some time with?"
+            ]
+        },
+        "2": {
+            "question": "Haha. I'm with my boyfriend.",
+            "question_index": "2",
+            "next_question": {
+                "3": "We're eating sandwiches together."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "What are you doing there?",
+                "What are you doing right now?",
+                "What are you doing at the park?",
+                "What are you doing with him?",
+                "What are you doing together?",
+                "What are you doing over there?",
+                "What are you doing with him right now?"
+            ]
+        },
+        "3": {
+            "question": "Haha. I'm with my boyfriend.",
+            "question_index": "2",
+            "next_question": {
+                "4": "We're talking about last weekend."
+            },
+            "mission_result": "success",
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "What are you guys talking about?",
+                "What are you guys talking about at the park?",
+                "What are you two talking about at the park?",
+                "What are you two talking about?",
+                "What are you talking about with him?",
+                "What are you sharing with him?"
+            ]
+        },
+        "4": {
+            "question": "We're eating sandwiches together.",
+            "question_index": "3",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Okay, have fun with him!",
+                "Have a good time with him!",
+                "Have fun with him!",
+                "Have a great time with him!",
+                "Have a nice time with him!",
+                "Enjoy your time with him!",
+                "Hope you have fun with him!",
+                "Hope you have a great time with him!",
+                "Enjoy your day with him!",
+                "Hope you have a nice time with him!",
+                "Hope you enjoy your day with him!",
+                "Have a good one with him!"
+            ]
+        },
+        "5": {
+            "question": "We're talking about last weekend.",
+            "question_index": "4",
+            "next_question": {
+                "-2": "END"
+            },
+            "essential_word": [
+                ""
+            ],
+            "answers": [
+                "Okay, have fun with him!",
+                "Have a good time with him!",
+                "Have fun with him!",
+                "Have a great time with him!",
+                "Have a nice time with him!",
+                "Enjoy your time with him!",
+                "Hope you have fun with him!",
+                "Hope you have a great time with him!",
+                "Enjoy your day with him!",
+                "Hope you have a nice time with him!",
+                "Hope you enjoy your day with him!",
+                "Have a good one with him!"
+            ]
+        }
+    }
+}

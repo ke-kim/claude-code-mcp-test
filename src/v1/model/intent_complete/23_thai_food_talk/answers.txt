@@ -1,0 +1,159 @@
+첫 번째 턴 유사 답변
+ans1-1
+ans1-2
+ans1-3
+ans1-4
+
+
+
+
+🟡 User: It smells like herbs.
+(허브 향 남) 유사 답변
+
+This smells like herbs.
+It really smells like herbs.
+This really smells like herbs.
+This soup smells like herbs.
+This soup really smells like herbs.
+
+
+
+
+🟡 User: It smells {smell adjective}. (특정 향이 남) 유사 답변
+
+This smells {smell adjective}.
+It really smells {smell adjective}.
+This really smells {smell adjective}.
+This soup smells {smell adjective}.
+This soup really smells {smell adjective}.
+
+
+
+
+🟡 User: It smells strong. (향이 강함) 유사 답변
+
+This smells strong.
+This soup smells strong.
+
+
+
+
+🟡 User: It doesn’t smell strong. (향이 강하지 않음) 유사 답변
+
+This doesn’t smell strong.
+This soup doesn’t smell strong.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+ans2-3
+
+
+
+
+🟡 User: It tastes like lime.
+(라임 맛 남) 유사 답변
+
+This tastes like lime.
+It really tastes like lime.
+This really tastes like lime.
+This soup tastes like lime.
+This soup really tastes like lime.
+It only tastes like lime.
+This only tastes like lime.
+This soup only tastes like lime.
+
+
+
+
+🟡 User: It tastes {taste adjective}.
+(특정 맛이 남) 유사 답변
+
+This tastes {taste adjective}.
+It really tastes {taste adjective}.
+This really tastes {taste adjective}.
+This soup really tastes {taste adjective}.
+This soup tastes {taste adjective}.
+
+
+
+
+🟡 User: It doesn’t taste sour.
+(시지 않음) 유사 답변
+
+This doesn’t taste sour.
+This soup doesn’t taste sour.
+
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+
+
+
+
+🟡 User: Yes, I love it.
+(맛있어서 다음에 또 먹을 의향 있음) 유사 답변
+
+Yes, I like it.
+Yes, I love this.
+Yes, I like this.
+Yes, I would eat it again.
+Yes, I would try it again.
+Yes, I would have it again.
+Yes, I want to eat it again.
+Yes, I want to try it again.
+Yes, I want to have it again.
+Yes, I’d like to have it again.
+Yes, I’d like to try it again.
+Yes, I’d like to eat it again.
+Yes, I would eat it next time too.
+Yes, I would try it next time too.
+Yes, I would have it next time too.
+Yes, I’d love to eat it again.
+Yes, I’d love to try it again.
+Yes, I’d love to have it again.
+Yes, I want to eat it next time too.
+Yes, I want to try it next time too.
+Yes, I want to have it next time too.
+
+
+
+
+🟡 User: I will try a bit more and see.
+(조금만 더 먹어보고 결정) 유사 답변
+
+I will taste a bit more and see.
+I will have a bit more and see.
+I will eat a bit more and see.
+I will taste a bit more and decide.
+I will have a bit more and decide.
+I will eat a bit more and decide.
+I will taste a little more and see.
+I will have a little more and see.
+I will eat a little more and see.
+I will taste a little more and decide.
+I will have a little more and decide.
+I will eat a little more and decide.
+I will taste a bit more and think.
+I will have a bit more and think.
+I will eat a bit more and think.
+I will taste a little more and think.
+I will have a little more and think.
+I will eat a little more and think.
+
+
+
+
+🟡 User: It’s not really my thing.
+(자신의 취향에 맞지 않아서 다음에 또 먹을 의향 없음) 유사 답변
+
+I’m not a fan.
+I’m not a big fan.
+I don’t really like it.
+It’s not for me.
+I don’t like it that much.
+It’s not my style.
+It’s not really for me.
+I don’t like the taste.
+It doesn’t suit me.
+I’m not a fan of it.

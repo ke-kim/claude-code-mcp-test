@@ -1,0 +1,82 @@
+첫 번째 턴 유사 답변
+ans1-1
+ 🟡 User: It took about 11 hours.
+(11시간 걸렸음) 유사 답변
+
+It took 11 hours.
+It took around 11 hours.
+It took almost 11 hours.
+It took nearly 11 hours.
+It took 11 hours to get here.
+It took 11 hours to arrive.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+🟡 User: I was really tired.
+(너무 피곤했어요/힘들었어요) 유사 답변
+
+I was tired.
+I was very tired.
+I was so tired.
+I was exhausted.
+I was really exhausted.
+I was very exhausted.
+I was so exhausted.
+🟡 User: But I was okay.
+(근데 괜찮았어요) 유사 답변
+
+But I was fine.
+But I felt okay.
+But it was okay.
+But I felt fine.
+But I was alright.
+But everything was okay.
+But I was good.
+But I felt good.
+But I managed.
+But it was all right.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+ans3-3
+🟡 User: How long does it take from here to the Opera House?
+(여기서 오페라 하우스까지 얼마나 걸려요?) 유사 답변
+
+How long does it take to the Opera House?
+How long does it take to get to the Opera House?
+How long does it take to go to the Opera House?
+🟡 User: How long does it take to get to Bondi Beach?
+(본다이 비치까지 가는 데 얼마나 걸려요?) 유사 답변
+
+How long does it take from here to Bondi Beach?
+How long does it take to Bondi Beach?
+How long does it take to go to Bondi Beach?
+🟡 User: How long would it take to get to the Harbour Bridge?
+(하버 브릿지까지 가는 데 얼마나 걸리려나요?) 유사 답변
+
+How long would it take from here to the Harbour Bridge?
+How long would it take to the Harbour Bridge?
+How long would it take to go to the Harbour Bridge?
+네 번째 턴 유사 답변
+ans4-1
+ans4-2
+🟡 User: Oh, then I’ll go there.
+(오, 그럼 거기 갈래요) 유사 답변
+
+Then I’ll go there.
+Oh, then I want to go there.
+Oh, then I can go there.
+Oh, then I should go there.
+Oh, then I will go there now.
+Oh, then I will go there soon.
+Oh, then I really want to go there.
+🟡 User: Oh, then I’ll stay here a bit longer.
+(오, 그럼 여기 조금만 더 있을래요) 유사 답변
+
+Then I’ll stay here a bit longer.
+Oh, then I’ll stay here longer.
+Oh, then I’ll stay in this park a bit longer.
+Oh, then I will stay in this park longer.
+Oh, then I will stay in the park a bit more.
+Oh, then I will stay here a bit more.
+Oh, then I will stay longer in this park.

@@ -1,0 +1,133 @@
+첫 번째 턴 유사 답변
+ans1
+
+
+
+
+
+
+
+🟡 User: Seriously? It’s pretty late. (정말로? 꽤 늦었는데.라는 의미의 유사표현)
+
+It’s pretty late.
+Seriously? It’s too late.
+Seriously? It’s a bit late.
+Seriously? It’s quite late.
+Seriously? It’s already late.
+Seriously? It’s very late.
+Seriously? It’s really late.
+Are you serious? It’s pretty late.﻿
+Are you serious? It’s too late.
+Are you serious? It’s a bit late.
+Are you serious? It’s quite late.
+Are you serious? It’s already late.
+Are you serious? It’s very late.
+Are you serious? It’s really late.
+두 번째 턴 유사 답변
+ans2-1
+ans2-2
+
+
+
+
+
+
+
+🟡 User: I do want to have some, but I’m avoiding late-night food.
+(나도 먹고싶긴 하지만 난 지금 야식을 피하고 있거든. 이라는 의미의 유사표현)
+
+I do want to have some, but I’m trying to avoid late-night food.
+I do want to have some, but I’m not eating late-night food.
+I do want to have some, but I’m not eating snacks at night.
+I do want to have some, but I’m trying not to eat at night.
+I do want to have some, but I’m avoiding snacks at night.
+I do want to, but I’m avoiding late-night food.
+I do want to, but I’m trying to avoid late-night food.
+I do want to, but I’m not eating late-night food.
+I do want to, but I’m not eating snacks at night.
+I do want to, but I’m trying not to eat at night.
+I do want to, but I’m avoiding snacks at night.
+I do want to have some beer, but I’m avoiding late-night food.
+I do want to have some beer, but I’m trying to avoid late-night food.
+I do want to have some beer, but I’m not eating late-night food.
+I do want to have some beer, but I’m not eating snacks at night.
+I do want to have some beer, but I’m trying not to eat at night.
+I do want to have some beer, but I’m avoiding snacks at night.
+
+
+
+
+
+
+
+🟡 User:  I do want to have some, but I’m taking medicine these days.
+(나도 먹고싶긴 하지만 요즘 난 약을 먹고 있어. 라는 의미의 유사표현)
+
+I do want to have some, but I’m on medicine these days.
+I do want to have some, but I’m taking some medicine these days.
+I do want to have some, but I’m on some medicine now.
+I do want to have some, but I’m taking pills these days.
+I do want to have some, but I’m on pills these days.
+I do want to have some, but I’m taking some pills now.
+I do want to, but I’m taking medicine these days.
+I do want to, but I’m on medicine these days.
+I do want to, but I’m taking some medicine these days.
+I do want to, but I’m on some medicine now.
+I do want to, but I’m taking pills these days.
+I do want to, but I’m on pills these days.
+I do want to, but I’m taking some pills now.
+I do want to have some beer, but I’m taking medicine these days.
+I do want to have some beer, but I’m on medicine these days.
+I do want to have some beer, but I’m taking some medicine these days.
+I do want to have some beer, but I’m on some medicine now.
+I do want to have some beer, but I’m taking pills these days.
+I do want to have some beer, but I’m on pills these days.
+I do want to have some beer, but I’m taking some pills now.
+세 번째 턴 유사 답변
+ans3-1
+ans3-2
+🟡  User: I know, but I’ve worked hard to lose a few kilos.
+(알아, 하지만 몇 킬로 줄이려고 나 엄청 노력했거든. 이라는 의미의 유사 표현)
+
+I know, but I’m trying hard to lose a few kilos.
+I know, but I’m working hard to lose a few kilos.
+I know, but I’ve been trying to lose a few kilos.
+I know, but I’ve worked hard to lose weight.
+I know, but I’m trying hard to lose weight.
+I know, but I’m working hard to lose weight.
+I know, but I’ve been trying to lose weight.
+I know, but I’ve worked hard to lose a few kilograms.
+I know, but I’m trying hard to lose a few kilograms.
+I know, but I’m working hard to lose a few kilograms.
+I know, but I’ve been trying to lose a few kilograms.
+🟡  User:  Exactly. Even a sip could cause problems.
+(맞아. 한 모금만 마셔도 문제가 생길 수 있어. 라는 의미의 유사 표현)
+
+Even a sip could cause problems.
+Exactly. Just one sip could lead to trouble.
+Exactly. Even a small sip might cause problems.
+Exactly. Just one drink could cause problems.
+Exactly. One sip might cause problems.
+Exactly. One small sip might cause problems.
+네 번째 턴 유사 답변
+ans4-1
+
+
+
+
+
+
+
+🟡 User: I do want to drink with you, but I’ll pass this time.  (나도 너랑 같이 마시고 싶기는 한데 이번엔 넘어갈게. 라는 의미의 유사표현)
+
+I do want to drink with you, but I’ll skip this time.
+I do want to drink with you, but I’ll pass now.
+I do want to drink with you, but I’m going to skip it this time.
+I do want to drink, but I’ll pass this time.
+I do want to drink, but I’ll skip this time.
+I do want to drink, but I’ll pass now.
+I do want to drink, but I’m going to skip it this time.
+I do want to, but I’ll pass this time.
+I do want to, but I’ll skip this time.
+I do want to, but I’ll pass now.
+I do want to, but I’m going to skip it this time.
